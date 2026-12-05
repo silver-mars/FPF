@@ -63,13 +63,15 @@ A person working with an AI, several collaborating teams and a company with a de
 
 ## Check whether it helps your work
 
+A shared method can earn its place in a handover. A colleague or AI agent may use it to understand why a decision was made and what to reconsider when conditions change. After a successful project, the team may recognize a problem it can now tackle, or colleagues may adapt the method to a different job. Experiences like these can guide what you keep using. A deliberate comparison is worth the effort when its outcome could change that choice.
+
 Choose a task for which you can judge whether the answer lets someone do the work they asked for. Compare your usual workflow with and without the selected FPF methods. Keep the agent, tools, starting information and task conditions comparable and account for what the first attempt could teach the second. Before reading the answers, decide which mistakes would prevent the recipient from doing the commissioned work or change the decision. Count those still present and record your time spent selecting, reading, supplying and applying the methods, checking the answers and making corrections. When judging the team’s total effort, include the other participants’ work.
 
 To judge the effect on the same tasks, compare results under conditions that matter and account for how often those tasks occur and what their errors and corrections cost. To decide whether to adopt the workflow, include the work each arrangement would create or remove, such as review, training or repeated corrections. A result on one task may already expose a defect or settle that task. To make a claim across the workload, use evidence or justified bounds covering the differences that could change the decision. [Design a comparison for its intended use](https://fpf.tools/G.9:4.2).
 
 ## What is available
 
-**FPF Core** contains 408 patterns in 19.338 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 408 patterns in 19.339 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
