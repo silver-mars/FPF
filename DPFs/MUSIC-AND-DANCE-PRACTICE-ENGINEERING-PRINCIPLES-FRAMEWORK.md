@@ -295,7 +295,7 @@ establish how they bear on the participants and the conditions in which they wil
 
 For the bandleader’s entrance in §2, consider a short ending and one the singer can hold. Playing on the written beat might cover the held word. If the entry may move, one arrangement lets the leader hear the release, prepare the players and give them a shared downbeat. Trace the cue through the last player who needs it. A reliable upper bound on the time for each player to receive the preparation and be ready can establish that all will be ready before the downbeat. They must also be able to identify the same downbeat and enter together within the musical tolerance. Immediate individual responses to hearing the word end could leave the band staggered. From the listeners’ position, establish that the band’s attack leaves the word intelligible. The score, monitor check and audience sound check must concern compatible stage positions, cue routes and versions of the ending.
 
-If the entry is fixed, a held word may still be sounding on that beat. Reconsider the orchestration or dynamics if they can protect the word as well as the entry. Changing the agreed time needs the people authorized to change it. Stop when the remaining differences leave the required action and its musical result intact. An applicable rehearsal record or justified bounds on the timings can settle an arrangement within the conditions they cover. To say which cue the band used last night, use evidence from that performance that distinguishes following the leader from following a count.
+If the entry is fixed, a held word may still be sounding on that beat. Reconsider the orchestration or dynamics if they can protect the word as well as the entry. Changing the agreed time needs agreement or a decision from whoever has that authority under the arrangement. Stop when the remaining differences leave the required action and its musical result intact. An applicable rehearsal record or justified bounds on the timings can settle an arrangement within the conditions they cover. To say which cue the band used last night, use evidence from that performance that distinguishes following the leader from following a count.
 
 Check the shared resources over the period that matters. Account for preparation, coordination,
 performer effort, trials and observation where needed, and the support a later occurrence
@@ -1298,7 +1298,7 @@ or MDPE.1 to clarify it. A commission for one work can be completed by its direc
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
-For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances share people or equipment, check the conditions under which they must work together. Trace the conditions for reuse when the question concerns recurrence.
+For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. Trace the conditions for reuse when the question concerns recurrence.
 
 | Architecture concern | Practical question |
 | --- | --- |
@@ -1551,7 +1551,7 @@ Ask which whole carried or would carry the capability, responsibility or other p
 
 ### MDPE.24:2 - Solution
 
-Begin with the recipient's use. Identifying what organized a practice at a particular time and deciding how to organize it for the next season can lead to different choices of whole. For the historical question, identify the period and the relations that made the practice possible then. For a project, work back from what performers, teachers, organizers or audiences must be able to do. Compare the arrangements still open, including continued use of an existing organization where it can meet the need. Identify the people, commitments, repertoire or teaching relations each arrangement depends on and what would make the choice between them matter. A model can group different arrangements for a decision they all support. Preserve the distinction when it changes the choice or the reason for it.
+Begin with the recipient's use. Identifying what organized a practice at a particular time and deciding how to organize it for the next season can lead to different choices of whole. For the historical question, identify the period and the relations that made the practice possible then. For a project, work back from what performers, teachers, organizers or audiences must be able to do. Compare the arrangements still open, including continued use of an existing organization where it can meet the need. Identify the performers and other providers, commitments, repertoire or teaching relations each arrangement depends on and what would make the choice between them matter. A model can group different arrangements for a decision they all support. Preserve the distinction when it changes the choice or the reason for it.
 
 When the question is whether a different whole formed, identify the earlier whole and compare two explanations.
 
@@ -4110,25 +4110,16 @@ the report. If someone is considering another performance, identify the conditio
 
 #### MDPE.5:4.1 - *The Call*: a human–AI choral medium
 
-In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The
-choirs sang shared musical material, and the project team recorded them using its protocol. The recordings contributed to a dataset for bespoke
-models. The spatial audio installation used those models to make a human–AI choral experience available to visitors. An account of this
-production traces how the singing, recording and model training contributed to the installation.
+How did a joint musical production make a choral experience available to exhibition visitors? Follow the sound and its transformations through the contributions the artists and producers combined. In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The choirs sang shared musical material. The project team recorded them under its protocol, used the recordings in a dataset for bespoke models, and used the models in the spatial audio installation. A live choral performance, its recording and the sound a visitor encountered each played a different part in that production.
 
 The choirs’ performances, their recordings, the dataset, the trained models and the exhibition are identifiable results. The project account can establish their roles in this case.
 Comparative cost, recognition of a style, a production method’s wider applicability and cultural continuation each require evidence about those questions.
 
 #### MDPE.5:4.2 - `TYMYLYS`: a modern-Dance production
 
-The NDT production of *Tell Your Mom You Love Your Skin* combined a guest choreographer and design team, dancers,
-costume and technical capabilities, suppliers, venue, final rehearsal, film, archive, and touring constraints.
-Costume and hanging wooden elements had to meet aesthetic, movement, material, robustness, and transport needs.
-Final rehearsal integrated light, sound, stage, and Dance before the premiere.
+A production director examining a dance premiere can ask what the dancers could enact and the spectators could encounter only once several contributions worked together. For the NDT production of *Tell Your Mom You Love Your Skin*, choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors brought different parts to the stage. The costumes and hanging wooden elements had to serve the work’s aesthetic and movement requirements, withstand use and travel to the next venue. The final rehearsal brought light, sound, stage and dance together before the premiere.
 
-The choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors supplied different parts of the
-production. The question here is how their combined work affected what the dancers could enact and what spectators could encounter. The
-company’s film and archive document aspects of the production. Critics’ reviews and the artistic director’s judgement provide material
-for MDPE.12 when the question concerns observation or evaluation. Touring, organization and operations retain their own requirements.
+The company’s film and archive document parts of that production. A critic’s review or the artistic director’s judgement can support a different inquiry into the resulting performance (MDPE.12). Suppliers, venue, touring, organization and operations each retain their own requirements.
 
 #### MDPE.5:4.3 - A social-dance integration trial
 
@@ -4568,13 +4559,9 @@ If the score changes a cell’s duration or replaces sound with a rest, read its
 
 #### MDPE.12:4.4 - Institutional visibility versus actual practice
 
-Suppose official standards, university courses, and professional press repeatedly name one engineering Method,
-while project teams are observed using other Methods and reporting compliance in the official vocabulary. Or
-suppose academic Dance literature is dominated by ballet while adult social-dance events are much more common in
-everyday practice. The two source sets describe different cultural processes.
+A dance researcher wants to know which practices are common among adult social dancers in a particular city and season. Choose observations that can answer that question. If most of the dance literature the researcher can obtain concerns ballet, the count describes what that literature covers. Observations at a suitable range of social events can establish which forms people actually practise there. To infer how common they are across the city, examine which dancers and events those observations could miss. A grounded expert estimate may serve a decision when a population study is impractical. Give its sources, population and uncertainty.
 
-Use records suited to the population and period. Sparse documentation of an informal practice can leave its prevalence unknown. When a
-large prevalence study is infeasible and an estimate will serve the purpose, identify the expert’s sources, population and uncertainty.
+The same distinction arises in engineering. A method may appear repeatedly in standards, university courses and the professional press. Project teams may use another method while describing compliance in the official vocabulary. To investigate use, examine the operations they actually performed. To investigate institutional visibility, the standards and courses themselves are relevant evidence.
 
 #### MDPE.12:4.5 - `TYMYLYS`: occurrence, reviews, and process judgement
 
@@ -5524,7 +5511,7 @@ Assess the answer against the source result and evidence it uses. A filmed perfo
 
 | Benefit | Cost or caution |
 | --- | --- |
-| Shared labels no longer decide receiving use. | The team must identify the actual bearer, relation, and changed condition. |
+| Shared labels no longer decide receiving use. | Identify the actual bearer, relation, and changed condition before relying on the shared label. |
 | Useful source and receiving alternatives can both survive through branching. | Branches add maintenance, description, teaching, and comparison cost. |
 | Established domain practice can supply an adaptation, design or lesson directly. | Use MDPE.6 where a question remains about applying the result under changed conditions. |
 | A well-chosen observation can prevent a costly mistake. | Obtaining it takes time and can displace work. Reuse an adequate existing result. |

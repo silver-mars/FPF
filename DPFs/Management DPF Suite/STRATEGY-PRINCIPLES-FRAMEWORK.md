@@ -96,6 +96,8 @@ The **[strategizing mantra (STR.18)](#str18---connect-strategic-reasoning--the-s
 - **Start with:** [STR.1](#str1---identify-the-strategic-decision-system-and-scope) for an unsettled decision; [STR.2](#str2---assess-how-material-changes-affect-strategic-assumptions-and-choices) for a changed premise in a decision already formed.
 - **Stop or return:** Finish at the requested result. A frame or comparison can be sufficient by itself. An action that requires permission must wait until that permission is in force.
 
+Start with the decision that used the changed premise. Follow what it changes about a course of action and which existing obligations have independent grounds. Compare the courses still available under those conditions. If a further inquiry could change the choice, consider what it can establish in time and which other work it would displace. This can justify preparing one alternative while keeping others open. Tell the decision holder what can be undertaken now, which larger choice remains open and what later observation would warrant reconsideration.
+
 In [SensorCo's application](#strapplication1---app-str-01---choose-sensorcos-response-to-commoditized-ai-inspection), falling generic-inspection prices challenge expansion but do not invalidate current service funded by existing contracts. STR.2 separates these uses of the old premise. Demand and cost for a proposed integrated service remain unresolved. With STR.3, the team states what would improve the twelve-month position for SensorCo and its customers. A differentiated contribution would have to meet customer needs at sustainable cost while preserving current service. Viable device-only continuation stays in the comparison.
 
 STR.4 compares futures that could change that choice. A full-horizon purchasing freeze would make a paid trial unable to inform it in time. Under the case's initial conditions, two customers might instead discuss a trial, subject to agreement and permitted use. STR.5 distinguishes continuing devices, integrated service, licensing and exit. STR.6 explains whole ways of obtaining the service, including support and exceptions. Missing reuse rights exclude the dependent licensing option; an experiment cannot supply those rights.
@@ -545,7 +547,7 @@ Reuse a sufficient decision-support engagement frame supplied through PSDA.11. S
 
 State the horizon over which consequences will be compared and the point by which the next answer is needed. These times can differ. A four-day preparation can serve a twelve-month direction question.
 
-Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same people.
+Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same performers at the same time.
 
 Include the current contribution that must continue during transition, relevant resource or exposure limits and serious exclusions. Explain exclusions that affect how the answer can be used. “This question concerns one segment because the remaining product lines have different contracts” is more useful than “out of scope” without explanation.
 
@@ -1651,7 +1653,7 @@ A binding evidence or protection condition remains in force. Its merits may warr
 
 #### STR.7:4.3 - Preserve the alternative being displaced
 
-Name the serious rival to experimenting now. It may be continued operation, a smaller investigation or another use of the same people or resources. State what is forgone, delayed or made harder to recover.
+Name the serious rival to experimenting now. It may be continued operation, a smaller investigation or another use of the same performers or shared resources. State what is forgone, delayed or made harder to recover.
 
 Keep retention separate from testing. Preserving a short account of an unchosen direction is different from paying to retain its capability, contract or interface. STR.6 supplies the retention reason and exercise conditions; STR.9 can compare the resulting flexibility. A stepping stone can remain untested until its next contribution warrants work.
 
@@ -3827,7 +3829,7 @@ Use the questions below where they bear on the portfolio result the recipient re
 - Can a participant explain the next useful result of each selected undertaking and distinguish its scientific, product, capability or cultural grounds where those differ?
 - For each dependency, can a participant identify the receiving operation, result, qualification and time, and any substitution or recovery required by the promised conditions?
 - Where support arrangements are compared, does the account include the work of producing a shared or separate result, its use by each receiver and the costs of maintenance, coordination or recovery that matter under the proposed terms?
-- Does the resource account count each supplying effort once and each application effort where it occurs or is expected, and each scarce bearer in the relevant windows? Can the people or agents who control the choices respond in time to every demand covered by the promise?
+- Does the resource account count each supplying effort once and each application effort where it occurs or is expected, and each scarce bearer in the relevant windows? Can the agents that control the choices respond in time to every demand covered by the promise?
 - Are payments, capacity, assigned costs, permissions and accepted commitments kept distinct?
 - Does the comparison preserve protected conditions, meaningful scales, uncertainty and displaced work? For a decision already made, does it identify the trade-off its holder accepted?
 - Can a recipient identify what may start under current authority, what is proposed and which condition still blocks work?

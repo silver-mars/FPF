@@ -145,7 +145,7 @@ For a particular pattern, add its PatternID and title. Retain the edition design
 
 Semantic integration is professional Work that makes separately governed meanings and representations usable together for a particular receiver. Its governed object is the maintained semantic-integration arrangement: the use contract, qualified sources and needed model content, correspondences, identity and claim dispositions, executable mappings, realization, interface, validation, and their dependencies and maintenance. An ontology file, mapping table, graph database, registry, API, or pipeline can contribute to that arrangement; none is the whole by itself.
 
-Begin from the query, decision, operation or engineering workflow and the people or systems receiving its result. A joint decision may depend on several recipients being able to use the answer together. Work backward to the answer claims, distinctions, sources, authorities, losses, currentness, and tests that the use needs. Preserve explicit incompatibility when it is more truthful than a common value.
+Begin from the query, decision, operation or engineering workflow and the intended recipients of its result. A joint decision may depend on several recipients being able to use the answer together. Work backward to the answer claims, distinctions, sources, authorities, losses, currentness, and tests that the use needs. Preserve explicit incompatibility when it is more truthful than a common value.
 
 An integration practitioner works with source experts and the receiving engineer, analyst, application team, or other owner of the use. A successful join may still answer the wrong question: the same code can name a product family in one source and a particular item in another, or two availability fields can carry different commitments. At the other extreme, requiring a common ontology or store for every source can delay a small useful answer and suppress a difference the receiver needs. The working problem is to connect the required meanings while keeping their authority, limits, and consequences recoverable.
 
@@ -687,7 +687,7 @@ Reopen when a source change alters a relied-on meaning, scheme, edition, effecti
 
 **Use this when** an integration needs to express a meaning or answer a question and the adequacy of its available models is unsettled. For example, a source describes an inspection requirement, while the receiving query needs to distinguish that requirement from an observation of a particular configured feature.
 
-Start with the question the model must help answer. Use its required distinctions and any examples needed to identify them. A contract or governing definition may settle the meaning. When local practice leaves open a difference that changes the answer, find the evidence or the people who can resolve it. The first useful result can be confirmation that an existing model is sufficient, with its applicable edition and use conditions.
+Start with the question the model must help answer. Use its required distinctions and any examples needed to identify them. A contract or governing definition may settle the meaning. When local practice leaves open a difference that changes the answer, obtain a distinguishing record or ask a participant who can substantiate which meaning is in use. The first useful result can be confirmation that an existing model is sufficient, with its applicable edition and use conditions.
 
 The object is the semantic model for that use: its concepts, relation meanings, constraints, and relevant commitments. The practical gain is a model whose distinctions can guide correspondence and mapping work. A stronger claim, such as adequacy for additional questions or valid inference in a formal language, needs evidence for those additional conditions.
 
@@ -1838,7 +1838,7 @@ Steps 3–10 locate the grounds for the claim at issue. A supported finding can 
 | dependency | source, correspondence, identity, composition, mapping, realization or interface premise consumed |
 | coverage | examined cases and matching earlier results; material unexamined or unresolved premises, distinguished from passing ones |
 | use disposition | supported local failure or gap, or positive result with its conditions and full load-bearing coverage; excluded subset and hard stops |
-| continuation | repairs or direct-owner returns, focused retest, affected consumers, reopen condition |
+| continuation | what needs repair, who can supply a missing decision or source finding, which uses are affected and what to retest when a condition changes |
 
 #### SIE.10:4.3 - What Changes in Practice
 
@@ -1877,7 +1877,7 @@ After repair, a positive conclusion for that receiving use needs the corrected i
 
 | Lens | Likely drift | Repair |
 | --- | --- | --- |
-| Governance | The validation team is treated as release, quality, safety, or business authority. | State the semantic conclusion and return the owning decision with its conditions. |
+| Governance | The validation team is treated as the authority for release, quality, safety or a business decision. | Give the semantic conclusion and its conditions to whoever is authorized to make the remaining decision. |
 | Architecture | Available automated tests define all validation layers. | Add qualified semantic, identity, authority, and receiving-work evidence where automation cannot decide. |
 | Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim against the evidence it calls for, then establish which claims the receiving decision needs together. |
 | Pragmatics | A decisive failure still triggers every layer test. | Finish the bounded failure with sufficient evidence; require full load-bearing coverage for a positive whole-use or permitted subset claim. |
@@ -1898,7 +1898,7 @@ Apply the checks to the conclusion claimed. For a positive result, cover each lo
 - [ ] The evidence covers the features of receiving Work that determine the claim. A claim about an actual performance has evidence of its occurrence, and any newly commissioned trial was performed.
 - [ ] The positive, boundary, negative, unlike or changed-source cases selected address failure modes left open by the other evidence.
 - [ ] Whole-use disposition is pass, narrow, unresolved, or stop with no score-based compensation of hard stops.
-- [ ] Repairs, direct-owner returns, focused retests, affected consumers, and reopen conditions are explicit.
+- [ ] A reader can identify who can correct a defect or supply the decision or source finding needed, which uses depend on it and what change calls for which checks.
 - [ ] No external release, acceptance, authorization, effect, or universal correctness claim is implied.
 
 ### SIE.10:8 - Common Anti-Patterns and How to Avoid Them
