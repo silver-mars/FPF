@@ -2,7 +2,27 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 11 December 2026
+
+[Build and revise a methodological synthesis](https://fpf.tools/C.39.SMS) starts from a few schools of thought or from a practice that has spread. Discover what your initial choice of sources could hide, develop principles that recover earlier achievements and use them to derive a new way of working. The pattern explains how several long mantras can draw on the same principle and when to reopen the synthesis. [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) remains the shorter route when you already know which contributions to use.
+
+[C.30.ILC](https://fpf.tools/C.30.ILC) now explains how to find what couples a local gain to a loss elsewhere. Trace how parts contribute to a whole and where each contribution is used. Ask what can still be achieved together under the present arrangement. A different local choice may suffice. When the connection itself prevents the desired combination, [C.32.MLAO](https://fpf.tools/C.32.MLAO) helps develop alternatives. See the applications in [engineering design](https://fpf.tools/SYSE.23), [operations](https://fpf.tools/OPS.19) and [joint performance](https://fpf.tools/MDPE.14).
+
+[E.7](https://fpf.tools/E.7) asks authors to explain why a method works across its stated range, including the choices a worked case can hide. [E.10](https://fpf.tools/E.10:0.2b.1) and [C.39.SA](https://fpf.tools/C.39.SA) distinguish what someone asked for, what the work calls for, what the designer proposes and what a recipient has agreed to accept.
+
+[C.39](https://fpf.tools/C.39:4) and [E.4.CM](https://fpf.tools/E.4.CM:5.4) distinguish two reasons to revisit a method when a new use calls for greater accuracy. If the evidence leaves the matter open, improve the estimate or obtain the missing evidence. If the method cannot achieve the accuracy needed, change the method for that use. Other uses can continue on grounds that still hold.
+
+[C.23](https://fpf.tools/C.23:4.2) explains how to decide whether a method family can be used when several conditions apply together. A restriction can come from the policy itself even when the evidence meets every stated threshold. The selector looks for a permitted use that respects all the restrictions at once.
+
+Tables in Core now keep all the alternatives in their cells. In [F.18](https://fpf.tools/F.18:9) the reader can see how to check that a worked example identifies its subject and assigns it the relevant type in the same claim. The tables on [missing links in an argument](https://fpf.tools/NSTD.3:4) and [what readers can do with an account](https://fpf.tools/NSTD.5:4) now display separately from the explanations that follow them.
+
+When several methods work in their own settings, an author can now use [C.39:4.3.3](https://fpf.tools/C.39:4.3.3) to build a common account, recover earlier results and derive a choice for a changed situation. If the account loses a sound recommendation, compare a local exception with a change to the common relation in a case where the two lead to different actions. [E.4.CM:4.8](https://fpf.tools/E.4.CM:4.8) applies the method to the construction of synthesis methods themselves. A [published case in FPF.Reference:16.8.2](https://fpf.tools/FPF.Reference:16.8.2) follows the authors who revised a qualitative synthesis method when one starting model no longer covered the question.
+
 ## 10 December 2026
+
+The library now gives a reader four ways to recover a distinction that matters to a decision. When a field uses “is a” in two senses, try the wording with an individual and establish what the source classifies in [C.3:5](https://fpf.tools/C.3:5). For communication across professions, choose whose terms to use, when to translate and when to teach the distinction for future exchanges in [A.2.9:4](https://fpf.tools/A.2.9:4).
+
+When several jobs are called urgent, recover the priority used in practice from a collision where both jobs could actually proceed in [OPS.7:4.1](https://fpf.tools/OPS.7:4.1). To examine a leader’s own blind spots, compare what informed a decision with the signals available at the time. Choose comparable episodes independently of the alarms the leader remembers when the question concerns a recurring habit. [LDR.1:4.4](https://fpf.tools/LDR.1:4.4)
 
 **Work omitted from estimates and items lost at handover.** To decide what to change in the next estimate, recover which work was foreseeable when the estimate was made and how much time it allowed. A late log entry can cover an omission, a new request, a dependency first discovered during the job or work already allowed for. To check a handover, start from the items promised and compare them with what the recipient can use. A file lost before arrival can escape two checks that both start from the incoming folder. The revised Operations Management sections develop these applications from the D0 residency guide. [Work missing from an estimate](https://fpf.tools/OPS.22:4.3) · [Checking a handover](https://fpf.tools/OPS.11.1:4.4)
 
