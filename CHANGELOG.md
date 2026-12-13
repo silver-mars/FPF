@@ -2,6 +2,26 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 13 December 2026
+
+**How can I change the way I invent methods?** If you keep repeating the same work with every design change, [C.39](https://fpf.tools/C.39:4.3.4) shows how to choose a different way to reason about the choices you still have. Find out which decisions you can make before committing to any one design.
+
+**Which methods might I overlook?** [C.39](https://fpf.tools/C.39:4.3.4) helps you predict what you might miss when your usual approach is still available and you can no longer count on what made it work. Use the same comparison to decide what to practise, what to show in a description and what you can arrange for the equipment to do.
+
+**How can the question I ask limit the methods I invent?** Which replacements would you accept or dismiss without checking? [B.5.QD](https://fpf.tools/B.5.QD:4.2) shows how to uncover an assumption behind that choice and put it to the test. [C.39](https://fpf.tools/C.39:4.3.4) helps you devise methods you might have overlooked. If you switch methods midway, find out what the first has already contributed.
+
+**Which methods of thought and action can you devise, and which can you carry out?** [C.39](https://fpf.tools/C.39:4.3.4) takes a question from algorithm design into work on physical objects. Given the operations you can perform, what family of methods can you build? When the same obstacle defeats them all, use what would justify accepting the result to invent a different operation. Check what the performer can actually change, learn and repeat. You can do this for yourself, before you have a description.
+
+**Why do I keep coming up with the same kinds of methods?** A familiar way to justify a method can limit both what you invent and what you accept. [C.39](https://fpf.tools/C.39:4.3.4) shows how to reconsider both choices before you know of a successful alternative, and how to judge whether a new way to develop methods is worth the effort. [The worked example](https://fpf.tools/C.39:5.5) compares two ways to judge the same proposal.
+
+**When building a methodological synthesis**, [C.39.SMS](https://fpf.tools/C.39.SMS:4.1) already asks who supplied what the schools take for granted. Now try taking away one of their starting operations. Use C.39 to look for a way to construct it or to obtain the result without it. Check [which tasks the revised methods cover](https://fpf.tools/C.39.SA:4.2). If the performer has to choose among them, can they tell in time which one to use?
+
+**Have you changed how you reason?** [C.39](https://fpf.tools/C.39:5.5) contrasts two ways of developing a method for the same question. Try changing how you generate and justify alternatives while keeping the expression fixed, then try the reverse. [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4.1) helps you recover which choices an expression leaves open. [A.3.1](https://fpf.tools/A.3.1:4.5) and [C.2.P.DR](https://fpf.tools/C.2.P.DR:4.5) distinguish the method, the meaning of the expression and evidence of how someone came to choose that method.
+
+**How much do you have to remember?** [Library.Reference](https://fpf.tools/Library.Reference:4.3) brings together two different questions. If one satisfactory action will do, look for a choice that works in every situation you will still find indistinguishable. You can also change what you do now to make the next choice possible. If you need exact answers after every change, [MATH.2](https://fpf.tools/MATH.2:4.3.1) extends the check of a single change to a way of finding the fewest memory states for a finite deterministic model. [CMP.10](https://fpf.tools/CMP.10:5.3) shows how changing the information supplied with an update changes what you need to store.
+
+The [catalogue](Readme.md) now counts all 410 Core patterns, including the previously published [C.39.SMS](https://fpf.tools/C.39.SMS).
+
 ## 12 December 2026
 
 **How do actions combine, and where do their results go?** [Identify what belongs to the whole](https://fpf.tools/B.1.2:4.4), then [trace what passes between performers](https://fpf.tools/E.18.NET:4.7). The revised guidance on [engineering](https://fpf.tools/library/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE#Engineering.Reference:25.1), [corporate decisions](https://fpf.tools/CGOV.Reference:3.1) and [strategy](https://fpf.tools/STR.8:4) separates the operations a method includes, the work agents actually did and the results they obtained from others. You can now ask which relation a proposed change would affect without having to infer it from the direction of a diagram.
