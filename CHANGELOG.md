@@ -2,6 +2,143 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 15 December 2026 — How long can I let someone try and still deliver on time?
+
+The preceding edition showed why getting help and learning to do the job can call for different arrangements. The [forecasting example](https://fpf.tools/Library.Reference:9.3.2.1) now follows both through a change in available hours. [Check what the helper agreed to do](https://fpf.tools/IS.1:4.4), then [work back from the deadline](https://fpf.tools/OCE.18:4.2). A colleague can sometimes prepare without giving away the answer. Late access to the records or a shared terminal can rule that out.
+
+Before assigning similar work, [check what the person noticed before a hint](https://fpf.tools/HCD.9:4.2). Even a calendar filter can pick out the conflict for them. If you want to use an earlier assessment for a new decision, [check what the evidence establishes and who may use it](https://fpf.tools/IS.1:4.3). When an AI assistant answers correctly, [try giving the same message two readings](https://fpf.tools/Library.Reference:9.3.4) to see what the wording leaves open.
+
+## 15 December 2026 — What should I find out before putting things right?
+
+An intervention may restore service, reveal a fault or erase the only evidence of it. [Work out what the response could still tell you](https://fpf.tools/C.28.CM:4.6.1) before deciding what to inspect. In [measurement](https://fpf.tools/C.16.RM:5.1), changing the apparatus can make it impossible to tell how much of an earlier reading came from the instrument’s offset.
+
+[Plan the investigation and the maintenance together](https://fpf.tools/MNT.3:4.1). See how long you can [wait for a report](https://fpf.tools/MNT.6:4) and [what a later investigator can still learn](https://fpf.tools/MNT.12:4). The [Library Reference](https://fpf.tools/Library.Reference:1.1.6) shows how to prove which inspections you can leave out and how a report that arrives after the work can change that answer.
+
+## 15 December 2026 — What can an earlier test still tell you?
+
+A change in use can leave some results intact. [Work back from an earlier verdict](https://fpf.tools/C.41.UA:4.1) to see what it settles now. If the link between two logs is missing, [reconstruct what they establish together](https://fpf.tools/SIE.5:4.1.1). A correction to one entry can affect [a decision about other units](https://fpf.tools/SIE.11:4.1).
+
+[Identify the comparison that matters](https://fpf.tools/SYSE.19:5.4) before repeating a test. Check what an [independent assessment](https://fpf.tools/C.2.6:4.1.1) would detect and [which operations several jobs can share](https://fpf.tools/MNT.15:4). For a service, distinguish [the result for the whole period](https://fpf.tools/SYSE.36:4.6) from the result for one user. A change in routing can expose [an untested interaction](https://fpf.tools/SYSE.41:4.4) between unchanged processes.
+
+The [Library Reference](https://fpf.tools/Library.Reference:1.1.5) shows how to preserve a useful answer before the readings disappear and arrange a return to the decision during other work.
+
+## 15 December 2026 — Which guarantees survive a change of instruments?
+
+Replacing an instrument can tell each participant more about the situation in some cases and still cost the team a guarantee. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4.1) shows how to compare two arrangements for a whole class of jobs and find a lost capability. It also shows how to work out what one participant must tell another to keep a choice open. [C.43](https://fpf.tools/C.43:4.3) brings the comparison back to what each participant can know in time. [C.39](https://fpf.tools/C.39:4.3.5) connects it to the case of one decision maker.
+
+[How to revise a synthesis](https://fpf.tools/C.39.SMS:4.6) and the [Library Reference](https://fpf.tools/Library.Reference:1.1.4) show how two changes that work separately can defeat each other. Work out which decisions you can keep and who would need to know more before accepting both changes.
+
+## 15 December 2026 — What should I keep from an unsuccessful attempt?
+
+When you are inventing a method, two attempts that failed in exactly the same cases can still be worth developing in different ways. [CMP.4](https://fpf.tools/CMP.4:4.3.1) shows how to find an instruction sequence that reveals the difference. [C.39](https://fpf.tools/C.39:4.3.4.2) uses a proof that one course cannot serve all cases to help you choose what to observe. The [Library Reference](https://fpf.tools/Library.Reference:7.3.5) follows the work from the first failure through a change of purpose and a return to your own notes.
+
+## 15 December 2026 — What does my explanation assume the reader can work out?
+
+[Choose a way of reasoning before you write or revise](https://fpf.tools/Library.Reference:7.3.4). Find what a reader would have to learn just to follow the proposed account. Try another way to reach the conclusion and check that it still covers the difficult cases. [Explanation design](https://fpf.tools/EXD.3:4.1.1) shows how to build the alternative. [Narrative](https://fpf.tools/NSTD.3:4) follows the reader across separately written passages. [Human capability development](https://fpf.tools/HCD.6.1:4.4) helps you decide which operation deserves practice and what the learner can already choose.
+
+## 15 December 2026 — Which question should I ask first?
+
+[Find a long mantra and the reasoning it recalls](https://fpf.tools/Library.Reference:1.1). [Work out what to remember and what you can recover later](https://fpf.tools/C.39:4.3.4.1). [Follow a change of team](https://fpf.tools/Library.Reference:1.1.3) from the system’s use to the choice of evidence and back. When preparing a synthesis, [check whether the reminder lets practitioners find the question for themselves](https://fpf.tools/C.39.SMS:4.5.1).
+
+## 15 December 2026 — Which choices can we keep open?
+
+[Find and use a synthesis](https://fpf.tools/Library.Reference:1.1.2) from a difficulty in your work, a familiar school or a general method. [Try to assemble a failure from parts of earlier successes](https://fpf.tools/C.39:4.3.4). [Decide what to settle together](https://fpf.tools/C.32.LCA:4.4) and which choices can wait. [Trace what happens when partners change](https://fpf.tools/C.36:4) even if each learned their part. [Find the first missing inference](https://fpf.tools/C.39.SMS:4.5) when the methods are available but you still have to work out how to connect their results.
+
+## 15 December 2026 — What can users still choose after an update?
+
+[Follow a decision from one participant to the next](https://fpf.tools/C.43:4.3). What can the second participant tell about the first action? [Check whether each participant can choose a setting](https://fpf.tools/SYSE.53:4.5) using what they know in time, even when all the versions work together in pairwise tests. [Try the return to earlier software](https://fpf.tools/SYSE.34:4.6) with old and new records mixed. [Decide what to keep](https://fpf.tools/Engineering.Reference:24.3) when users will choose their question later. [Test whether an agent returns to unfinished work](https://fpf.tools/Engineering.Reference:24.10) when the archive still works but the reminder has gone.
+
+## 15 December 2026 — When should I change how I reason?
+
+[Before trying again](https://fpf.tools/C.39:4.3.4), suppose the attempt succeeds. What would you still be unable to decide? Start with the choices you made separately. Find which of them have to hold together. Use that restriction to rule out whole families of designs, then try building one that meets it. [Two worked examples](https://fpf.tools/Library.Reference:7.3.3) show what changes when you learn the question later or can change what a device tells you.
+
+[If you change how you observe](https://fpf.tools/C.39:4.3.5), check whether you can still finish the job. Going back to all available actions can rescue a design. You can also establish which changes preserve every guarantee for a single remaining choice.
+
+[When an explanation gets easier to use](https://fpf.tools/EXD.3:4.2), find out whether the author helped you see the choice or made it for you. Before teaching the same operation in another language, [check what the learner can already carry over](https://fpf.tools/HCD.6.1:4.4). Estimate the time needed by [one person](https://fpf.tools/HCD.2:4.4) from what they can do already. To compare programmes for [an audience](https://fpf.tools/HCD.28:4.5), include learners who stopped early.
+
+## 15 December 2026 — Who chooses what to do on a platform?
+
+[Testing self-service](https://fpf.tools/SYSE.25:4.4). Users can follow a written instruction and finish without calling a specialist. If users also need to know when to choose that operation, see what they do before the advice appears.
+
+[Choosing a default](https://fpf.tools/SYSE.26:4.2). Find out which uses the provider can distinguish in time. Test a proposed setting across all the uses that still look alike. If no setting covers them all, find out whether the provider needs more information or a change in what the service can supply.
+
+## 15 December 2026 — What needs my attention while I can still do both jobs?
+
+[Engineer attention control for work with multiple demands](https://fpf.tools/C.44). Find out how a person, an AI agent or a team can tell where to look before knowing the answer. Work back from what has to succeed together. Decide when to protect ongoing work, change who observes it, give a reminder or leave it alone. [Check what the help displaced](https://fpf.tools/C.44:4.6), including work nobody thought to mention. [The two lines of reasoning](https://fpf.tools/C.44:4) cover arranging the work and doing it.
+
+[Changing branch or changing relation?](https://fpf.tools/A.6.3.RT.OE:4.3.1) See which assumptions to drop and what to keep. [Whose tomorrow?](https://fpf.tools/C.27.RTA:4.2) Recover the date when a report runs into someone else’s comments. [What did the agent expect its own action to cause?](https://fpf.tools/C.27.RTA:4.5) Check whether a forecast affected preparation, the response to the same feedback or both.
+
+## 15 December 2026 — How can I notice a change in reasoning before anyone points it out?
+
+[Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5) helps you decide which differences to follow as you think. What could look the same here yet change the answer or how I obtain it? Find the first point where carrying on as before would lose a choice, lead to a different conclusion or miss the method you are trying to learn. [The term sheet](https://fpf.tools/Library.Reference:7.3.2) distinguishes a change of grade, a change of branch and a change of relation. See when a reader can follow a jump without an extra cue and when a small shift needs marking.
+
+[Can I recover how to reach the answer?](https://fpf.tools/A.6.3.RT.OE:4.3.1) Even when you recover a whole diagram, you can miss where to start, whose choices to compare and which way to follow the links. Learn when to show the turn, when another view of the same material helps and when to recover missing evidence. [Check the whole path](https://fpf.tools/C.39:4.3.5) when each step looks right but depends on a different assumption.
+
+[Find a choice hidden in an instruction](https://fpf.tools/F.19:4.3.1). Recover how to make it before introducing an example. Check the explanation against the original problem for missing connections and unintended restrictions. [The approvals example](https://fpf.tools/A.6.3.NAR:4.3.1) corrects the earlier account. Either order can work even when a shared resource prevents overlap.
+
+[Relate the Timing of Work across a System and Its Creators](https://fpf.tools/C.27.RTA:4) connects the effect in use to what a creator can still do. When do you actually have to commit to one alternative? Sometimes you can start work before you know which alternative to take. To prepare for a future choice, work back from the intended effect to the latest useful observation. Then check whether the people who can act will actually have the evidence and the means in time.
+
+[Return Results to the Original Question](https://fpf.tools/C.39.QR:4.6) now helps you find where part of a request went missing. Even a plan carried out perfectly can leave out work the recipient needs. [Choose help with remembering](https://fpf.tools/A.15.8:4.2.1) when a timely return or recall of the earlier decision is the difficulty.
+
+[What does the response show?](https://fpf.tools/C.2.8:4.5) A correct answer can leave open which dependency the reader understood. Find the first choice where two readings would lead to different work, then check what the reader had grounds to do.
+
+[Which time are we discussing?](https://fpf.tools/C.39:4.3.5) Follow the system in use, the work of its creators or the development of their methods, even when the periods overlap. [Check what you remember and when you need to act](https://fpf.tools/A.15.8:4.2.1). Distinguish a change of mind from a correction to the [plan](https://fpf.tools/A.15.2:4).
+
+## 15 December 2026 — How do I keep track of an argument with several uses for one result?
+
+[Work back from a decision to its grounds, then follow the result to the other questions that depend on it](https://fpf.tools/C.39.QR:4.6). A change can call for checking several decisions even when only one answer changes. [Explain the connections](https://fpf.tools/A.6.3.NAR:4.3.1) so the order of the account leaves the performer free to choose among the available ways of working. [Check the wording at the next use](https://fpf.tools/F.19:4.3.1), including across a figure or a section break.
+
+[Choose the right help with remembering](https://fpf.tools/A.15.8:4.2.1). Recalling what happened, recognizing an occasion to act and recovering the right intention can call for different help. Try the occasion before giving a direct reminder, and check what happens after the intention has been fulfilled.
+
+## 14 December 2026 — What will we know when we have to choose?
+
+[Design a check](https://fpf.tools/SYSE.4:4.2) by asking where a failure in use would become visible. Would the check itself change what you see? What work will you still be able to do when you get the result? [An example from production planning](https://fpf.tools/SYSE.4:5.2) shows how an inspection can make an information delay disappear.
+
+To [choose engineering methods](https://fpf.tools/SYSE.15:4.1), find the first operation that would differ. What can the performer learn by then? When several configurations could still look the same, what can the performer do that will work for all of them? [Work back from the delivery time](https://fpf.tools/SYSE.20:4.1.4) to find out what to prepare before a report comes in. Allow for the time it takes to learn of an event. Which choices can wait? If asked to choose among feasible plans, report what the agreed rule settles and which choices remain open.
+
+[Trace who chose the method](https://fpf.tools/SYSE.21:4.1.1) by finding out what the assignment settled and which operations practitioners could vary. If a choice passes to the performer, [work out what the new assignment calls for](https://fpf.tools/SYSE.21:4.1.5). To [decide whether to continue a practice](https://fpf.tools/SYSE.21:5.1), identify what the teams will keep even if they stop using it. Compare what they can do on the next job.
+
+## 14 December 2026 — Which choices can we leave to the operator?
+
+A release can name a group of units or let the operator choose which ones to use together. [Trace the connections and shared services](https://fpf.tools/SYSE.13:4.1) that could make one grouping work and another fail. For [shared support](https://fpf.tools/SYSE.12:4.1), ask what becomes available again when one job finishes and what counts against a quota for the whole period. To [decide how much choice to offer](https://fpf.tools/SYSE.14:4.1), check the combinations the operator would be free to select and how to put any restriction into effect.
+
+When a source changes, [reconsider those choices](https://fpf.tools/SYSE.19:4.1.3). The list of eligible units can stay the same even when one combination loses support. The [worked example](https://fpf.tools/SYSE.19:5.4) shows how to keep the other combinations available and identify any service still owed under the agreement. A change of address alone can also call for action. [Check who agreed to do what on republication](https://fpf.tools/SYSE.19:4.1).
+
+For a report on what happened after release, [distinguish the configuration in use from the work performed](https://fpf.tools/SYSE.14:4.1). For example, finding the old version running can leave open whether an update was tried and then reversed.
+
+## 14 December 2026 — Which work can the project entrust to others?
+
+Start with what the team will still need to do after delivery, including later changes. [Compare the complete arrangements](https://fpf.tools/SYSE.24:4.6). You can identify which ones qualify even if the project has yet to decide how much to pay for an earlier result. To [choose what to investigate first](https://fpf.tools/SYSE.3:4.3), compare the cost and duration of each check and what the team could still do in time after each possible outcome. During integration, [work back from the time users need service again](https://fpf.tools/SYSE.11:4.1.1) to find the last opportunity to start recovery if a promised report never arrives.
+
+When several teams depend on a provider, [find out which can use one result](https://fpf.tools/SYSE.12:4.1) and how much work still falls due at once. [Derive terms the participants could negotiate](https://fpf.tools/SYSE.18:4.1.2) when alternatives shift work between them. While the [choice of product is open](https://fpf.tools/SYSE.22:4.1.6), ask which later changes the project would need under each option. If the aim is to save repeated work, [work out when the investment would repay its cost](https://fpf.tools/SYSE.23:4.1.5). A team that has to limit extra work even in a quiet year can choose differently from one seeking the lowest average effort. If the aim is to keep a future change possible, identify what would rule it out and the cost of keeping that option open.
+
+## 14 December 2026 — Which design choices can teams make independently?
+
+When each team meets its limits but the system fails in use, [compare ways the parts could work together](https://fpf.tools/SYSE.5:4.1.1). Hold one team's choice fixed and vary the others. [Does the failure depend on the combination?](https://fpf.tools/SYSE.6:4.1) If it persists whatever the others choose, reconsider that part or the design. If some combinations work, compare setting limits for each team, selecting parts together and changing how they interact. [Check the evidence](https://fpf.tools/SYSE.7:4.1) for the combinations the teams can choose. Include changes between them when service has to continue. For example, [two settings can work well together](https://fpf.tools/SYSE.6:5) and still leave a gap in supervision if the teams install them in the wrong order.
+
+The same question applies when the project depends on a provider or a specialist. If a review slips, [find out what has to wait](https://fpf.tools/SYSE.8:4.4) before changing the payment schedule. If a specialist can assess only part of the proposed operation, [ask what that assessment would let the project decide](https://fpf.tools/SYSE.9:4.1). For a restricted release, [establish why the findings apply to future operation](https://fpf.tools/SYSE.10:4.1.1) and how the team can stay within that range while delivering the promised result.
+
+## 14 December 2026 — Can the proposed design support the intended use?
+
+**Could everyone keep their promises and still leave the user unable to finish?** Work back from the intended use to what each participant needs and when. [SYSE.16](https://fpf.tools/SYSE.16:4.1) separates the adequacy of an agreement from the ability to fulfil it. [SYSE.17](https://fpf.tools/SYSE.17:4.1) follows the effects of a response on other Systems. [SYSE.2](https://fpf.tools/SYSE.2:4.3) helps revise the design when simultaneous uses compete for the same resources.
+
+**Who can make the choice in time?** In a shared account of the work, participants can see events that some of them would learn about too late to act. [SYSE.54](https://fpf.tools/SYSE.54:4.3) helps them test a proposed rule using what each could know at the time. For a family of designs, [SYSE.22](https://fpf.tools/SYSE.22:4.1.4) asks whether the team can select a suitable variant before it has to commit. Its [worked example](https://fpf.tools/SYSE.22:5.1) explains how far a test result for one variant applies to another.
+
+## 14 December 2026 — Who gets to choose a way of working?
+
+**How does a practice spread?** To decide where to intervene, trace which variants reach participants, how recipients adapt those variants and which ones they can choose in their work. [C.36](https://fpf.tools/C.36:4) and the [Library Reference](https://fpf.tools/Library.Reference:9.3.1) follow the result of that choice into the next round of learning and selection. Wider circulation can help when a useful variant rarely reaches the participants who need it. If they see it and keep changing it, find out what the change does for them before intervening.
+
+**What did the explanation leave for its user to work out?** [EXD.3](https://fpf.tools/EXD.3:4.2) helps an author notice an inference that a reviewer made using knowledge the intended reader may lack. Decide when to change the wording, when to teach a useful way of reasoning and when to recover a missing premise. When shortening a task, check who still makes the choice and where its consequences matter. The [Library Reference](https://fpf.tools/Library.Reference:7.3) shows how a translation can silently settle a choice and how to [change viewpoints](https://fpf.tools/Library.Reference:7.3.1) when improving a flow of work.
+
+## 14 December 2026 — What can we decide in advance and what must we observe first?
+
+**Design the division of decisions.** The [previous edition](https://github.com/ailev/FPF/commit/c99c545ccf1c7bf3533be1189b6a61bf9458befa) connected observation, choice and action. Start with the result you want to secure and ask which actions could still deliver it in time. For a guarantee, look for an action that works in every situation still possible when you have to choose. Where the actions conflict, [C.43](https://fpf.tools/C.43:4.2) shows how to find the information that would let you choose. [C.32.LCA](https://fpf.tools/C.32.LCA:4.4) helps decide whether each participant can pick a compatible action with the information available locally. Compare the cost and delay of deciding together with what it takes to keep local rules effective.
+
+* **When does a measurement pay?** A paid test can improve the expected score while putting a guaranteed minimum out of reach. [C.43:5.1](https://fpf.tools/C.43:5.1) works through both decisions.
+* **How can we tell what a controller actually does?** Two arrangements can give the same commands. [C.43:5.3](https://fpf.tools/C.43:5.3) uses a sensorimotor example to show where to look for evidence of the proposed internal feedback.
+* **How does the timing of one function affect another?** [Library.Reference:6.3](https://fpf.tools/Library.Reference:6.3) and [CAD.4:5.1](https://fpf.tools/CAD.4:5.1) show why more frequent commands can increase or decrease actuator demand, depending on how the planner specifies motion.
+* **Who can change the rule for local action?** [Library.Reference:6.5.3](https://fpf.tools/Library.Reference:6.5.3) connects Boyd’s account of initiative, Deming’s study of a proposed change and Goldratt’s focus on the constraint. The [worked example](https://fpf.tools/Library.Reference:6.5.5) follows a team from changing its own decisions to needing an agreement about shared capacity.
+
 ## 14 December 2026 — What can several schools teach us together?
 
 **Build and test a shared argument.** The [earlier edition of 14 December](https://github.com/ailev/FPF/commit/5252ef583c4ce2710f8a01c4f5e87fa05887258b) explained how to discover missing schools and derive methods from their achievements. The revised [method of synthesis](https://fpf.tools/C.39.SMS:4.2) shows how to establish what the schools are reasoning about. Use the Library’s [ontics](https://fpf.tools/E.24:4) to recognize the same subject or establish what connects different subjects. Recover the foundations of the shared principle and the knowledge each discipline supplies. Where rules disagree, compare the decisions they support and the consequences of following each.
