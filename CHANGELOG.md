@@ -2,6 +2,70 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What can we promise while the customer is still deciding?
+
+The preceding edition of 16 December already let you test a proposed promise alongside earlier ones. Start a step earlier when the customer will choose after you have begun work.
+
+* **Build the offers.** For each preparation, decide what you can do in response to each message that could arrive in time. Include the possibility of still waiting. Derive the options you can keep open under that plan. If the whole selection is impossible, use the conflicts to find other selections. You may find several lists you cannot extend, even of different lengths. [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) · [Library.Reference:4.2](https://fpf.tools/Library.Reference:4.2)
+* **Quote what you can supply.** In the test bench example, a code that leaves the exact measurement range unknown can still tell the supplier which module to reserve. See what happens when that code can arrive late. For simultaneous offers, derive the second customer’s options from the choices the first can still make. Check again before reassigning the means to deliver. [CUST.4:5](https://fpf.tools/CUST.4:5) · [OPS.13:4.4](https://fpf.tools/OPS.13:4.4) · [OPS.13:4.5](https://fpf.tools/OPS.13:4.5)
+* **Check what the customer actually got.** Distinguish the ability to honour a guarantee from the undertaking itself. Whose choice was it, and when did it end? Even a completed order can leave a separate promise unfulfilled if the provider had already made another option unavailable. [A.6.C:4.3](https://fpf.tools/A.6.C:4.3) · [A.2.3:4.1.1](https://fpf.tools/A.2.3:4.1.1) · [F.12:4](https://fpf.tools/F.12:4) · [Library.Reference:9.3.6](https://fpf.tools/Library.Reference:9.3.6)
+
+## 16 December 2026 — The system passed the test. Will it still serve its users?
+
+The preceding edition of 16 December showed [what to keep for later decisions](https://fpf.tools/Library.Reference:1.1.5). Now start with the work that has changed, even when nobody has asked for a change to the system. The drive test in the same section shows why the same message from the customer can lead to three different decisions.
+
+**Who made the result possible?** [Compare the work people needed to do with the recorded attempts](https://fpf.tools/SYSE.2:4.1). Find out who did extra work to keep the service running. In the [example of a change in briefing time](https://fpf.tools/Engineering.Reference:23.3), the driver has the right instruction and the test passes. Will the screen alone be enough for tomorrow’s briefing?
+
+**What should change?** [Check what the test overlooks](https://fpf.tools/SYSE.19:4.1.2). A unit can serve its users even when the rule used to select it could admit unsuitable alternatives. [Compare the decisions the rules would change](https://fpf.tools/SYSE.2:4.6). If a customer proposes a new limit, [find out what sets it](https://fpf.tools/C.39.QR:4.5). You may need a fact about the order, a choice the customer can make or a change to the agreement.
+
+**When can the team still act?** When [authorizing a use](https://fpf.tools/SYSE.14:4.1), identify who can detect a change, who can authorize a response and who can carry it out. Work back from when that response has to take effect. In a review, distinguish the evidence available at the time from what the deciding agent used.
+
+**What if only the basis for the decision changes?** The [audit example](https://fpf.tools/C.39.QR:5.3) now lets you vary the threshold and the population sampled separately. A different threshold can change the action authorized by the same evidence. A sample drawn from just one office can leave a decision about all offices open.
+
+**Two corrections.** To [refute a claim about every permitted design](https://fpf.tools/C.39.QR:4.3), the design that fails has to be permitted. The earlier wording asked only whether it was feasible. After a breach of an agreement, [check what the terms leave in force](https://fpf.tools/C.39.QR:4.1.1). The earlier text assumed that the obligation continued.
+
+## 16 December 2026 — What can I tell from the record, and what will I need in time to act?
+
+**What should I keep?** The [previous edition](https://github.com/ailev/FPF/tree/07202077edcab313f0f4e8643e0c6d3b1c7a3109) showed how to [test a summary](https://fpf.tools/C.29.1:4.4) by finding two cases with different answers that looked alike in the report. The same section now shows how to find extra observations that settle the question and when to stop looking. For example, a yes or no tells you whether you can [reserve one more item](https://fpf.tools/C.29.1:5.1) now. If you have to keep answering after each reservation and learn only that another item has been reserved, you need to distinguish every possible number of items still available. For a question about past work, see [what records that are hard to match can still establish](https://fpf.tools/SIE.5:4.1.1) before asking for a complete history.
+
+**What could each participant do?** [Check a proposed replacement](https://fpf.tools/Library.Reference:7.3.2) for the job at hand. Then ask which other options you would lose. The [comparison of ways to observe](https://fpf.tools/C.39:4.3.5) now follows the information available to each participant. A reader who sees all the reports can overlook [a message the participants might need to exchange](https://fpf.tools/A.6.3.RT.OE:4.3.1). The [calendar example](https://fpf.tools/Library.Reference:7.3.4) shows what one team can tell another without sharing its whole schedule.
+
+**When could the work proceed?** [Compare the order you observed with the orders the agreement permits](https://fpf.tools/A.6.3.NAR:4.3.1). Check when each result and each shared resource is needed. The [notification example](https://fpf.tools/EXD.3:5) now lets you compare finding the first opportunity in a complete record with noticing it while doing another job. Could you act in time and still finish both?
+
+**What did I choose for the reader?** [Find a step hidden in an instruction](https://fpf.tools/F.19:4.3.1). If the reader needs to learn how to choose it, [show how to find it](https://fpf.tools/E.7:4.1). When a first proposal fails, the [revised explanation](https://fpf.tools/EXD.3:4.1.1) shows how to find an alternative even if you passed it over when considering each situation on its own.
+
+[Using FPF Library](USING-FPF.md) now explains when to consult a specified edition and when the purpose of the inquiry determines who must perform the work. The guide used to ask for a list of every passage used. It now asks you to consider what the recipient will do with the references. Cite the sections the recipient needs to check a claim, learn a method or continue the work. Keep all references called for by the assignment or applicable rules.
+
+## 16 December 2026 — Which steps can I change and still deliver what I promised?
+
+[Using FPF Library](USING-FPF.md) now takes you from a familiar procedure to a test of your proposed changes. Who will need what each step provides, and when? Try the changes together. For example, a team might be able to discard either of two copies because it can retrieve the other one. Removing both could leave the team unable to reconstruct a decision. [Check who relies on the result](https://fpf.tools/C.36.MC:4.5) and [what the agreement allows](https://fpf.tools/C.39.RQ:4.1) separately. A new way to protect the result may still need someone’s approval.
+
+**When can someone else take over?** The [workload comparison](https://fpf.tools/C.32.MWA.PP:4.7) now shows how to find the part you could transfer and account for the work each person would still have to do. Find the [first operation that needs the other person’s result](https://fpf.tools/A.6.3.NAR:4.3.1). Work back from its deadline. In the [release example](https://fpf.tools/C.32.MWA.PP:5.3), a signature can arrive before the meeting but too late to check. The team works back from the last chance to reserve a later meeting to decide when to check for a delay.
+
+**Which choices were open?** The [research example](https://fpf.tools/RMP.10:5.2) corrects an inference from a team’s decision to wait. They might have been free to proceed. Check which rule applied and whether an exception was available. In [the same example](https://fpf.tools/RMP.11:5.2), sharing the preparation could make it possible to meet a deadline. That gives the team a reason to try the change even though it cannot yet predict whether fewer releases will need to be reopened.
+
+**What gets lost in a shorter account?** [Continue the reasoning from the short version](https://fpf.tools/C.39:4.3.5). Could you justify a different choice without noticing the change? A record of the choice can leave out [why the other options were rejected](https://fpf.tools/A.6.3.RT.OE:4.3.1). The [revised explanation in EXD.3](https://fpf.tools/EXD.3:4.1.1) shows how a clue can be enough to choose an arrangement even when you cannot identify the exact situation.
+
+**How can I teach someone to make the choice?** The worked examples now show how to [find which whole matters](https://fpf.tools/C.39.SA:4.3) and [what you can infer when the units you count change](https://fpf.tools/E.7:4.1). When editing, [restore the question that led you to choose a particular test](https://fpf.tools/F.19:4.3.1.1). The [guide to shared calendars](https://fpf.tools/Library.Reference:7.3.4) develops a way to find a new proposal from one team’s refusal. To learn what someone would try independently, give them the calendars before showing them the guide.
+
+**Could I do it without a reminder?** Being able to retrieve a decision on request gives little evidence that I will remember to revisit it while doing something else. When [testing a reminder](https://fpf.tools/Library.Reference:7.3.3), keep the time needed to obtain the facts comparable. A reminder can save time by supplying a fact or even telling me what to choose.
+
+## 15 December 2026 — What can I still use from earlier work?
+
+[Keep the answer fixed and change how you obtained it](https://fpf.tools/Library.Reference:1.1.5). Would you make the same decision? Then keep the work fixed and change the question. For example, two readings agree. To [check for a calibration error](https://fpf.tools/Library.Reference:1.2), find out whether the comparison could have revealed a shared offset. You may already have the evidence, or the means to obtain it.
+
+The earlier conclusion in the [process improvement example](https://fpf.tools/Library.Reference:6.5.3.1) ruled out too much. In that model, at least 4.55% of units fall outside the limits when the operator chooses the setting independently of the disturbance. If the operator can measure and cancel one of two independent components of equal variance before it affects the output, the figure falls to 0.47%. Using the same mix of settings with readings from unrelated runs gives 10.25%. Check which observation informed each choice.
+
+When someone else takes over, [what have you already decided for them](https://fpf.tools/Library.Reference:4.3)? To [trace how performers learned a phrase](https://fpf.tools/MDPE.21:2.2), follow the sources they used. Knowing who kept it in the repertoire can leave that question open. When a customer [asks to change an acceptance test](https://fpf.tools/MKT.11:4.6), establish which terms apply to existing orders. [Specify the help allowed during the test](https://fpf.tools/MKT.11:5.2) before interpreting a successful result.
+
+## 15 December 2026 — What can I start while I wait for a decision?
+
+The previous edition asked which work could go ahead without a reply. [Try each possible reply](https://fpf.tools/OPS.19:4.6) and work back from delivery. What would you have to start now? What would you have to leave available for someone else? The new print shop example shows when the dispatcher can send a list in advance and leave the next choice to the operator.
+
+[Check who has authority to act](https://fpf.tools/C.43:4.3) and [when that authority applies](https://fpf.tools/C.32.LCA:5.2). For example, an editor receives a change at 15:25 and approves the extra cost at 15:35. A 15:30 cutoff allows this if it applies to receipt of the request. If it applies to approval, the editor needs the request earlier or a faster way to approve it.
+
+When revisiting a schedule, [find the first operation that needs the result](https://fpf.tools/OPS.10.2:4.2). The earlier calculation in OPS.10.2 assumed the result was needed at the start of the next job. If only the last hour of a review needs the evidence, you can [allow more time to supply it](https://fpf.tools/OPS.10.2:5.1) without delaying delivery. If someone has to interrupt another job, [allow time to recognize the call and obtain any further permission](https://fpf.tools/OPS.8.2:4.3). [Decide what will bring them back to the unfinished work](https://fpf.tools/OPS.8.2:4.5) while there is still time.
+
 ## 15 December 2026 — How long can I let someone try and still deliver on time?
 
 The preceding edition showed why getting help and learning to do the job can call for different arrangements. The [forecasting example](https://fpf.tools/Library.Reference:9.3.2.1) now follows both through a change in available hours. [Check what the helper agreed to do](https://fpf.tools/IS.1:4.4), then [work back from the deadline](https://fpf.tools/OCE.18:4.2). A colleague can sometimes prepare without giving away the answer. Late access to the records or a shared terminal can rule that out.
