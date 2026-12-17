@@ -2,6 +2,26 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 16 December 2026 — What do I need now, and what can I recover later?
+
+You can still ask a question, but by the time the reply arrives you may have lost the notes that helped you choose it. Can you change the question so the reply will still settle the matter? Which earlier distinction do you need only long enough to make that choice? [Library.Reference:4.3](https://fpf.tools/Library.Reference:4.3) · [C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)
+
+**Choose what to keep.** For example, suppose a laboratory replies with a single letter. The same letter can mean success for one inquiry and failure for another. Work back from the evidence you will have to the question to ask and the record to keep. Change which field comes first, which part of a chart you can see, or how long you can wait. [A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)
+
+**Can a shorter note do the job?** If the later evidence is beyond your control, find which observations need different marks now. If several actions would work, you may be able to group the observations in more than one way. Even a code with more distinct marks can lose a distinction a simpler code preserves. [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) · [NOT.5:4.5](https://fpf.tools/NOT.5:4.5) · [MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)
+
+**Where should I pause in telling the story?** For example, pause before revealing what an editor learned later. Let the reader choose what to check in the archive. If your summary gives away the comparison you want the reader to make, go back to the evidence from which you made it. [NSTD.3:4](https://fpf.tools/NSTD.3:4)
+
+## 16 December 2026 — What have we ruled out when we say “we can’t”?
+
+What could someone show you that would make you withdraw the claim? Try the same reply against a shorter version of your sentence. For example, a way to finish by noon if a delivery comes early can overturn “We can’t finish by noon.” It leaves “We can’t guarantee noon” open. [F.19:4.3.1](https://fpf.tools/F.19:4.3.1) · [C.39.QR:4.1.1](https://fpf.tools/C.39.QR:4.1.1)
+
+**Build the argument.** To rule out a guarantee, find what would defeat each available method. The obstacle can vary with the method. When will two cases settle the question? How much of the argument will a short record preserve if someone asks a different question? [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) · [A.6.3.RT.OE:4.5](https://fpf.tools/A.6.3.RT.OE:4.5)
+
+**Find what you can still decide.** For example, two models fit the same observations and predict different gains from a change of command. Both predict improvement. Could performance actually get worse? Derive the limits and check whether each can be reached. [MMP.15:4.5](https://fpf.tools/MMP.15:4.5) · [MMP.15:5.2](https://fpf.tools/MMP.15:5.2)
+
+**Recover the choice behind the words.** Before asking for more information, could you do the job without settling the question you had in mind? Try this on your own notes or help someone discover which comparison matters. [Library.Reference:7.3.3](https://fpf.tools/Library.Reference:7.3.3) · [EXD.3:4.1.1](https://fpf.tools/EXD.3:4.1.1)
+
 ## 16 December 2026 — What can we promise while the customer is still deciding?
 
 The preceding edition of 16 December already let you test a proposed promise alongside earlier ones. Start a step earlier when the customer will choose after you have begun work.
