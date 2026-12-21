@@ -2,6 +2,183 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
 
+## 21 December 2026 — What has to stay the same?
+
+We can learn one way to reason across schools. Within a single use, which premises have to concern the same thing?
+
+* [Find what makes the argument work](https://fpf.tools/C.39.SMS:4.3). Give a repeated term two names. Which conclusions survive if the two can vary independently? [Apply this to synthesis itself](https://fpf.tools/C.39.SMS:5.1). How could a community use knowledge that no member has in full?
+* [Compare continuations from the situation already reached](https://fpf.tools/C.43:4.7). Distinguish the starting situation, the reference for a gain and the best opportunity displaced. Derive when a more informative policy scores better despite a higher expected cost.
+* [Use notation to discover a missing operation](https://fpf.tools/B.5.MPC:4.3). A change of zero can leave both readings correct and the inferred motion wrong. [Derive what to observe or change in the device](https://fpf.tools/B.5.MPC.R:5.4). [Recover the common argument](https://fpf.tools/Library.Reference:6.2.1).
+
+## 21 December 2026 — What can I now do in one move?
+
+What led me to devise a method? What would let someone else change it? An operation I take for granted can be the very thing we still need to invent.
+
+* [Build a family of methods](https://fpf.tools/C.39:4.3.4). Find which choices recur together. Try making them one operation, then open it up where a new question requires a choice inside it. [Distinguish a change of paradigm](https://fpf.tools/Library.Reference:7.3.3) from a change of notation, computational model or physical means.
+* [Follow the capacity to vary](https://fpf.tools/C.40:4.2.5). Learning can change which lineages continue even when the learned change itself disappears. Separate the effects of contribution, development and a new judgement of the same material. [Trace a change across groups](https://fpf.tools/C.36:4) and [find where an improvement enters the next one](https://fpf.tools/C.40.OD:4.9).
+* [See why a new skill can make a wrong rule easier to learn](https://fpf.tools/E.23.CDI:4.2.2). [Apply the same inquiry to a synthesis](https://fpf.tools/C.39.SMS:5.1). Can another practitioner recover the choices that let two schools work together?
+
+## 21 December 2026 — What can we learn once across schools?
+
+Several schools can contribute to a method while leaving you to learn each explanation separately. What could you derive in each school's own terms from one account?
+
+* [Build a common vocabulary](https://fpf.tools/F.0.2:4.6) around the distinctions, relations and operations the schools use. [Derive the methods](https://fpf.tools/C.39:4.3.3) and identify the premises each field still supplies.
+* [Apply synthesis to the methods of synthesis](https://fpf.tools/C.39.SMS:5.1). A distinction missing from your categories calls for a different repair from evidence excluded by the question itself.
+* [Recover how knowledge accumulates in a search](https://fpf.tools/C.40:4.2). Rival explanations suggest which variations to keep. A new way to vary a design can make a new question answerable and change what to select.
+
+## 20 December 2026 — Which designs does the generator still rule out?
+
+After a requirement lapses, the search may keep excluding designs that would now pass. Even a record of every previous answer can hide a second reason for the same restriction.
+
+* [Construct a missing design from a rule of the generator or checker](https://fpf.tools/C.39.SMS:4.4). Reverse the test to find a design that could pass by mistake.
+* [Rebuild the choices for combining two methods](https://fpf.tools/C.40:4.11.1). A successor can try the new combination even if it has never appeared in the search.
+* [Decide which observations to keep](https://fpf.tools/C.29.PO:4.2.3) so a tutor can produce an example when a threshold changes. [Choose what to pass on for the next revision](https://fpf.tools/Library.Reference:7.3.3).
+
+## 20 December 2026 — Can every pair work and the combination fail?
+
+A successor can repeat every earlier success and still lose a way of constructing a method. [Find a combination to try](https://fpf.tools/C.39.SMS:4.3.4) from the choices that recur in three working designs. Derive when pairwise checks suffice and how to build the whole from their witnesses.
+
+* [Use earlier test designs](https://fpf.tools/C.22.1:9) to question a common ranking before anyone tells you to look for it.
+* [Find which exclusions always go together](https://fpf.tools/C.40:4.2.3). [Change what the generator can distinguish](https://fpf.tools/C.40:4.2.4) and see which findings can now share a response.
+* [Combine two successful mixtures with each parent](https://fpf.tools/C.40:4.11.1) to test the rule for inheriting parts of a method.
+
+## 20 December 2026 — What else can we build from a limit?
+
+A search that cannot find another pair can still tell us which tests force separate scales. [Use the two results together](https://fpf.tools/C.39.SMS:4.3.3).
+
+* [Build the scales and exhibit tests that cannot share one](https://fpf.tools/C.29.PO:4.2.3).
+* [Let specialists choose independently, then give them a common ranking](https://fpf.tools/C.22.1:9). Every option can stay available while the number of different answers they can give together falls.
+* [Check which preparations can be omitted](https://fpf.tools/C.39.SMS:4.6.1). A possibility can matter even when it cannot occur with the others.
+* [Find out what a successor needs to carry out a change](https://fpf.tools/C.32.MWA.PP:4.7.1). Knowing all the old assignments can still leave the next move undecided.
+
+## 20 December 2026 — Who needs to learn to build the model?
+
+Everyone can use the model today. Who could still answer the question after the next change? Sometimes teaching two groups saves work even though teaching either one alone would add to it.
+
+* [Try a familiar derivation before teaching a new way of thinking](https://fpf.tools/Library.Reference:7.3.3). An audio editor changes what has to be measured.
+* [Decide what to supply and whom to teach](https://fpf.tools/C.39.SMS:4.6.1). Work out which groups could share each model and when its preparation can be omitted.
+* [Find out which choices specialists can make independently](https://fpf.tools/C.22.1:9). Agreeing on one working design may leave them less freedom than they need.
+
+## 20 December 2026 — How could I measure something my method never reports?
+
+An editor can ask for a different worked example for each place in a lesson. Can the editor discover which operations the examples show together, using just yes or no answers about whole selections?
+
+* [Devise a question for the selection tool](https://fpf.tools/Library.Reference:7.3.3). [Find an exception to an implication](https://fpf.tools/C.29.PO:4.2.3) and decide which tests can share a scale.
+* [Derive what a replacement must remember](https://fpf.tools/C.29.1:4.4.1.3). Recover only occupied groups, bound the number of questions and reconsider the result when reuse is allowed.
+* [Turn one specialist’s method into a way to observe what another needs](https://fpf.tools/C.39.SMS:4.3.1). Check which choices the next developer can still make.
+
+## 20 December 2026 — What could every successful check have missed?
+
+How can a developer discover a choice the old method concealed, even when nobody has proposed an alternative?
+
+* [Develop a question](https://fpf.tools/B.5.QD:4.2) by changing a contribution while preserving every finding. For [overlapping intervals](https://fpf.tools/B.5.QD:5.3), find both a change that escapes observation and an edit that cannot be made. Can we edit every interval whose sum we can find? Compare the groups of boundaries in the two drawings.
+* [Construct another explanation of a delay](https://fpf.tools/B.5.2:15.1) before choosing the next measurement. [Find a restriction on generation](https://fpf.tools/C.40:4.2) even when every proposal passes.
+* [Choose what to teach](https://fpf.tools/C.39.SMS:4.6) when someone can check a supplied answer but cannot yet build one. [Start from an earlier success](https://fpf.tools/Library.Reference:7.2).
+
+## 20 December 2026 — Which argument can we revise once for several uses?
+
+- [Find the common step in two different arguments](https://fpf.tools/C.39.SMS:4.3.2). Two changes can remove two permissions but disable a construction only once. [When will one revision actually save work](https://fpf.tools/C.39.SMS:4.6)?
+- [Decide which choices must stay together before minimizing switches](https://fpf.tools/C.39.RO:4.5.1). A permitted setting can be unavailable on the device. Check what the next [editor can produce](https://fpf.tools/C.30.ASV:4.5a) or [search can select](https://fpf.tools/C.40:4.8.3).
+
+## 20 December 2026 — How can I invent a method the old search could never propose?
+
+- [Start from the check you would make on the result](https://fpf.tools/C.39:4.3.4). What would you need to find? Could you choose it first?
+- [Change what a parser can read and how to generate compatible programs](https://fpf.tools/C.40:4.11.4). Work out when the new search would favour some designs simply because it has more ways to construct them.
+- [Remove repeated work inside each independent choice](https://fpf.tools/C.39.SMS:4.4). When one source supports several claims, derive a different way to divide the work.
+
+## 20 December 2026 — What could the next developer still build?
+
+The old answer still works. A restriction has just been lifted. Can the next developer now produce an alternative that the old search never proposed?
+
+- [Design a question that makes a new choice possible](https://fpf.tools/C.22.1:9). [Find who can change the search](https://fpf.tools/C.22.1:7.1) before prescribing training.
+- [Decide which losing variants to keep](https://fpf.tools/C.40:4.12.2) while you can still recover them. Work out what a change of permissions or a new division into groups could bring back. [When would another failure change the next choice?](https://fpf.tools/C.40:4.12.1)
+- [Restore a source of evidence](https://fpf.tools/C.39.SMS:4.4). Find which arguments become possible and how to build one without listing them all.
+
+## 20 December 2026 — What can we still decide from a total?
+
+A report gives the total weight that passed. We later need to know how much could have come from one site. [What should we ask for before the records disappear?](https://fpf.tools/Library.Reference:1.1.5)
+
+- [Separate possible contributions](https://fpf.tools/C.29.1:4.4.1.2) when whole lots pass or fail together. [Bound the gain of changing the rule](https://fpf.tools/C.28:4.10.2) even when jobs have different weights.
+- For a new delivery, [find the attainable amounts](https://fpf.tools/C.29.2:4.3.1) and [decide what to send before the final order arrives](https://fpf.tools/C.29.3:4.3.1).
+
+## 20 December 2026 — Would changing the first choice help?
+
+A repair team is considering a change to its routing rule. Can we assess its effect before collecting each dispatcher's proposal? [Start with the earlier tests](https://fpf.tools/Library.Reference:1.1.5).
+
+- [Derive the effect of reversing a binary choice](https://fpf.tools/C.28:4.10.1). With more routes, [bound the gain of one rule over another](https://fpf.tools/C.28:4.10.2) and locate the missing comparison.
+- [Check what asking for a choice changes](https://fpf.tools/C.28.CM:5.3). [Trace open connections without listing paths](https://fpf.tools/C.28.CM:4.4), including selection into a report.
+- [Recompute the next proposal](https://fpf.tools/C.28.MR:4.3) when an earlier change alters what the search learns.
+
+## 20 December 2026 — What could we still do when the reading arrived?
+
+A later measurement can settle whether a limit held earlier. Could the operator have relied on it at the time? [Start with the decision](https://fpf.tools/Library.Reference:1.1.6).
+
+- [Find how far each observation reaches](https://fpf.tools/C.27:3.5). Check consistency, cover the interval and tell when two different histories fit the readings. [Recover the simpler sampling rule](https://fpf.tools/C.39.SMS:4.2) and see what it loses.
+- [Distinguish freshness from usefulness](https://fpf.tools/C.27.TA:4.5). [Find the last opportunity to act](https://fpf.tools/C.27.RTA:4.4.1), the reports worth keeping for that judgement and where to resume testing if the work changes.
+- [Time the next check](https://fpf.tools/C.44:4.5). Detecting a change after it happens and acting before it could happen require different evidence.
+
+## 20 December 2026 — Why did reversing the checks change the results?
+
+In the [preceding edition](https://github.com/ailev/FPF/tree/899ac396996f34a3e426567a17772e8a9bb269ad) you could put checks in an order that preserves both observations and the means to act. What if **both orders work, yet they give different results**?
+
+[Start with the cases that reached each test](https://fpf.tools/Library.Reference:1.1.6). With only the totals on the same cases and free pairing, you can [calculate the minimum number of conflicts with fixed answers](https://fpf.tools/C.26.1:4.4.1). If the question concerns cooperation, [find out whether anyone used the first result and in which decision](https://fpf.tools/C.26.2:4.3.1). Before spending scarce capacity on another observation, [work out how much the response will need](https://fpf.tools/C.26.3:4.5.1).
+
+With evidence for fixed answers but records from just one order, [bound the load after a switch](https://fpf.tools/C.26.1:4.4.1) and identify which skipped tests could still affect your decision. A revised search may also need proposals that the old search never generated.
+
+For questions that change subsequent answers, [derive a prediction about disagreement](https://fpf.tools/C.26:4.6) and find out which answers would distinguish two explanations that fit the same incomplete records.
+
+## 20 December 2026 — Can we still act on the test result?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/8da411d35e951ad3bb317f9a15823a2e5af6a15d) asks how to secure a trial. Once it is allowed, [what will be left for the repair](https://fpf.tools/Library.Reference:1.1.6)?
+
+[Work backwards through the calls](https://fpf.tools/C.24:4.1) to find the space to reserve and when a change of order helps. [Compare space requirements at the two ends of a range](https://fpf.tools/C.25:18.2) when the calls meet the stated conditions. After delivery, [bound the number of requests meeting every target](https://fpf.tools/C.25:19.3) and identify records that would settle a remaining doubt.
+
+## 20 December 2026 — Who still needs help after a successful delivery?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/74d9f7c4bb06c1d30dce757bbd8bc1d23df34ab8) asks who could change the search after a handover. [A customer may get the right result](https://fpf.tools/Library.Reference:1.1.5) while the workshop lacks the means to repeat a test.
+
+* [Whose choice was it](https://fpf.tools/C.22.2:2.2)? Separate a limit on the workshop from a claim about the technician. [Did the difficulty persist between inspections](https://fpf.tools/C.22.PFR:4.5.1)? Count the fewest changes that could have restored access even briefly.
+* [What would allow a review after a refusal](https://fpf.tools/C.23:4.2.1)? A trial may have been [discarded, screened out before testing or never generated](https://fpf.tools/C.23:4.3). The difference determines who can help.
+
+## 20 December 2026 — Who can change the search after the handover?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/99349ba7aab84a1540ce03a38a4a90170028cf98) shows where to resume a search after a change in evaluation. [Who can do the next part](https://fpf.tools/Library.Reference:1.1.5) if the supplier used to do it?
+
+* [Can one preparation cover all the changes](https://fpf.tools/C.22.1:7.1)? Find a change that defeats every proposal the old generator can make. [What did the successor work out before anyone showed them how](https://fpf.tools/C.22.1:9)?
+* [Every claim has a replication](https://fpf.tools/C.21:6.1). Did one team reproduce them all? With only the totals from several tests, [bound the number who qualified and decide what else you need to name one](https://fpf.tools/C.2.2:4.3.1).
+
+## 20 December 2026 — Which choices can we revisit after a source withdraws?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/22e3c62ff056821cda4bba06e1b25ceea8d96058) shows how to recover an earlier state from later observations. [What if the comparisons that guided a search change](https://fpf.tools/Library.Reference:1.1.5)?
+
+* Two closest matches can disappear together. [Keep enough information to recover novelty](https://fpf.tools/C.17:4.1) when a supplier withdraws its designs. Also [distinguish the first viable version from the first passing test](https://fpf.tools/C.17:9.2).
+* When a team minimizes the worst time across tests, [which choices could change together](https://fpf.tools/C.18:4.4.5)? Find the withdrawals those choices require without trying every subset.
+* [Reconsider the same attempts in order](https://fpf.tools/C.40:4.12.1). The same number of proposals can pass, yet different ones can win. If each winner becomes the next parent, [find the first change](https://fpf.tools/C.40:4.8.3) and establish [whether a missing result can affect your decision](https://fpf.tools/C.40:4.8.2).
+
+## 20 December 2026 — What was true before the test?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/48c2259603b168ac033890b9268e996570e8228f) helps you choose a test by what you can still do afterwards. [What if the test changes the very thing you want to measure](https://fpf.tools/Library.Reference:1.1.6)?
+
+* A [hint](https://fpf.tools/C.16:8.3.2) can change an answer or teach a method. [Bound the fraction who could already do the work](https://fpf.tools/C.16.MR:5.2). [Find out who chose the method](https://fpf.tools/C.44:4.6) while the unaided attempt is still observable.
+* [Work back through the change](https://fpf.tools/C.16.IR:4.2). Two readings of a [changing voltage](https://fpf.tools/C.16.IR:5.1) can still settle a question about the first moment, even when neither gives the original value.
+* [What should the inspector record before washing the parts](https://fpf.tools/C.16.RM:4.3)? When someone else will see the rest of the batch, [calculate the fewest distinct messages](https://fpf.tools/C.29.1:4.4) needed to answer a single yes or no question.
+
+## 20 December 2026 — What can we still do after the test?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/166b04736f760725f4d95c82e80434f0702da4b2) helps you reconsider a verdict. Before commissioning a new test, [try the next action](https://fpf.tools/Library.Reference:1.1.5). Two tests can reveal exactly the same thing and leave you with different choices.
+
+* [Compare the options after each test with acting now](https://fpf.tools/C.11:4.2.2). A [useful report](https://fpf.tools/C.11:5.1) can come from a test you should decline. Sometimes you can [settle the choice without pricing the test](https://fpf.tools/C.11.DUA:5.2).
+* [Find what the recipient must learn](https://fpf.tools/C.39:4.3.4). [Calculate the loss from combining readings](https://fpf.tools/C.11:4.2.2) in one message. An instruction can suffice for today's choice and leave too little to revise it.
+* [Preserve the next developer's ability to make the change](https://fpf.tools/C.40:5.15). Before discarding either of two repairs, [check what they achieve together](https://fpf.tools/C.43:5.1). Restoring a report helps little if the opportunity to act has gone.
+
+## 20 December 2026 — Who qualifies under a revised rule?
+
+The [preceding edition](https://github.com/ailev/FPF/tree/c555ea81b045cde099fed2e0d3afa51ea69c8281) helps you change a test behind a verdict. Before applying it to the old list, [ask who might never have reached the test](https://fpf.tools/Library.Reference:1.1.5).
+
+* If you relied on [one kind including another](https://fpf.tools/C.3.1:5), check both new entrants and lost qualifications. When dropping a requirement, distinguish [what an earlier refusal tells you](https://fpf.tools/C.3.4:5) from [what went untested](https://fpf.tools/C.3.A:7).
+* [Counts by circuit and by model](https://fpf.tools/C.3.2:7) can settle how many pumps qualify without telling you which ones. You can now [choose individual readings in advance](https://fpf.tools/C.29.1:4.4.1.1) or find what is certain from the totals you have. Need the records themselves? [Find the cheapest batches that cover every possible case](https://fpf.tools/C.3.3:7.2).
+* Two designs tied under the old rule. [Can you still make the next change from either](https://fpf.tools/C.40:4.12.1)? If the old selection left no way forward, [recover another parent, allow intermediate designs or change the generator](https://fpf.tools/C.40:5.15).
+
 ## 20 December 2026 — Can I change the method behind a verdict?
 
 The [preceding edition](https://github.com/ailev/FPF/tree/631f489d828ed509af44cec8033530b307c05e19) helps you reconsider a conclusion after handover. Suppose you also need to change **how you reach it**. [Start with what survived the handover](https://fpf.tools/Library.Reference:1.1.5).
