@@ -1,6 +1,49 @@
 # FPF Library changelog
 
-Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work.
+Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, consult the corresponding edition.
+
+## 22 December 2026 — How can I devise a method and recognise it in another field?
+
+[What if I devise the experiment myself?](https://github.com/ailev/FPF/blob/983e9b2ad2313607c9f04240f22bdf1957821dcc/CHANGELOG.md#L5-L11) The earlier account followed who supplied a decisive comparison. To devise one yourself, find what the explanations predict differently. [Change what you take as given](https://fpf.tools/C.39:4.3.4). Derive a requirement, make the changes work together or take an operation you already have and [find a question it lets you ask](https://fpf.tools/Library.Reference:9.1.1.1).
+
+* [Interpret, evaluate, infer, rewrite or execute](https://fpf.tools/Library.Reference:7.3.3). Which choices does a new expression leave to its user? What can a learnt skill or a physical interaction provide? [Try varying the operation and its grounds separately](https://fpf.tools/C.39:5.5).
+* [What if a choice at one place forces choices elsewhere?](https://fpf.tools/MATH.9:4.4) Follow the consequences and test what can hold together. This lets us [devise local rules for joint action](https://fpf.tools/C.32.LCA:4.4) and [tell when agreement in distribution is insufficient](https://fpf.tools/Foundational.Reference:3.5).
+* [Which explanations can one argument replace?](https://fpf.tools/C.39.SMS:4.4) Start with [what the practice already lets you do](https://fpf.tools/E.11:4.5.1). Follow a question about [Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3) back to control or a [loss of fitness gains](https://fpf.tools/C.40:4.2.5) back to development and inheritance.
+* [Where else must that response work?](https://fpf.tools/Library.Reference:1.1.2) Follow the question into four practices. Derive which [losses together](https://fpf.tools/Library.Reference:1.1.7) defeat an ability, how much [independent variation](https://fpf.tools/Library.Reference:1.1.8) the parts can tolerate, [what a total conceals](https://fpf.tools/Library.Reference:1.1.9) and [which decisions better scores can force](https://fpf.tools/Library.Reference:1.1.10).
+
+[To build a synthesis](https://fpf.tools/C.39.SMS:4), find a relation from which the schools can derive their methods. Can one school also establish or change a condition another assumes? [To use one](https://fpf.tools/Library.Reference:1.1.2), start with the choice your practice leaves open. [To illustrate it](https://fpf.tools/E.7:4.1), locate the step your reader might miss. A synthesis can stay within a discipline.
+
+A researcher [checks whether findings jointly support a conclusion](https://fpf.tools/RMP.7:4.4). A writer [finds where the reader will need to make that inference](https://fpf.tools/NSTD.3:4). To teach a method, [give readers the grounds for the choice](https://fpf.tools/E.8:4.2.1.3). To test independent choice, leave it to them.
+
+If you used the earlier examples, revisit the conclusion you took from them. The [tracking error and permitted target shifts](https://fpf.tools/C.32.LCA:4.4) replace the workshop example. A signal sufficient for one safe action can still cost the planner freedom. Where you [compare two mixes](https://fpf.tools/C.16.IR:4.4.1), check the weight of each observation before pooling. When tracing selection, [keep any unattributed contribution separate](https://fpf.tools/C.40:4.2.5).
+
+## 21 December 2026 — Learning to choose and pass on a way of reasoning
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8e0d525010b8a6c078c8f8154ede7273234106db/CHANGELOG.md#L5-L12) left us with two good tests and a question. Who devised them? [Try exchanging one word between two observations](https://fpf.tools/Library.Reference:9.3.2.2). See how an investigator can invent a test, a teacher can show how to choose one and an editor can accidentally teach a shortcut.
+
+* [Before drawing the table](https://fpf.tools/A.6.3.RT.OE:4.1.1), ask what putting the notes together might reveal. [Who supplied the comparison](https://fpf.tools/C.2.8:4.1)? A helpful arrangement can [change the evidence of how someone chose](https://fpf.tools/C.37:4.3). In [explanation design](https://fpf.tools/EXD.5:4.2), try changing what the example makes easy.
+* [Two demonstrations that work separately can together teach the wrong rule](https://fpf.tools/E.23.CDI:4.2.2). Work back from the shortcuts that would fail on the next problem. Find which records to keep even when the learner may see other examples too. [What can a learner do before a cue](https://fpf.tools/HCD.12:4.2)?
+* [When arranging help](https://fpf.tools/IS.7:4.4), decide who should notice the occasion and who can provide the means. [Follow the choice into a shared practice](https://fpf.tools/CB.14:4.6). [What has another participant acquired](https://fpf.tools/C.36.MC:4.5)? To [keep the practice teachable](https://fpf.tools/C.36.RP:4.6), consider what each group will still have when its teachers leave.
+
+## 21 December 2026 — What else does this choice commit us to?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/9c36962c6aa02f5e6e475f0b05f67e9c00e3e23b/CHANGELOG.md#L5-L15) asked which distinctions we need to invent a test. [Now let another investigator choose how to judge the tests](https://fpf.tools/Library.Reference:1.1.2). Can you still decide what to record on your own? Work forwards from the freedom you offer, or back from the first case where it would cost you the result.
+
+* [Before shortening an account or withdrawing a tool](https://fpf.tools/Library.Reference:1.1.7), try the omissions together. Even if every case still has a solution, you may lose the clue you need to choose it. [Find which losses together would do that](https://fpf.tools/C.40.OP:4.4.1). If the clue disappears on handover, check whether the same later rule will work across the earlier choices.
+* [When partners need freedom to adapt](https://fpf.tools/Library.Reference:1.1.8), derive which preparations leave room for which continuations. [Start from the options you need on either side](https://fpf.tools/C.32.LCA:4.4) and find two lists neither side can enlarge on its own. A private cue to one partner may free the other to do more.
+* [Before attributing a gain to a practice](https://fpf.tools/Library.Reference:1.1.9), change the rates and the mix of participants in both orders. Include people who gained access through the change. [Which results can share a counter](https://fpf.tools/C.16.IR:4.4.1) depends on which mixes you will compare and whether you need a rate or just a verdict.
+* [Before rewarding a higher score](https://fpf.tools/Library.Reference:1.1.10), follow the approvals it would force. [Derive the least the rule must accept](https://fpf.tools/E.13:4.5.1). Two local approvals can admit a case a joint decision would exclude. If the work itself improves, check what others could now do to earn the same report. A record of two good tests can still hide who devised them.
+
+## 21 December 2026 — What can we learn once across schools?
+
+“What has to stay the same?” asked which premises must concern the same thing. Now ask what could still differ. A reviewer can seek a study that separates two explanations, a designer can devise the missing comparison, and a teacher may need to leave that choice to the learner. [Build their common argument](https://fpf.tools/C.39.SMS:4.2) and [turn it on the method of synthesis itself](https://fpf.tools/C.39.SMS:5.1).
+
+* [Accumulate knowledge in search](https://fpf.tools/Library.Reference:9.1.1.1). C.40 already connected selection, variation and transmission. Now [derive which trials you must still be able to produce](https://fpf.tools/C.40:4.2). Before discarding a losing variant, ask which explanation you could test with it. Revisit that choice when a new operation opens a new question.
+* [Trace what successors learnt](https://fpf.tools/C.36:4.2). Matching frequencies in examples and new reviews can hide opposite effects of showing explanations more often. [Distinguish what lets a practice start from what lets it persist](https://fpf.tools/C.36.RP:4.6). [Find an example that separates the rules a learner could have inferred](https://fpf.tools/E.23.CDI:4.2.2).
+* [Examine what an expert preserved when revising a proposal](https://fpf.tools/CMP.7:4.8). If an architecture changed during training, check whether the rules for changing it also evolved.
+* [Decide what can be discarded](https://fpf.tools/A.15.9:4.3). Can a surviving trial [rule out several hypotheses at once](https://fpf.tools/A.16:5.2)? For fixed scores, groups and usable variants, C.40 now derives how few to keep to reveal a contrast after any additions. Inventing the next trial takes more. [Choose what to share early and which lines to keep independent](https://fpf.tools/C.40:4.12).
+* [Change related quantities together](https://fpf.tools/C.37.MM:4.4). What lets a musician recover an interval can also [link the offsets of two gauges](https://fpf.tools/Library.Reference:1.2). [A new performance](https://fpf.tools/C.40.OD:4.9) can reveal what the singer follows while leaving the original pitches unknown.
+* [Make a relation easier to read](https://fpf.tools/C.2.8:4.6). Where does changing the representation help without adding facts? When does [a learner’s challenge to the criterion](https://fpf.tools/MKT.Application:5.5) [change what others will be taught](https://fpf.tools/Engineering.Reference:21.8)?
 
 ## 21 December 2026 — What has to stay the same?
 
