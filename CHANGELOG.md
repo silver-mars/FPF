@@ -1,6 +1,137 @@
 # FPF Library changelog
 
-Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, consult the corresponding edition.
+Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
+
+## 23 December 2026 — What could I discover if I had to do without it?
+
+[Previously](https://github.com/ailev/FPF/blob/301d7546e218d19d78fdea7544f2cdfa3defee22/CHANGELOG.md#L5-L9) a rejected draft suggested another use. Now a success can reveal [what has become indispensable](https://fpf.tools/B.5.RR:4.3.1). [Invent a challenge](https://fpf.tools/C.40:4.6.1) that keeps the move possible and closes other routes. [What does joining the schools give us?](https://fpf.tools/C.39.SMS:4.4)
+
+[Give the next group room to discover](https://fpf.tools/C.36.RP:4.6). [When can I help?](https://fpf.tools/C.27.RTA:4.4) [What does the offer itself reveal?](https://fpf.tools/C.44:4.6) [Return to your own search](https://fpf.tools/Library.Reference:9.1.1.1).
+
+## 23 December 2026 — What can I invent from rejected drafts?
+
+[Which alternatives might I have missed?](https://fpf.tools/Library.Reference:7.3.3) [Previously](https://github.com/ailev/FPF/blob/49f987879e4ea2c665cc332894469e8fcff9bfb1/CHANGELOG.md#L5-L9) we traced what reached comparison. Now use a [refusal](https://fpf.tools/C.39:4.3.4.5) to find what a draft needs and what it can already supply. [How many unfinished steps must I allow?](https://fpf.tools/C.40:4.11.1)
+
+[One working note](https://fpf.tools/B.5.WN:4.3) can start the search. [Change the question and the reading together](https://fpf.tools/C.39.SMS:4.6) to find a contribution both missed. [Can the next teacher](https://fpf.tools/C.36.RP:4.6) arrange for someone else to discover the need?
+
+## 23 December 2026 — Which alternatives never reached comparison?
+
+[What have I already decided by making proposals this way?](https://fpf.tools/Library.Reference:7.3.3) Try [a rival explanation](https://fpf.tools/B.5.2:4.2), recover [what a rejected variant could help make](https://fpf.tools/C.18:4.3) or [find a school that dispenses with an operation](https://fpf.tools/C.39.SMS:4.2.1) I took for granted.
+
+[Previously](https://github.com/ailev/FPF/blob/620df6f19d278dd12a638fb45eb77343b883fc80/CHANGELOG.md#L5-L9) we asked how to invent a missing operation. [How much of my earlier choice can I recover](https://fpf.tools/C.40:4.8.4) if I know the winner but only some rivals? [How many different tests](https://fpf.tools/C.22.1:7.2) might we select now if one ranking still has to explain those choices?
+
+## 23 December 2026 — How can I make the means to change my method?
+
+[Start from the work the new operation would make possible](https://fpf.tools/Library.Reference:7.3.3.3). What part could I obtain just once and use to build the rest? [Find a way to start](https://fpf.tools/B.1.1:4.4), [develop the operation](https://fpf.tools/C.39:4.3.4.4) and [see what remains possible when help ends](https://fpf.tools/C.36.RP:4.6). An author can [use a provisional distinction to find the sources needed to revise it](https://fpf.tools/C.39.SMS:4.2).
+
+[Previously](https://github.com/ailev/FPF/blob/96db921553555cb37fe28ef622164f236afd5f5d/CHANGELOG.md#L5-L9) we asked how to pass on the ability to invent. [What can be left out of a check](https://fpf.tools/C.41:4.2) once the answer follows? Distinguish [making a substitute work](https://fpf.tools/Library.Reference:9.1.1.1) from explaining the earlier success.
+
+## 23 December 2026 — How can I pass on the ability to invent a method?
+
+[Build a method and a challenge together](https://fpf.tools/C.40:4.6). The same move helps an author [separate two achievements](https://fpf.tools/C.39.SMS:4.2), a practitioner [design a checklist](https://fpf.tools/C.41:0.1) and a teacher [reveal what preparation made possible](https://fpf.tools/E.23.CDI:4.2.2).
+
+[Previously](https://github.com/ailev/FPF/blob/be44f3e0a94794c3b54913010c69957716d177db/CHANGELOG.md#L5-L9) we kept a choice open after a change. [Who can still invent the comparison](https://fpf.tools/Library.Reference:9.1.1.1) after translation? [Choose what to teach or redesign](https://fpf.tools/C.36.RP:4.4) before the original contributors leave.
+
+## 23 December 2026 — What should I keep for an invention I cannot yet name?
+
+[Compare arrangements of working material](https://fpf.tools/Library.Reference:7.3.3.4). [Invent a question from notes](https://fpf.tools/B.5.WN:4.3), [choose parents for further variation](https://fpf.tools/C.40:4.12.1) and [reopen a synthesis](https://fpf.tools/C.39.SMS:4.4). Where would a replacement make you choose before you had learnt enough?
+
+[Previously](https://github.com/ailev/FPF/blob/c874dc8a99e8a6dd8e6f053577b4af7a3d4386d4/CHANGELOG.md#L5-L9) we considered how to change a prepared method. [What can we retain](https://fpf.tools/C.40.OP:4.2) when even the next task is open?
+
+## 23 December 2026 — What can a synthesis help me change for myself?
+
+[Evaluate and improve a synthesis](https://fpf.tools/C.39.SQ). Judge what its users can explain, derive together and change for themselves. [Which scales apply?](https://fpf.tools/C.39.SQ:4.4) [Did the revision help?](https://fpf.tools/C.39.SQ:4.5)
+
+[Previously](https://github.com/ailev/FPF/blob/017297a3f7493cd835ae898adebc5fa179576877/CHANGELOG.md#L5-L9) we asked what might prompt a new inquiry. [Specialise a method](https://fpf.tools/Library.Reference:7.3.3.4) while preserving the ability to revise it. [Find what is worth learning](https://fpf.tools/E.23.CDI:4.2.1) when a shortcut changes what you get to practise. [Which parts of a synthesis](https://fpf.tools/C.39.SMS:4.6) can several schools learn together?
+
+## 22 December 2026 — What would give me a reason to look again?
+
+[Previously](https://github.com/ailev/FPF/blob/4f2ece17f0a03994781037126715cf2840540941/CHANGELOG.md#L5-L9) we varied a successful search. [What might I never think to check?](https://fpf.tools/Library.Reference:9.4.6) [Challenge the reason for skipping a source](https://fpf.tools/B.5.PI:4.1). Could you still reach and use it in time? [Practise the missing first move](https://fpf.tools/Library.Reference:9.3.2.2). [To test independent inquiry](https://fpf.tools/C.39.RQ:4.1.1), preserve an attempt before the hint.
+
+## 22 December 2026 — How can I change a search that keeps succeeding?
+
+[What kept the result right?](https://fpf.tools/Library.Reference:9.1.1.1) Was anything corrected? If so, [use the correction to invent another method](https://fpf.tools/C.39:4.3.4.4). Otherwise [vary what has always worked](https://fpf.tools/C.40:4.6). [Choose what to keep](https://fpf.tools/C.40:4.2) so another investigator can develop a rival and compare the two. [Can the next synthesis author discover what your explanation left to a specialist?](https://fpf.tools/C.39.SMS:4.6.1)
+
+[Previous edition on separating changes that can stand alone](https://github.com/ailev/FPF/blob/c744398eb0c3b88f94d50bad0ee2d75b509ef8c4/CHANGELOG.md#L5-L7)
+
+## 22 December 2026 — Which changes should reach practitioners together?
+
+[Previously](https://github.com/ailev/FPF/blob/ee3cbde7297ce8a02f8e733674c94b0f711e3b19/CHANGELOG.md#L5-L7) we considered how to devise methods. When changing them, [which choices can we leave to separate designers](https://fpf.tools/C.31:4.1.1)? [Find what practitioners can adopt separately and compare release sizes](https://fpf.tools/C.32.MWA:4.3.1). The same method can survive a change that makes its [explanation unreachable](https://fpf.tools/E.8.ML:4.3.1). See [what follows for FPF](https://fpf.tools/E.4.FPF:4.1) and [where to start in another practice](https://fpf.tools/Library.Reference:10.1). Before relying on a calculation, [check what the move to a concrete problem has already settled](https://fpf.tools/C.39.QR:4.2).
+
+## 22 December 2026 — Which way of thinking should I learn?
+
+[Previously](https://github.com/ailev/FPF/blob/4d32e969f2e96638b4d659020faa63d944a80d7e/CHANGELOG.md#L5-L7) we asked how to try another method. How could I [invent a family of them](https://fpf.tools/Library.Reference:7.3.3.3), even working alone? [Choose what to work on](https://fpf.tools/C.39:4.3.4.4). Follow a change forward, bring the question back or build the connection into the work. Derive [what to compute](https://fpf.tools/C.29.2:4.3), [what can already be done](https://fpf.tools/C.29.3:4.3), [what to retain for a future discovery](https://fpf.tools/C.40:4.2) and [which contribution to seek in another school](https://fpf.tools/C.39.SMS:4.2). [What can a successor still invent and pass on?](https://fpf.tools/Library.Reference:9.3.2.2)
+
+## 22 December 2026 — Can I learn from a change and still try another?
+
+[Previously](https://github.com/ailev/FPF/blob/622724ea01b9597ad49a71b11ee47d856591d315/CHANGELOG.md#L5-L7) we turned an action into a question. [What if asking spoils the next attempt?](https://fpf.tools/B.5.QD:4.2.2) [Keep what you learn and recover the choice](https://fpf.tools/C.39:4.3.4.3). This tells a designer [which settings can be changed freely](https://fpf.tools/C.37.MM:4.4), a researcher [where to restart a comparison](https://fpf.tools/C.40:4.7) and an author [when to reconsider exclusions as well as categories](https://fpf.tools/C.39.SMS:4.6). [What would let a successor invent another trial?](https://fpf.tools/Library.Reference:7.3.3.2)
+
+## 22 December 2026 — What can I ask when everything works?
+
+[Previously](https://github.com/ailev/FPF/blob/4285082fef323a93a1483f847984505fa719e479/CHANGELOG.md#L5-L7) we worked back from a correction. Even without one, [turn a familiar operation into a new question](https://fpf.tools/B.5.QD:4.2.2). What could you tell after taking that step? When today’s answers agree but tomorrow’s would differ, [find out whether you can anticipate the difference](https://fpf.tools/C.40:4.6). A synthesis author can [combine one school’s operation with another’s observation](https://fpf.tools/C.39.SMS:4.3) and [derive what to retain when revising a review](https://fpf.tools/C.39.SMS:4.6). [Which new questions could you devise by thinking differently?](https://fpf.tools/Library.Reference:9.4.6)
+
+## 22 December 2026 — How could I have noticed that for myself?
+
+[Previously](https://github.com/ailev/FPF/blob/796483ef63b197dd502b5025f063656607e797a8/CHANGELOG.md#L5-L7) we asked which decisions to revise together. Now [work back from a correction](https://fpf.tools/C.39:4.3.4) to what could have led you to question a decision. Use the difference between starting an inquiry and knowing its answer to [write a note you can find](https://fpf.tools/B.5.WN:4.4), [take over a choice from a helper](https://fpf.tools/E.23.CDI:4.2.1), [find another school](https://fpf.tools/C.39.SMS:4.5.1) and [decide when to seek advice during search](https://fpf.tools/C.40:4.10). [What can the next practitioner learn to do independently?](https://fpf.tools/Library.Reference:9.3.2.2)
+
+## 22 December 2026 — What should change together?
+
+[Previously](https://github.com/ailev/FPF/blob/8ad8b02cf9829ff9f53603a43fe6dd233293a54a/CHANGELOG.md#L5-L7) we asked what choices a design leaves open. [Decide what to share](https://fpf.tools/C.39:4.3.4) while developing it. [One argument can explain two methods](https://fpf.tools/C.39.SMS:4.6) even when their users must decide separately. [Prepare a new variation](https://fpf.tools/C.40:4.11) without changing the current result. Which changes will still be possible [after translation](https://fpf.tools/Library.Reference:7.3.3)? [What should selection preserve and what should you teach a successor to devise?](https://fpf.tools/Library.Reference:9.1.1.1)
+
+## 22 December 2026 — Can I specify what I need by describing the tests?
+
+[Previously](https://github.com/ailev/FPF/blob/b6766d4c804f33f950c4f4fa7d403b44edae62ee/CHANGELOG.md#L5-L7) we showed how to invent a trial that distinguishes two explanations. Now [start from the tests](https://fpf.tools/C.39.RQ:4.1.1) and work out what a designer can still choose. [An extra input](https://fpf.tools/Library.Reference:9.1.1.1) can let a rule respond differently where the old design forced the same answer. [Reconsider the checks](https://fpf.tools/B.5.RR:4.3) when widening the search. Which failure can now pass, and which useful alternative might the revised test exclude?
+
+## 22 December 2026 — Can successors change the search itself?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/505994c15d24ba07e821fba8f6ca7583a24a0c5d/CHANGELOG.md#L5-L9) asked how partners learn to read a sign. [Start with two successful pairings](https://fpf.tools/Library.Reference:9.1.1.1). What did the test supply for the design, or the teacher for the learner? [Devise a comparison](https://fpf.tools/C.40:4.2) by changing one contribution. [Replace a missing sign](https://fpf.tools/Library.Reference:7.3.3.1), [reopen selection](https://fpf.tools/C.40.OD:4.9) and work out [who can now choose the next problem](https://fpf.tools/C.40.NP:4.3). [Passing on the comparison](https://fpf.tools/C.36.RP:4.4) can still leave its invention to the previous teacher.
+
+## 22 December 2026 — Will the same sign work with a new partner?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8e40339cbe88178d220bdc428439b142b773a1ba/CHANGELOG.md#L5-L9) showed how [selection can suggest a rival explanation](https://fpf.tools/Library.Reference:9.3.2.2.1). Now ask [what the partners learned to do together](https://fpf.tools/Library.Reference:7.3.3.1). A reply can correct an action today and change how someone reads the same sign tomorrow.
+
+[Could a record of objections replace a critic?](https://fpf.tools/Library.Reference:9.1.1.1) Change the inventor’s reply. Who can still devise the test it calls for? In teaching, [decide who should get the cue and when](https://fpf.tools/Library.Reference:9.3.2.1).
+
+## 22 December 2026 — What can successors discover from our successes?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/8c629dde30dfc75ef15a48ec82313a90a6e018de/CHANGELOG.md#L5-L9) asked who devised a comparison. Now [work back from who selected the material](https://fpf.tools/Library.Reference:9.3.2.2) to an explanation you might have missed. An editor can hide how one person chose and give away the answer to the next.
+
+[Can a teacher’s successes teach a rule the learner ranks lower?](https://fpf.tools/E.23.CDI:4.2.2) Use the learner’s preferences to find which comparison needs another source. Before replacing a method, [check how its next challenger could get a trial](https://fpf.tools/Library.Reference:9.3.7).
+
+## 22 December 2026 — Can someone else change the way we search?
+
+[The preceding edition](https://github.com/ailev/FPF/blob/5da65e6986f79fc64e5fa4a797f26996c0a24ac1/CHANGELOG.md#L5-L11) showed how to reopen a choice inside a method. [Compare two variants](https://fpf.tools/Library.Reference:9.1.1.1). Which differences mattered when you chose between them? Even variants that tied can leave the next investigator different ways to test an explanation.
+
+[Try both replacements together](https://fpf.tools/C.40:4.2). With a new generator and a new test, can the successor still make and examine a variant that reveals the difference? A newly possible change can also [open a new problem](https://fpf.tools/C.40.OD:4.9) and alter what is worth keeping.
+
+## 22 December 2026 — How can I change the way I devise methods?
+
+[The previous edition](https://github.com/ailev/FPF/blob/9dd3fb15baa77c8cbfe25ca6df820d70c0c4274f/CHANGELOG.md#L5-L24) explained how to link changes when building a method and separate them when investigating how it works. You can still start from a correction you make almost without thinking. Try omitting it. What did it restore, and when was that needed?
+
+[C.39 §4.3.4](https://fpf.tools/C.39:4.3.4) now starts one step earlier. What have you been taking for granted as a single operation? Leave part of it open. If two uses must reflect one choice, keep the result. If the input can still change, compare building the operation in advance with waiting to obtain a single answer. If several processes can undo a correction, work out which events should trigger it. You can do this before putting the problem into words.
+
+[Library.Reference §7.3.3](https://fpf.tools/Library.Reference:7.3.3) connects these choices to programming, inference and physical design. A question about what a program returns can become a search for an input or the invention of part of the program. A rule about when to act may require detecting what actually changed. If you already use a sign to convey a decision, check whether the performer can revisit it when the grounds change. A successful reconstruction alone cannot tell you how the author thought.
+
+## 22 December 2026 — What can I still choose when conditions change?
+
+[The preceding account](https://github.com/ailev/FPF/blob/50938fb9bf4983689185df854daf4c2a14510a82/CHANGELOG.md#L5-L17) explains how to devise a method. A worked answer can still hide the choice you need to make. Where the earlier treatment gave the author’s answer first, look for what justifies it, when to reconsider it and where you can stop.
+
+* **Search.** [A different rival might win in each situation](https://fpf.tools/C.18:4.4). That can keep a candidate off every later front. Before dropping it now, compare the commitments you can make before clarification and the switches that will still be possible.
+* **Control.** To leave the planner [every safe option](https://fpf.tools/C.32.LCA:4.4), distinguish two sender readings whenever the same planner reading could accompany both and the lists of options would differ. [Design the messages together](https://fpf.tools/C.32.LCA:4.4.1) using what the sender can tell. If even the two readings together leave the list uncertain, no message based on the sender’s reading can recover it. One safe response can require less communication.
+* **Learning.** [Follow a missing contribution back to what it needs](https://fpf.tools/HCD.8:4.4). If every step requires the prior completion of another step in the cycle and none is complete, preparation cannot start unaided. Naming the gap can finish a diagnosis. For an operating service, resolve it or find another route. Check who can handle simultaneous calls.
+* **Notation.** [Design the sign from the actions that must differ](https://fpf.tools/Library.Reference:7.3.3). What can the performer already tell apart? Supply the missing distinction. If the performer must judge, give access to the grounds and leave the judgement open. A correct reading can still leave evidence out of reach.
+* **Asset management.** [Do we save by combining the work?](https://fpf.tools/EAM.10:4.2) Compare attainable plans for the same service. To estimate savings from cost increments, compare the package increment with the sum of the job increments. Both plans must use the same baseline and the sum must represent the extra cost of the separate plan. Revisit sums of full estimates that may count continuing costs twice. A package price alone leaves the saving open.
+* **Synthesis.** [Set the proposed repetitions aside together](https://fpf.tools/C.39.SMS:4.4), as before. If a successor needs only the conclusion, one derivation can suffice. To preserve a choice of grounds, reconstruct each promised derivation with the evidence and permissions available to that school. When deriving a conclusion from a finite collection of implications, you can stop once you have it. Its absence when you stop early leaves the question open.
+
+**Writing and reviewing a method.** [A sound example can accompany faulty advice](https://fpf.tools/E.8:4.2.1.3). Before choosing a demonstration, justify the advice and its stopping rule for what practitioners can know and do when deciding. When in doubt, vary a condition the advice leaves open. Restore any missing condition at the point of choice and follow it to the next use. A reviewer can [test transfer independently](https://fpf.tools/E.21:4.3). If the reviewer had to invent a step readers need, restore that step in the method.
+
+A [worked application](https://fpf.tools/E.7:4.1) can carry the argument. In a [Reference](https://fpf.tools/E.11.DSG:4.2), give direct access to the reasoning at the first choice. [Let readers reach the method separately from the course](https://fpf.tools/E.11.PFP:4.4). When a direct answer suffices, a Readme can omit the [menu of examples](https://fpf.tools/E.11.PFP:4.3). When it offers a card, make the first choice possible from the card and its stated prerequisites.
+
+**Returning from an older GitHub bookmark?** A changed title can break the jump to a heading in `main`. These sections retain their identifiers. For the previous wording, open the [earlier edition](https://github.com/ailev/FPF/tree/50938fb9bf4983689185df854daf4c2a14510a82).
+
+* In Core, distinguish [work from a state promised for a given time](https://fpf.tools/A.2.3:4.1.1). For questions about whole lots, [identify possible contributions to a total](https://fpf.tools/C.29.1:4.4.1.2) or [choose a first increment before the target becomes known](https://fpf.tools/C.29.3:4.3.1). Recheck wording, permission to act and publication choices at [E.10:6.2.1](https://fpf.tools/E.10:6.2.1), [E.11.PUR:5.1](https://fpf.tools/E.11.PUR:5.1), [E.11.PFP:4.3](https://fpf.tools/E.11.PFP:4.3), [E.17.AUD.OOTD:4.2.a](https://fpf.tools/E.17.AUD.OOTD:4.2.a).
+* For design and learning, see [PSDA.13:5.1](https://fpf.tools/PSDA.13:5.1), [SYSE.2:4.5](https://fpf.tools/SYSE.2:4.5), [HCD.8:4.5](https://fpf.tools/HCD.8:4.5) and [HCD.26:5.1](https://fpf.tools/HCD.26:5.1). At [SYSE.35:4.3](https://fpf.tools/SYSE.35:4.3), an applicable stop rules out widening use even if a comparison favours the change. Keep the comparison for the question it answers.
+* For finance, governance, marketing and operations, see [FIN.18:4.2](https://fpf.tools/FIN.18:4.2), [CGOV.4:5.1](https://fpf.tools/CGOV.4:5.1), [MKT.13:4.4](https://fpf.tools/MKT.13:4.4) and [OPS.11.1:5.2](https://fpf.tools/OPS.11.1:5.2). When [revising an organisation](https://fpf.tools/OCE.14:4.2), [designing an experiment](https://fpf.tools/STR.7:4.4) or [keeping material for criticism](https://fpf.tools/RMP.4:4.2), first establish what suffices. To claim minimum cost, identify what you counted and rule out cheaper ways of meeting the same need.
 
 ## 22 December 2026 — How can I devise a method and recognise it in another field?
 
