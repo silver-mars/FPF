@@ -2,6 +2,124 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — What can we hand over and still put right?
+
+[Work back from a change you may need to make](https://fpf.tools/C.32.MWA.PP:4.5.1). [Either source can tell us that the draft missed a revision. What if we give up both?](https://fpf.tools/C.32.MWA.PP:5.7.3) [What will the next performer need to learn?](https://fpf.tools/C.40.JD:4.4)
+
+## 24 December 2026 — What work will the measure favour?
+
+[Design how goal measures guide the choice of work](https://fpf.tools/GOALS.10). When would one order of priorities work for every shift? When does a tie let an assistant drop part of an answer? For a different decision, [bound the number of recipients who got both parts of the result](https://fpf.tools/GOALS.2:4.3), even when you only have totals.
+
+## 24 December 2026 — Which work can we cancel when one order changes?
+
+[Find out when one job can serve several recipients](https://fpf.tools/OPS.11.1:4.4.1) and what the dispatcher must know before starting another. [Which cancellation frees the station’s 11:00 slot?](https://fpf.tools/OPS.11.1:5.7)
+
+## 24 December 2026 — What can each branch change on its own?
+
+[Find the support needed to keep decisions local](https://fpf.tools/STR.16:4.4.1). Two teams may both be free to order a test while only the scheduler can assign a slot. [What can they promise next week if this week's reservation goes unused?](https://fpf.tools/STR.16:5.5)
+
+## 24 December 2026 — What can a customer sign while the final choice is still open?
+
+[Find an offer the customer can choose today](https://fpf.tools/CUST.4:4.2.1). Getting an answer earlier can save a reservation. Asking for an earlier commitment can cost the customer a choice. [Should the next adaptation come from the supplier or the local team?](https://fpf.tools/CUST.Reference:5.2)
+
+## 24 December 2026 — Which work would we have to cut to take another order?
+
+[Find the combinations of time and resources that would suffice](https://fpf.tools/MA.10:4.2.1). We may already have a way to deliver. If a change is needed, [who can keep the time available](https://fpf.tools/Management.Reference:4.1) as others take up the service? [What would have happened without the change](https://fpf.tools/Library.Reference:1.1.9) can differ from what was possible then.
+
+## 24 December 2026 — What does learning add to a ready design rule?
+
+A different job can need a new design even though the old calculation works. [Find which changes defeat a common preparation](https://fpf.tools/C.40:4.7.1). [Work back from the feasible designs](https://fpf.tools/Foundational.Reference:7.4) to what someone must still be able to observe, remember or learn. [What can another workshop use without learning again?](https://fpf.tools/Library.Reference:4.3)
+
+## 24 December 2026 — Can we still use the changeover plan?
+
+You could already [reassess a changed test](https://fpf.tools/SYSE.19:4.1) and [allow time for recovery](https://fpf.tools/SYSE.11:4.1.1). Now [work back from service and change requirements](https://fpf.tools/SYSE.20:4.1.7) to find where the old plan is still usable, how late the test can start, what to arrange earlier and whether the next shift can still respond during it. A longer change window need not solve a shortage of standby capacity.
+
+## 24 December 2026 — Who will catch the next exception?
+
+[Redesign the work and its backup together](https://fpf.tools/C.32.MWA.PP:4.7.3). Decide which differences to investigate before handing over the work, [which commitments can share the same hour](https://fpf.tools/Library.Reference:9.2.8) and [how successors can find fresh work for others to learn from](https://fpf.tools/C.36.RP:4.6.1).
+
+## 24 December 2026 — What will this sign lead someone to do?
+
+[Design how signs guide thought and action](https://fpf.tools/C.45). Find what a familiar reading keeps you from noticing. [Develop a distinction you cannot yet name](https://fpf.tools/C.45:4.4) or work out [what a new partner will need](https://fpf.tools/Library.Reference:7.3.3.1). Decide [which judgement to leave to the learner](https://fpf.tools/C.45:4.7).
+
+## 23 December 2026 — What does a good answer leave open?
+
+[Try the next decision](https://fpf.tools/E.11.FIND:4) before extending a search. Decide [what help earns its cost](https://fpf.tools/E.11:4.6.3). When an explanation needs testing, [try to build a rival that fits the evidence](https://fpf.tools/B.5.RR:4.3.2) or find what rules it out. Learn [when separate changes suffice](https://fpf.tools/C.40:4.11), [which choices a translation may hide](https://fpf.tools/C.39.SMS:4.2) and [what to keep for a later revision](https://fpf.tools/C.39.SMS:4.4).
+
+## 23 December 2026 — What can I learn once and use across practices?
+
+[Find what several methods share](https://fpf.tools/Library.Reference:1.1.2) and [work out what to revise together](https://fpf.tools/E.4.PFAD:4.1.1). Decide [when that changes a discipline or a Suite](https://fpf.tools/E.4.DPF:4.0.1) and [which questions a revision left unanswered](https://fpf.tools/C.39.SQ:4.5). In human capability development, distinguish [finding the problem from solving one already chosen](https://fpf.tools/HCD.12:4.2). Check [what the invitation to act changed](https://fpf.tools/HCE.Reference:7).
+
+## 23 December 2026 — Which revisions can I leave to others?
+
+[I keep reopening the same question](https://fpf.tools/Library.Reference:7.3.3.4). Find what one change can undo and [build a way to finish and start again](https://fpf.tools/C.39:4.3.4.17). Derive [what each author needs to know about the other’s work](https://fpf.tools/C.31:4.1.1). Use it when [revising a synthesis](https://fpf.tools/C.39.SMS:4.6), [developing both sides of a comparison](https://fpf.tools/C.40:4.6) or [preparing another teacher](https://fpf.tools/C.36.RP:4.6).
+
+## 23 December 2026 — Must I make the same choice again?
+
+[Invent a way to continue when the old grounds for choosing are out of reach](https://fpf.tools/Library.Reference:7.3.3.3). [Find what must agree and what can vary](https://fpf.tools/C.39:4.3.5). Use the result to [change a teaching target](https://fpf.tools/C.40:4.7), [prepare a successor](https://fpf.tools/C.36.RP:4.4) or [ask what two schools could independently recommend](https://fpf.tools/C.39.SMS:4.3.1). [What did the help already supply?](https://fpf.tools/Library.Reference:9.1.1.1)
+
+## 23 December 2026 — What will I still be free to invent?
+
+[Find where a new method could take away a later choice](https://fpf.tools/C.39:4.3.4.17). Work back to what you could change while you still have the means. [Which edits can I guarantee if I can choose the operation but not its result?](https://fpf.tools/C.40:4.12.1) [Can the next group teach without us?](https://fpf.tools/C.36.RP:4.6) [Derive both decisions and apply the same reasoning to a synthesis](https://fpf.tools/C.39.SMS:4.6.1). [What should I pass on so the next author can discover a question?](https://fpf.tools/Library.Reference:9.1.1.1)
+
+## 23 December 2026 — The decision stands. What should I watch now?
+
+[Find what you could miss by saving work](https://fpf.tools/Library.Reference:9.4.6). [Arrange to notice a reason to revise while you can still act](https://fpf.tools/C.39:4.3.4.9). In a search, [decide which rejections to revisit](https://fpf.tools/C.40:4.2.10). In a synthesis, [discover a question left out by your own selection](https://fpf.tools/C.39.SMS:4.6). [Developing methods](https://fpf.tools/C.39:4.3.4) and [continuing a search](https://fpf.tools/C.40:4.2) now give direct access to the choices in each. Trace what the performer could choose and actually used.
+
+## 23 December 2026 — What did I take for granted when I succeeded?
+
+[Find a question in your own work](https://fpf.tools/Library.Reference:7.3.3.4) even when no one thing was supplied every time. [Find alternatives that together cover all the successes](https://fpf.tools/C.39:4.3.4.7). What could you devise with none of them supplied? [Keep the records needed to ask what was achieved without a given contribution](https://fpf.tools/C.40:4.2.6), even before you choose which to ask about. In a synthesis, [look for evidence of who chose the comparison](https://fpf.tools/C.39.SMS:4.2.1) and what the author could still have invented.
+
+## 23 December 2026 — Which choices did I lose when I combined the explanations?
+
+[Keep one decision and try to revise another](https://fpf.tools/Library.Reference:9.1.1.1). [Work back from a conflict](https://fpf.tools/C.39:4.3.4) to a request you could meet before. In a search, [find the proposals that force a refusal or prevent one](https://fpf.tools/C.40:4.2.3) and [decide which rules you need to change](https://fpf.tools/C.40:4.2.1). In a synthesis, [reopen the attribution while keeping the finding](https://fpf.tools/C.39.SMS:4.4). The same argument reveals which withdrawals of evidence or permissions would change your options.
+
+## 23 December 2026 — What can I still revise from a shorter account?
+
+[Start with a decision the instructions made for you](https://fpf.tools/Library.Reference:7.3.3.4). What else could you choose? [Derive the change or rebuild an input for the old procedure](https://fpf.tools/C.39:4.3.4.4). One reconstruction can serve even for future revisions whose exact results follow from what you kept. When several results would do, a different start for each request may be easier to find than one for all of them. Use this to [recover an editable parent](https://fpf.tools/C.40:4.11) or [decide which findings need rereading when revising a synthesis](https://fpf.tools/C.39.SMS:4.6).
+
+## 23 December 2026 — Could I still challenge a replacement?
+
+[My first move can change what I learn](https://github.com/ailev/FPF/blob/cbf55072d2aa56c4d6867ae97f55c37979cd16fb/CHANGELOG.md#L5-L9). How can I [devise a comparison](https://fpf.tools/C.39:4.3.4.5) that could overturn my choice? Even an operation that yields only familiar results can reveal a new difference.
+
+[Work back to a rival you might have to build](https://fpf.tools/C.40:4.6). Which [contributions from another school](https://fpf.tools/C.39.SMS:4.4) can you count on? [Reopen the search](https://fpf.tools/C.39.SMS:4.6) if it screened out the origin of the question. [What could you still change for yourself?](https://fpf.tools/Library.Reference:7.3.3.4)
+
+## 23 December 2026 — Can the work itself tell me what I need to know?
+
+[When I build a method](https://github.com/ailev/FPF/blob/afa51df0b5c61c4482adc9c937296d0c6752ab4b/CHANGELOG.md#L5-L9), I can [change the first action](https://fpf.tools/C.39:4.3.4.4) to reveal a difference or make it immaterial. [Which choices survive the change](https://fpf.tools/C.39:4.3.5) if I also have to explain the starting point?
+
+Use that question to [design what to generate before replacing a candidate](https://fpf.tools/C.40:4.12) and to [find out what a shared account owes to its author](https://fpf.tools/C.39.SMS:4.2). Which [selections](https://fpf.tools/C.40:4.2.3) and [challenges to a translation](https://fpf.tools/C.39.SMS:4.6) can a successor still make?
+
+## 23 December 2026 — Every attempt fails somewhere. Can I make one method that works?
+
+[Before setting a method aside](https://github.com/ailev/FPF/blob/2136d173acc693134aeac12117631dc33da0a37e/CHANGELOG.md#L5-L9), ask what you could do with its answer. Can you [choose between procedures or combine their proposals](https://fpf.tools/C.39:4.3.4.6)? If you must [repeat the work](https://fpf.tools/C.39.RO:4.3), would you build the method differently? What [smaller reserve](https://fpf.tools/C.40:4.12.1) could you build it from?
+
+[Two sound proposals can disagree](https://fpf.tools/C.29.1:4.4.3). Can you use what they agree on and still [lose the evidence you need](https://fpf.tools/C.40:4.2.3)? In a synthesis, [could each pair of schools share a meaning, yet no one meaning serve them all](https://fpf.tools/C.39.SMS:4.3.4)?
+
+## 23 December 2026 — What can I stop doing without losing the chance to reconsider?
+
+[Last time](https://github.com/ailev/FPF/blob/8f40232aa1b2eec5fad578ef4db9b5f35bd57d8a/CHANGELOG.md#L5-L9) we asked what you could still choose after revising a record. [Try to overturn your last reason for stopping](https://fpf.tools/C.39:4.3.4.4). Which [rejected candidates](https://fpf.tools/C.18:4.4.6) could change the next selection? What must you keep within reach? If you can retrieve the rest, [choose what to watch for](https://fpf.tools/C.44:4.2.1) in time to do it.
+
+In a synthesis, a [report without results](https://fpf.tools/C.39.SMS:4.2.1) could change what you can conclude from two other reports. Would your search ever find it? In open-ended development, [could you still build the challenge](https://fpf.tools/C.40:4.12) that would reveal the value of a discarded approach?
+
+## 23 December 2026 — Could I keep every answer and lose a choice?
+
+[Last time](https://github.com/ailev/FPF/blob/ee0121818df6dff4dd6fb2c106ba8ef132b59fd3/CHANGELOG.md#L5-L9) we looked for a reason to reopen a question. Before rewriting your notes or changing what you measure, [find a decision you could lose](https://fpf.tools/C.39:4.3.5). Would you still know [which source could settle an objection](https://fpf.tools/C.39.SMS:4.6) or [which parent you could adapt](https://fpf.tools/C.40:4.12)? [Design edits](https://fpf.tools/C.37.MM:4.4) that preserve the work you can do even when you cannot restore the original model.
+
+**Where should I look if I don’t know what to ask for?** Start with [what you would have to guess](https://github.com/ailev/FPF/blob/main/USING-FPF.md#choose-what-to-read). [Find a Pattern for Your Work](https://fpf.tools/E.11.FIND) follows that choice into the Library, a partner’s domain framework or the local practice you need to consult. [Judge the search advice separately from what readers can find with it](https://fpf.tools/E.11:4.6.3).
+
+## 23 December 2026 — How would I know what to look for?
+
+[Last time](https://github.com/ailev/FPF/blob/2518c6d3d0081f00da7bdc01c1570fdb1a088792/CHANGELOG.md#L5-L9) a correction suggested a better method. [What if everything seems fine?](https://fpf.tools/Library.Reference:9.1.1.1) [Find the question](https://fpf.tools/C.39.SMS:4.2.1) that would bring a discarded contribution back into consideration. [When can I finish without asking?](https://fpf.tools/C.39:4.3.4.1) If I could ask and you could warn me, [who can leave which jobs alone?](https://fpf.tools/C.44:4.2)
+
+[Start a search without a pattern name](USING-FPF.md#choose-what-to-read). [Evaluate the guidance and the find separately](https://fpf.tools/E.11:4.6.3). Can another group [discover the need in time to teach the next one](https://fpf.tools/C.36.RP:4.6)?
+
+## 23 December 2026 — Should I change the result or the way I make it?
+
+[Last time](https://github.com/ailev/FPF/blob/07c4297632fabab1a1c08873ade232ec47e5cc6e/CHANGELOG.md#L5-L9) a successful workaround suggested a new problem. Now [start from a recurring correction](https://fpf.tools/Library.Reference:7.3.3). [Trace it to a choice](https://fpf.tools/C.39.RO:4.3) and [try a different start](https://fpf.tools/C.39:4.3.4.4). Should I [change the generator or the selection](https://fpf.tools/C.40:4.2.5)?
+
+[Can I still change either choice separately?](https://fpf.tools/C.37.MM:4.4) In a synthesis [revise an explanation](https://fpf.tools/C.39.SMS:4.4) and [recover what you need to reread](https://fpf.tools/C.39.SMS:4.6) when you bring work back into consideration.
+
 ## 23 December 2026 — What could I discover if I had to do without it?
 
 [Previously](https://github.com/ailev/FPF/blob/301d7546e218d19d78fdea7544f2cdfa3defee22/CHANGELOG.md#L5-L9) a rejected draft suggested another use. Now a success can reveal [what has become indispensable](https://fpf.tools/B.5.RR:4.3.1). [Invent a challenge](https://fpf.tools/C.40:4.6.1) that keeps the move possible and closes other routes. [What does joining the schools give us?](https://fpf.tools/C.39.SMS:4.4)
