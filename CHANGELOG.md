@@ -2,6 +2,54 @@
 
 Each dated entry explains what changed for readers of FPF Library and links to the passages where they can use the revised methods. Read from your last edition forward to find changes relevant to your work. Links to live sections can open a later revision. For the exact wording, open the publication at the commit for the release you used. A link to the preceding release identifies the comparison. Check the date and contents in the publication history. A retrospective entry may first appear later.
 
+## 24 December 2026 — Which alternatives deserve another look?
+
+An objection can change what you expect to happen, how someone values it or the way you could obtain a benefit. [Trace what changes for whom](https://fpf.tools/PSDA.20:4.4) before revising a comparison. If you add a criterion, [find which alternatives can stay out of the Pareto comparison](https://fpf.tools/PSDA.8:4.5) and when you need to recover discarded ones.
+
+[The preceding edition](https://github.com/ailev/FPF/tree/941cab401fbc60e16fc88dc2c69f8b1618368ee7) distinguished keeping a whole from keeping its service. [Follow what each party needs from the others](https://fpf.tools/PSDA.Reference:2) to see whether a different way to supply that service would answer the objection.
+
+## 24 December 2026 — What must survive a replacement?
+
+A result can depend on something outside the whole. [Find out what belongs to it](https://fpf.tools/A.1:4.2.1) and how the whole itself could become part of a larger one. [Follow the question across different kinds of whole](https://fpf.tools/Library.Reference:1.2).
+
+[The preceding edition](https://github.com/ailev/FPF/tree/14ca9f804fef183c0a911184a83bdd921857fbe5) asked who can act on an answer. When the work calls for a new design, [distinguish keeping a particular whole from keeping its service available](https://fpf.tools/C.32:4). That distinction can change which designs to pursue and which earlier findings you can still use.
+
+## 24 December 2026 — The answer stands. Who can act on it?
+
+[The previous edition](https://github.com/ailev/FPF/tree/091fe472a0e908563c3c19ded5e4bf4e4fb1e1a3) explained how studies can challenge one another. When the records fit together in several ways, [find out what each participant needs before acting](https://fpf.tools/SIE.13:4.2.1). You may be able to explain the answer without settling every match. A duty to produce a particular record or to identify who owes a reply can call for [a more specific search](https://fpf.tools/KCAE.COMPOSE:4.2).
+
+After a correction, [trace the shared premise](https://fpf.tools/Engineering.Reference:24.11) and [recover the grounds that matter for each use](https://fpf.tools/SIE.13:4.7).
+
+## 24 December 2026 — Could all the studies agree for the wrong reason?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/e86652c2bce95fefcbdf483d45387927d22ad1e4) asked what we could still learn after giving advice. When one inquiry can shape what the others will find, [design studies that can challenge one another](https://fpf.tools/RMP.12). Decide what to share, what to vary and which evidence to keep before it disappears.
+
+For work already done, [find what the missing records could change](https://fpf.tools/RMP.5:4.2.1), [separate changes of material and analysis](https://fpf.tools/RMP.6:4.6.1) and [follow a disputed premise through the findings](https://fpf.tools/RMP.7:4.2). [Locate the correction](https://fpf.tools/RMP.9:4.1) before replacing a sound method.
+
+## 24 December 2026 — Should I ask before giving advice?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/d13c8db824f56011e9a02922b050fea0c7c1c846) considered what the learner still needs to do. Asking for an attempt can itself suggest an answer. [Would the advice add as much without the question?](https://fpf.tools/C.28.CM:4.6.2)
+
+[Decide what has to come first](https://fpf.tools/C.11.DUA:4.2.2) while you can still give useful help and obtain evidence. [Arrange follow-up](https://fpf.tools/PSDA.15:4.2) before the first contact when the comparison depends on it. You may have grounds for the advice even when its effect will remain unknown.
+
+## 24 December 2026 — What should I leave for the learner to do?
+
+[The preceding edition](https://github.com/ailev/FPF/tree/739cd60746a101db2acfc1920f1ba5bc96cb0924) explained how to keep a choice open. [When the usual help changes](https://fpf.tools/HCE.Reference:4.3), decide which choices a person still needs to learn to make and how to cover the work in the meantime.
+
+[Should learners try first or study someone else's attempt?](https://fpf.tools/HCD.6:4.2.2) Use what they can already do to [give them back the next decision](https://fpf.tools/HCD.9:4.4). For a [course](https://fpf.tools/HCD.28:4.3), work out who can tell which help is needed in time. When passing on a teaching practice, [check who can start and who can resume](https://fpf.tools/HCD.17:4.7).
+
+## 24 December 2026 — What does the next offer of help add?
+
+In [the preceding edition](https://github.com/ailev/FPF/tree/d890c0d145e706410d8dfda1d2f6b1d1a3bb6557), [IS.3](https://fpf.tools/IS.3:4) already helped recipients and providers construct a workable form of support. [C.46](https://fpf.tools/C.46) starts with what the recipient could do if they declined the rest. [What made that possible?](https://fpf.tools/C.46:4.2) The answer can change what you make available before anyone has to commit, even on a single job.
+
+[Who could be missing from the comparison?](https://fpf.tools/C.46:4.4) Work out when the results of people you no longer hear from could reverse it. Before waiting for requests, [find out who would know to ask](https://fpf.tools/IS.7:4.4). The [Library Reference](https://fpf.tools/Library.Reference:9.2.1) connects the choice with other ways of obtaining help.
+
+## 24 December 2026 — Multiscale ethics: what am I helping to achieve?
+
+In [the preceding edition](https://github.com/ailev/FPF/tree/23799eb0e8ff25ae71cddc2e0b5101f2f05235d8), D.4:2.1 already compared alternatives under different value judgements. [D.6](https://fpf.tools/D.6) starts before a complaint or dispute. Follow [what the parts and the whole make possible for one another](https://fpf.tools/D.6:4.2). [Could we keep what matters by changing how we work together, or by separating?](https://fpf.tools/D.6:4.4) Distinguish [giving up the end, refusing the means and declining your own part](https://fpf.tools/D.6:4.6).
+
+When the choice turns on who can put a loss right, [work back from the last effective remedy](https://fpf.tools/D.4:2.1.1). If keeping a fact private prevents someone from choosing the right action in time, change who acts or what the service requires. Before relying on fewer complaints, [check who could report a loss and what the missing outcomes could change](https://fpf.tools/D.5:2.1).
+
 ## 24 December 2026 — What can we hand over and still put right?
 
 [Work back from a change you may need to make](https://fpf.tools/C.32.MWA.PP:4.5.1). [Either source can tell us that the draft missed a revision. What if we give up both?](https://fpf.tools/C.32.MWA.PP:5.7.3) [What will the next performer need to learn?](https://fpf.tools/C.40.JD:4.4)
