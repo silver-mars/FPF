@@ -95,7 +95,7 @@ In CAD.1–CAD.4, *planner*, *tracker* and *layer* name functional contributions
 
 When the issue is timing, specify the measured quantity. A sensor may deliver a sample every 100 ms. A requirement that a valve begin opening within 300 ms of a pressure drop concerns an event and a physical response. It also depends on when the observation becomes usable, how and when the controller chooses, and when the actuator starts moving. A plotting convention that puts a slower trace above a faster trace establishes their display order. To claim a planning and a tracking layer in service, identify which implementation supplies the target and which uses it to correct deviations. For a proposed design, state that allocation as a design choice and test it against the timing requirement.
 
-Choose the detail of each model for the control question. If two plant states have the same planning description, could they require incompatible commands or give different answers about admissibility? Keep the distinction, establish a bound that settles the question for both, or identify the information needed before acting. When the decisions interact, check whether distinctions removed from their separate models determine which states, commands and delays are possible together. This gives the engineer grounds for using a reduced model at a particular layer. Control layers can use models of comparable detail or models that preserve different distinctions.
+Choose the detail of each model for the control question. If two plant states have the same planning description, could they require incompatible commands or give different answers about admissibility? An incompatible pair exposes a loss. To justify one command, check it across all states consistent with the report and through the required continuation ([CAD.5 §4.6](https://fpf.tools/CAD.5:4.6)). Keep the distinctions the task needs, establish a bound that settles the question across the group or identify the information needed before acting. When the decisions interact, check whether distinctions removed from their separate models determine which states, commands and delays are possible together. This gives the engineer grounds for using a reduced model at a particular layer. Control layers can use models of comparable detail or models that preserve different distinctions.
 
 | Recurring design question | What its Method constructs | Why the result can be needed independently |
 | --- | --- | --- |
@@ -246,7 +246,7 @@ An engineer with a simple controller that already serves the intended use can st
 
 When an existing loop tracks and rejects disturbances adequately, but abrupt or excessive commands violate constraints, command admission can be the remaining problem. [Garone, Di Cairano and Kolmanovsky's survey, §2.1 and §6.1](https://merl.com/publications/docs/TR2016-102.pdf) develops reference and command governors as additions before a stabilized loop. They modify commands using the current closed-loop state and predicted constraint admissibility, rather than merely applying a fixed low-pass filter.
 
-For the basic held-command construction, use a model whose state includes the plant and controller. Obtain a set of state-command pairs from which holding the selected command satisfies the constraints at all claimed future instants. A scalar reference governor selects an admitted step (the largest if attained and desired) along the line from the previous command toward the desired one; a command governor can optimize the command vector. The previous command supplies continuation only under the construction's admissibility and initialization conditions. Scalar search is smaller, while the restricted search direction can sacrifice response.
+For the basic held-command construction, use a model whose state includes the plant and controller. For each candidate command, hold it fixed in that model. From each proposed starting state, check the current limits and follow all allowed trajectories through the required interval. For continuing sampled operation, one way to cover an indefinite interval is to start with state-command pairs that meet the current limits. Keep the command unchanged. Remove a pair if the model permits no next step with that command or if any allowed transition leads outside the remaining set. Repeat. For an initial pair in a set that passes this successor test, induction justifies continued holding at the sampling instants. An unfinished elimination alone cannot justify it ([CAD.3 §4.4](https://fpf.tools/CAD.3:4.4)). A scalar reference governor selects an admitted step (the largest if attained and desired) along the line from the previous command toward the desired one; a command governor can optimize the command vector. The previous command supplies continuation only under the construction's admissibility and initialization conditions. Scalar search is smaller, while the restricted search direction can sacrifice response.
 
 As a control architecture option, a governor can preserve a qualified lower controller and avoid introducing a reduced planning model. Compare its reference distortion, progress and computation with the required task. If filtering makes the requested arrival time unattainable, constraint satisfaction alone has not solved that task. After a change to the lower controller, sensor or timing, check whether the governor model and its admissible sets still cover the realized behavior. Revise the model or sets wherever their premises no longer hold.
 
@@ -379,7 +379,7 @@ $$
 
 Here $u^a_k$ is the input applied during the update, which can differ from the requested command. Specify state or output constraints, input limits and the duration for which they must hold. The discrete guarantee covers sample instants; physical constraints between samples require a qualified intersample model and bound. A tracking problem can use deviation coordinates about a known reference; changes of that reference must remain in the model.
 
-For the direct construction below, $A,B,W,X_0$ are known, $W$ and $X_0$ are bounded, and the executed input is available to the estimator. Known actuator queues can first be included in the plant state. Unknown actuation error must be bounded and included in the model; an unbounded discrepancy between requested and applied input defeats the stated guarantee.
+For the direct construction below, $A,B,W,X_0$ are known, $W$ and $X_0$ are bounded, and the executed input is available to the estimator. Known actuator queues can first be included in the plant state. Account for actuation error wherever it affects a constraint, a state update or the observations used for control. If the discrepancy is unbounded, show that its relevant effects remain bounded before relying on the bounds below.
 
 State what is available **before** selecting $u_k$. A packet that arrives after that selection cannot support that action. Include sampling phase, transmission, computation and actuation timing in this account. Where the control argument relies on fresh updates, establish the maximum usable observation age and the gap between required samples. Delivery delay alone leaves the sampling interval open.
 
@@ -498,7 +498,7 @@ Full-state observability is sufficient for this construction, not necessary for 
 
 #### CAD.5:4.6 - Establish control under that information
 
-First establish that the observations and earlier executed inputs admit at least one history. Inconsistent observations call for checking the information model. Choose one action using the information available now and test it over all compatible possibilities. Include any bounded execution discrepancy in the disturbance or augmented state. When any $x\in X_k$ can occur with any $w\in W$, the robust inputs for the next-state requirement $R_{\mathrm{next}}$ are
+First establish that the observations and earlier executed inputs admit at least one history. Inconsistent observations call for checking the information model. Choose one action using the information available now and test it over all compatible possibilities. Check whether the limits apply to requests, applied inputs or both. For example, suppose a request $u$ results in $u^a=u+d$ with $d\in D$. For a limit $U_a$ on applied input, require $u+d\in U_a$ for every possible execution. In the tests below use $U$ for the requests satisfying that condition and any separate request limits. Include the effect $Bd$ in the disturbance as well. If every disturbance can occur with every execution error, replace the original $W$ by $W\oplus BD$. For coupled effects use the admitted joint possibilities or a conservative enclosure. Include persistent actuator state in the model when needed. Meeting the next-state constraint alone does not establish the applied-input limit. When any $x\in X_k$ can occur with any $w\in W$, the robust inputs for the next-state requirement $R_{\mathrm{next}}$ are
 
 $$
 \mathcal U(X_k)=
@@ -527,7 +527,7 @@ F R\oplus\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta\subseteq R,
 K(R\oplus(-V_\eta))\oplus\lbrace g\rbrace\subseteq U.
 $$
 
-Together with a valid uniform error bound, these conditions prove state and input admissibility by induction. For a stable $F$, one constructive candidate is the reachable sum of the forcing set $D_f=\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta$:
+With the applicable input and execution conditions included as above and a valid uniform error bound, these conditions prove state and input admissibility by induction. For a stable $F$, one constructive candidate is the reachable sum of the forcing set $D_f=\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta$:
 
 $$
 R_\infty=\bigoplus_{i=0}^{\infty}F^i D_f.
@@ -557,7 +557,7 @@ $$
 
 where $F=A+BK$, $H=AP+BQ-PA_p$, and $G=BR-PB_p$. The additional forcing $-BK\eta$ is the effect of acting on the estimate.
 
-Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. To certify the constraints using separate bounds, check every allowed nominal state and command for $\lbrace Pz\rbrace\oplus E\subseteq X$, and
+Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. Take $W$ and $U$ as in §4.6, including any execution error in both affected tests. To certify the constraints using separate bounds, check every allowed nominal state and command for $\lbrace Pz\rbrace\oplus E\subseteq X$, and
 
 $$
 \lbrace Qz+Rv\rbrace\oplus K E\oplus(-K)V_\eta\subseteq U.
@@ -930,7 +930,7 @@ Organizational hierarchies and biological analogies make layered pictures persua
 
 ### CAD.1:8 - Common Anti-Patterns and How to Avoid Them
 
-“Slow is accurate; fast is inaccurate” merges optimization quality, model fidelity and tracking error. State the quantity and comparison. “Three layers are necessary” replaces construction with a diagram; derive only the separations the problem needs. A planner that ignores actuator feasibility hands its original problem to the tracker; retain that interaction in the next construction.
+“Slow is accurate; fast is inaccurate” merges optimization quality, model fidelity and tracking error. State the quantity and comparison. “Three layers are necessary” replaces construction with a diagram; try a single loop when designing the controller. Which decisions can share the available observations and still take effect in time, including communication and computation (§4.2)? Separate them only where needed. When planning and tracking are separate, check which commands the tracker can execute with the available actuator capacity and constrain the plan accordingly.
 
 ### CAD.1:9 - Consequences
 
@@ -1223,7 +1223,7 @@ Separate invariant sets for the frozen modes are not sufficient by themselves. W
 
 #### CAD.3:4.2 - Translate error into planner and actuator constraints
 
-With $x=Pz+e$ and $u=Qz+Rv+Ke$, require
+The inclusions below use $x=Pz+e$ and applied input $u=Qz+Rv+Ke$. If the law gives a request instead, allow for execution error in the error dynamics and in every affected input limit (CAD.5 §4.6). For the stated applied input require
 
 $$
 Pz+E\subseteq X,\qquad Qz+Rv+KE\subseteq U.
@@ -1262,7 +1262,7 @@ When a bound is conservative, try retaining command correlation, phase-dependent
 
 For a finite duty, show that a permitted policy reaches the agreed terminal condition by its deadline and satisfies the constraints required along the way. Start with the admitted initial errors and bound the errors reachable at each successive instant under that policy. Check the applicable command and physical limits using the corresponding bound at each instant. The final bound may be sufficient even when it cannot be preserved for another step. Include a safe handover or shutdown if the duty requires one. Work may finish at a terminal state with no successor in the previous operating mode. For continuing operation, each decision must leave an admissible continuation. For the nominal update $z^+=A_pz+B_pv$, seek a set Z such that every admitted z has at least one permitted v with $z^+\in Z$.
 
-One construction repeatedly removes states without such a successor:
+Start with a set $Z_0$ of nominal states. To retain all feasible continuations, start for instance with all states appearing in $S$. Repeatedly remove states without such a successor:
 
 $$
 Z_{n+1}=
@@ -1318,7 +1318,7 @@ A decrease condition that applies only outside a threshold does not, in discrete
 
 For the held-reference case of CAD.2, $a=1/2,N=4,\delta=0.1$ give $E=8/75$. Since $|u|=(1-a)|e|$, a sufficient input bound is $4/75\approx0.05333<0.06$. Requiring $|r|\leq1-E=67/75$ also suffices for $|x|\leq1$. This position tightening is conservative: the scalar convex update can support less restrictive position arguments. It is not claimed to be the maximal command domain.
 
-Now double the requested average progression from 0.025 to 0.05 per fast tick while retaining four-tick held updates. Then $\delta=0.2$, $E=16/75$, and the sufficient input bound is $8/75\approx0.10667$. An initial jump from $x=r=0$ to $r=0.2$ commands $u=0.1$, which violates the limit. Saturating u changes the error dynamics and requires a new analysis.
+Now allow the reference to jump by up to 0.2 in either direction at the start of each four-tick block. Hold it constant for the rest of the block. This permits an average change of 0.05 per fast tick within each block. Then $\delta=0.2$, $E=16/75$, and the sufficient input bound is $8/75\approx0.10667$. An initial jump from $x=r=0$ to $r=0.2$ commands $u=0.1$, which violates the limit. Saturating u changes the error dynamics and requires a new analysis.
 
 For continuous joined segments with $|d_k|\leq0.05$, $E=0.1$ and $|u|\leq0.05$. Choose $|r_k|\leq0.9$ and initialize $|x_0-r_0|\leq0.1$. Then the stated state and input limits hold at every fast sample. Generate the next reference by clipping $r_k+d_k$ to the interval $[-0.9,0.9]$, with $|d_k|\leq0.05$. The choice $d=0$ is always available, so the reference domain has an explicit continuation. This proves model feasibility even at a boundary; it does not promise arrival at every requested target or continuous physical safety between samples.
 
@@ -1602,7 +1602,7 @@ Sum (8) over time. In the weighted norm, the sum of squared command changes is b
 
 ### CAD.4:12 - Relations
 
-Use the decomposition, connected dynamics and admissible commands from CAD.1, CAD.2 and CAD.3 wherever their conditions still hold. Use C.39 to construct the connected operations. Use [MMP.21 §4.1](https://fpf.tools/MMP.21:4.1) to test whether the participants can schedule the work and [MMP.22 §4.4](https://fpf.tools/MMP.22:4.4) to determine what each must receive, store and deliver in time. Take the resulting control design, its operating limits, performance, resource needs and unresolved constraints to the system architecture decision in [SYSE.6](https://fpf.tools/SYSE.6).
+Use the decomposition, connected dynamics and admissible commands from CAD.1, CAD.2 and CAD.3 wherever their conditions still hold. Use C.39 to construct the connected operations. Use [MMP.21 §4.1](https://fpf.tools/MMP.21:4.1) to check which scheduling decisions each participant can make in time and [§4.3](https://fpf.tools/MMP.21:4.3) to check whether the work fits the deadlines and shared capacity. Use [MMP.22 §4.4](https://fpf.tools/MMP.22:4.4) to determine what each must receive, store and deliver in time. Take the resulting control design, its operating limits, performance, resource needs and unresolved constraints to the system architecture decision in [SYSE.6](https://fpf.tools/SYSE.6).
 
 Use C.30.LCA to identify which dependencies the control structure view shows. Derive their effects on behavior in the control model. For an installation, establish which signals and commands the loop uses and how the plant responds.
 

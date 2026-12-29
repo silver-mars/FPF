@@ -105,11 +105,11 @@ Interpreting a payment under a contract can be part of deriving the remaining ob
 
 ## FDM.Reference:3 - Connect models by the financial question
 
-Begin with the decision the financial model will support. Identify the party, position or instrument and the date that matter. Work out which financial situations fit the available evidence and terms (FDM.4:4.3–4.4). If none does, resolve the conflict or leave the disputed conclusion open. Use an answer that holds throughout, even if the histories differ.
+Begin with what the recipient needs the model to establish or help them decide. Identify the party, position or instrument and the date that matter. Work out which financial situations fit the available evidence and terms (FDM.4:4.3–4.4). If none does, resolve the conflict or leave the disputed conclusion open. Use an answer that holds throughout, even if the histories differ.
 
-For a payment instruction, test whether the payer can choose whom to pay, how much and by which means with the information and authority it will have by the instruction deadline. If no choice works across the cases the payer still cannot distinguish, identify the facts that would separate them. Can the payer learn enough in time, or must the parties change the payment arrangements? For a promise that leaves other parties free to choose, test whether the payer can honour all the calls they are entitled to make together (FDM.2:4.4).
+For a payment instruction, test whether the payer can choose whom to pay, how much and by which means with the information and authority it will have by the instruction deadline. For each set of cases the payer cannot then tell apart, keep the instructions that work in all of them (FDM.2 §4.4). If none remains, what could the payer learn that would leave a workable instruction for each smaller set? Can the payer learn enough in time, or must the parties change the payment arrangements? For a promise that leaves other parties free to choose, test whether the payer can honour all the calls they are entitled to make together (FDM.2:4.4).
 
-When two models must work together, choose the detail on each side for the same decision. Two installments due to the same creditor in the same month can be combined for a question about the total due in that month, once their amounts, currency and inclusion are established. Before promising to pay each installment on time, work back from timely settlement through the chosen payment route to the deadlines for funds and authorization. To establish timely performance, the total paid during the month can conceal a late first payment. Match the settlements and their effective times to the installments. A reliable statement that both were settled by their due times can answer directly. An explanation of how the payment service achieved that result also needs the actions that brought it about.
+When two models must work together, choose the detail on each side for the same question. Two installments due to the same creditor in the same month can be combined for a question about the total due in that month, once their amounts, currency and inclusion are established. Before promising to pay each installment on time, work back from timely settlement through the chosen payment route to the deadlines for funds and authorization. To establish timely performance, the total paid during the month can conceal a late first payment. Match the settlements and their effective times to the installments. A reliable statement that both were settled by their due times can answer directly. An explanation of how the payment service achieved that result also needs the actions that brought it about.
 
 A model may group several entities, represent the other side of a contract or describe the position after settlement. To decide whether one model strictly refines another, fix the question and explain how the new model is read in the earlier one. Establish a feasible case of the new model, show that every such case satisfies the earlier assertions under that reading, and identify a formerly possible answer now excluded. Check the conditions attached to a sum. A replacement that allows payment without the security previously required can break the old rule even if it lists fewer payment amounts. When strict refinement holds, the earlier model is more abstract for that question. On returning to it, recheck any payment conclusion that relied on a condition the more abstract model leaves open. Two models can give the same yes or no about today's payment and permit different, even incomparable, sets of exact balances. [Compare models for refinement](https://fpf.tools/B.5.MR:4.2)
 
@@ -144,11 +144,11 @@ A financial service can depend on several kinds of relation. An agreement can co
 
 For a common funding facility, establish when the authorized allocator can identify the account to fund. A payment service may act under an existing mandate. If release requires a named officer’s approval, include the time needed to obtain it. A facility of 100 can meet a single request for 60 from either X or Y if the authorized allocator can learn the payee and direct the funds there in time. If funds must be reserved by account in advance and cannot move later, a guaranteed 60 at each possible account would require 120. If both may call simultaneously, one timely message still leaves the facility 20 short.
 
-A scenario forecast can use stated assumptions. To assess the probability of timely service, specify whose requests count. Allow for both demand and the ability to respond. Identify the cases in which one feasible plan ensures timely service. Their combined probability is a lower bound on success under that plan. If the bound meets the target, the plan qualifies. Covering every possible case gives a bound of one for that population. [Dated funding](https://fpf.tools/FIN.2:4.4) · [Shared claims](https://fpf.tools/FIN.23:4.3)
+A scenario forecast can use stated assumptions. To assess the probability of timely service, specify whose requests count. Allow for both demand and the ability to respond. Try one feasible plan using only what each participant can know and do in time (FDM.2 §4.4). In which cases does that plan ensure timely service? The probability that at least one of those cases occurs is a lower bound on success under that plan. Count any overlap only once. If the bound meets the target, the plan qualifies. Covering every possible case gives a bound of one for that population. [Dated funding](https://fpf.tools/FIN.2:4.4) · [Shared claims](https://fpf.tools/FIN.23:4.3)
 
 ## FDM.Reference:5 - Practical gain, cost and evidence
 
-A useful model resolves the question at the scope of the recipient's decision. A finding for one party can finish a request about that party. For a promise to several parties, return that finding to the promise and establish what their rights and the common resources permit together. A payment report may need only a corrected party reference or a distinction between due and paid. A service design may need to locate who actually uses a score. A disputed obligation may require the applicable institutional rule and evidence of the event it recognizes.
+A useful model answers the recipient’s question at the required scope. A finding for one party can finish a request about that party. For a promise to several parties, return that finding to the promise and establish what their rights and the common resources permit together. A payment report may need only a corrected party reference or a distinction between due and paid. A service design may need to locate who actually uses a score. A disputed obligation may require the applicable institutional rule and evidence of the event it recognizes.
 
 Detailed models take time to build and maintain. Begin with what existing accounts establish. Add detail when a plausible difference matters to the requested finding or action. The result can be a supported position or model, a finding that nothing changed, or a precise limit on what is known.
 
@@ -457,7 +457,7 @@ Check the following for the stated use of the boundary.
 2. Group membership follows an identified criterion adequate for that question.
 3. Liability, control, support, permission and expected behavior remain distinct where their differences matter.
 4. An aggregate retains the necessary time, currency, restrictions and applicable composition rule.
-5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible. For a promise to fund others’ draws, one plan must serve every combination the terms allow.
+5. A claim of available funding has adequate support for timely usability, and unresolved premises remain visible. For a guarantee covering all permitted draws, one plan must serve every combination the terms allow. For a probability target, test that target under one feasible plan (§4.4). Check any individual guarantees as well.
 
 ### FDM.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -764,7 +764,7 @@ Use SIE.3–6 to construct and connect models. Use [Management Accounting (MA.4)
 
 ### FDM.4:0 - Use this when
 
-Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim. Use it also when the balance is known but the way it arose could change the next decision.
+Use this pattern when a financial action is reported as complete and you need to establish what, if anything, changed. Approval, sending an instruction, posting an entry and settlement can each support a different claim. Use it also when the balance is known but the way it arose needs explaining or could change the next decision.
 
 Establish the effect of the action or event on the relevant financial position. Give the supported change, the supported absence of that change or the particular effect still unresolved. Include the remaining position when the question needs it. Where the evidence leaves several possibilities, establish what holds across them and which difference still matters.
 
@@ -812,7 +812,7 @@ Use the dates that matter to the question. The occurrence, effective date, posti
 
 **What did the service undertake to do?** Follow the work up to each event the undertaking requires. To count effects, match the records of different stages of the same action and apply the rule for each affected obligation. One action can fulfil several obligations and several records can attest to one fulfilment. An adequate confirmation of the result can settle a question about the balance. For an explanation of how the service produced it, recover the connecting actions as well (§5.1).
 
-If sources disagree, compare their subjects, dates and meanings. Investigate a remaining factual discrepancy when the requested conclusion needs it and the inquiry can resolve it at justifiable cost. Otherwise report the supported result and limit. Use a source for the claim it can establish.
+If sources disagree, compare their subjects, dates and meanings. Carry out any required check or explain what prevents it. For an optional inquiry, weigh what it could establish about a remaining discrepancy against the cost and delay. Report the supported result and its limits. Use a source for the claim it can establish.
 
 When relying on a missing entry, identify every route to the effect in question and what it would have left in the records by the cutoff. If the effect would necessarily have left a detectable entry, its absence rules out that effect. Establish the scope and completeness of the search. When registration is required for the effect, establish whether registration itself took place. Its confirmed absence rules out the effect under that rule even if the parties completed every other step. Other grounds can rule out a route directly, including a date outside the period in which the relevant provision could have had effect (§5.1).
 
@@ -927,7 +927,7 @@ A transaction log is sufficient when it already supplies adequate evidence for a
 
 For an actual financial change, apply FPF’s distinctions among duties, permissions and communicative acts. Use ADM.3 and ADM.9–10 when the case turns on effectivity, usable provision or fulfillment. These distinctions help determine what a decision, message or record can establish.
 
-Apply §§4.2–4.4 to the effect the user needs. Stripe distinguishes [funds available for payout from receipt at the bank](https://docs.stripe.com/payouts). Its [payout status](https://docs.stripe.com/api/payouts/object) can change from `paid` to `failed`. Use the provider’s actual rules and timing. When all remaining histories give the same balance, report it and preserve any uncertainty about the route. Investigate further if a remaining premise matters to the requested finding or downstream use and the inquiry is worthwhile.
+Apply §§4.2–4.4 to the effect the user needs. Stripe distinguishes [funds available for payout from receipt at the bank](https://docs.stripe.com/payouts). Its [payout status](https://docs.stripe.com/api/payouts/object) can change from `paid` to `failed`. Use the provider’s actual rules and timing. When all remaining histories give the same balance, report it and preserve any uncertainty about the route. Complete any required investigation. For further work at your discretion, weigh what it could add to the finding or its use against its cost.
 
 Under the [UNIDROIT Principles 2016][UPICC], Arts. 8.1 and 8.3–8.5, check eligibility for set-off, the notice and the obligations it covers. Where these rules apply, set-off takes effect at notice and discharges both obligations up to the smaller amount. An agreement providing for automatic netting can change the event to look for. In §5.2 a search confined to bank receipts could therefore miss a discharge.
 
@@ -1063,7 +1063,7 @@ Check the following for the service contribution claimed.
 
 ### FDM.5:8 - Common Anti-Patterns and How to Avoid Them
 
-**Calling score accuracy a financial return.** Establish the receiving use, relevant comparison and financial consequence.
+**Calling score accuracy a financial return.** Follow the score to whoever could act on it in time (§4.2). Whose financial position or access to funds could that action change? Compare the effect with what the parties could achieve without the score on the terms available then. To attribute an actual gain, establish how the score was used, what would otherwise have happened and what changed (§§4.3–4.4).
 
 **Requiring the tool supplier to be the final decision maker.** Locate the actual receiver and the supplier's contribution to that receiver's work.
 

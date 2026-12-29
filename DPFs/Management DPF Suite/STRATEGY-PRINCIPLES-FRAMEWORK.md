@@ -56,7 +56,7 @@ Search the Keywords & Search Queries column for a working difficulty or result. 
 | :--- | :--- | :--- | :--- | :--- |
 | 6 | [STR.5 - Generate Strategic Directions](#str5---generate-strategic-directions) | Stable | *Keywords:* direction, unsettled contribution, strategic filter, beneficiaries, exclusions. *Queries:* "What could be worthwhile when no contribution is settled?" "Which proposals fit this direction?" Distinguish a provisional problem/contribution from a direction and its conditional filter. | STR.3 and STR.4 where material; C.40.NU, C.40.PC for leads and problem/contribution; adequate C.40.DC, C.40.JF results |
 | 7 | [STR.6 - Construct Strategic Option Families or Develop Reusable Material for Strategic Exploration](#str6---construct-strategic-option-families-or-develop-reusable-material-for-strategic-exploration) | Stable | *Keywords:* options, families, unknown Method, material development, diversity, stepping stones, target transfer. *Queries:* "How can we find a credible way to obtain this contribution?" "What can this reusable material become?" "What changes when a way meets another problem?" Recover explained whole candidates or examined continuations with gaps and carrying costs. | STR.5 and STR.8; FPF C.38, C.18 where their claims apply |
-| 8 | [STR.7 - Decide Whether and How to Experiment While Preserving Strategic Options](#str7---decide-whether-and-how-to-experiment-while-preserving-strategic-options) | Stable | *Keywords:* experiment, inquiry, evidence value, exposure, stop. *Queries:* "Will another test change this choice enough to justify its burden?" "Can current evidence settle it?" Use current evidence when it settles the question. Design a bounded inquiry when the answer it can supply is worth its full cost. | STR.6 and STR.8; FPF C.11, C.11.DUA; PSDA.7 |
+| 8 | [STR.7 - Decide Whether and How to Experiment While Preserving Strategic Options](#str7---decide-whether-and-how-to-experiment-while-preserving-strategic-options) | Stable | *Keywords:* experiment, inquiry, evidence value, exposure, stop. *Queries:* "Could another test improve what we can explain or decide enough to justify its burden?" "Can current evidence settle it?" Use current evidence when it settles the question. Design a bounded inquiry when the answer it can supply is worth its full cost. | STR.6 and STR.8; FPF C.11, C.11.DUA; PSDA.7 |
 | 9 | [STR.8 - Relate Capabilities, Dependencies, Business Models, and Initiatives](#str8---relate-capabilities-dependencies-business-models-and-initiatives) | Stable | *Keywords:* capability, business model, dependencies, initiative, provider. *Queries:* "What must actually work to deliver this contribution?" "Is the gap in skill, access, organization or means?" Connect the promise to feasible or missing contributions. | STR.5 and STR.6; results from OCE, HCD, SYSE and OPS; FPF E.18.NET for a needed cross-flow network |
 
 **Part III - Compare and Commit Within Authority**
@@ -225,7 +225,7 @@ Use evidence appropriate to the claim that matters and any professional guidance
 
 Corporate language can privilege commercial return, executive authority and measurable effects. A personal or public-service use may have different purposes and decision holders. Preserve those differences instead of copying SensorCo's criterion.
 
-Available evidence and visible participants can hide an affected group, tacit work or unpriced burden. Look for evidence of affected interests, hidden work and burdens that could matter to the answer. Take a relevant objection to its source when its grounds are unclear.
+Available evidence and visible participants can hide an affected group, tacit work or unpriced burden. [Follow the work or proposal](https://fpf.tools/STR.10:4.2) through delivery, possible failure, recovery or withdrawal. Who would have to take on work or lose something they rely on? Check whose interests and efforts the records cover. Seek missing evidence from the people affected where they can supply it. If the grounds for a relevant objection are unclear, go back to its source.
 
 ## STR.Reference:8 - Conformance Checklist - Correct use of the connected language
 
@@ -248,7 +248,7 @@ These questions connect the pattern-specific answers. Reuse a qualified local re
 
 **Strategy as a forecast deck.** A single expected future replaces comparison. Use discriminating futures only where they change a choice, its grounds or the protection it needs.
 
-**Experiment by default.** More activity is treated as learning. Compare the attainable answer, whole burden and a sufficient decision on current evidence.
+**Experiment by default.** More activity is treated as learning. What can we already establish or decide? Before adding a trial, [ask what each possible outcome would tell us](https://fpf.tools/STR.7:4.1). What could we still do by the time we find out? Would what we could learn or do differently justify the full burden and delay? Keep any checks that are due.
 
 **Direction as permission.** A fitting initiative borrows authority from an adopted slogan or filter. Establish the commitment and required conditions before relying on the initiative as authorized.
 
@@ -318,7 +318,7 @@ The synthesis keeps five connected questions distinct: retaining and selecting u
 
 Independent purposes need not imply independent choices. STR.16 §4.4.1 takes a change one branch values and asks what others must be able to do if it occurs. An earlier booking, a timely message or moving a decision to the party that can act may preserve the opportunity. The resulting arrangement can change which purposes are worth pursuing together.
 
-A change in technology can also give us a reason to reconsider the purposes themselves. [What became possible, and for whom](https://fpf.tools/STR.17:4.5)? What could we now investigate, provide or learn to do without the present supplier? [Compare the new direction with continuing the old one](https://fpf.tools/STR.18:4.1). A lack of support can force a change of commitment while the direction remains worthwhile.
+A change in technology can also give us a reason to reconsider the purposes themselves. If no use is in sight, [start from what the technology can do](https://fpf.tools/STR.17:4.2). Who had to wait, pay for a substitute or give up for lack of that operation? [What became possible, and for whom](https://fpf.tools/STR.17:4.5)? What could we now investigate, provide or learn to do without the present supplier? [Compare the new direction with continuing the old one](https://fpf.tools/STR.18:4.1). A lack of support can force a change of commitment while the direction remains worthwhile.
 
 What if a change puts a promise at risk? If a branch declines its part, which obligation will survive? A recipient may still need the promised result. [Work back from that promise](https://fpf.tools/STR.16:4.4.1) to the means of covering a refusal. If the missing contribution was a way to make the *next* change, today’s service can continue while a direction for next year has to be reconsidered.
 
@@ -409,7 +409,7 @@ Feasible contributions and means connect the explanation to what can actually be
 
 A justified choice compares the whole alternatives and their consequences, including displaced work and the cost of keeping later options open. STR.9 and STR.10 support that comparison. STR.7 asks whether an attainable result could change the choice or improve its grounds enough to justify the work. We may have sufficient evidence to choose, narrow the undertaking, prepare for a later decision or stop. Under STR.11 establish which commitments have actually been authorized. For each participant check who can commit their time and grant the required access, and which obligations can be met together.
 
-**What can we conclude after preparation?** Identify the decision each finding could change. Work out what the remaining uncertainty could still change. Work back from each binding requirement. Which undertaking must satisfy it? Before carrying a limit or a result from an investigation into the work it examines, establish why it applies to that work. If a bound rules out every way under consideration, we can exclude them all without an exact estimate. If the bound leaves some ways open, establish whether any of them can actually meet the requirements together. Seek further information when it could improve the choice enough to justify the work and delay ([§5.1](https://fpf.tools/STR.18:5.1)).
+**What can we conclude after preparation?** Which question does each finding answer? What could the remaining uncertainty change about the conclusion or decision? Work back from each binding requirement. Which undertaking must satisfy it? Before carrying a limit or a result from an investigation into the work it examines, establish why it applies to that work. If a bound rules out every way under consideration, we can exclude them all without an exact estimate. If the bound leaves some ways open, establish whether any of them can actually meet the requirements together. Meet the requirements of the investigation. Weigh further inquiry against what it could add to the finding or choice, allowing for the work and delay ([§5.1](https://fpf.tools/STR.18:5.1)).
 
 A negative answer can be the whole gain from preparation. Before recommending what remains, check the reasons for retaining it over the other live alternatives. Did we exclude those alternatives on grounds the finding has just changed? A service trial, a continuing offer and a decision to stop supplying a product can have different conditions ([§5.1](https://fpf.tools/STR.18:5.1)).
 
@@ -537,7 +537,7 @@ Frame the requested strategic question at the smallest scope that retains the co
 
 Ask what has become difficult, newly possible or no longer credible. Connect the concern to a result for its beneficiary, such as continuing reliable inspection, entering a new customer relationship, sustaining access to a public service or protecting a person's livelihood while developing a new practice.
 
-Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Preserve the fact while keeping more than one response available.
+Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Keep the observation. If the direction is still open, what would recipients gain or lose if we continued as we are? Could different support for the present work restore what they need (§4.2)?
 
 Identify the kind of concern. An actual loss of the ability to serve a customer differs from a forecast of that loss or an opportunity to serve a different customer. Where the choice is unresolved, establish whether the difficulty is present or prospective. This distinction determines whether the next answer should address an existing difficulty, a possible future or a newly available contribution.
 
@@ -551,7 +551,7 @@ When considering a next-day repair service, the dispatcher may report a customer
 
 Distinguish that subject from the means and participants whose development it may need. A more changeable product may still wait months for organizational approval; a trained specialist may still lack access or support. Ask which contribution or working condition limits the proposed direction. A small change in support for existing work may be sufficient.
 
-Start from the strategic subject and the decision the recipient has to make. Follow a dependency across the proposed boundary when its conditions could change that decision or its grounds. A supplier can itself depend on another provider, or several branches can rely on one contribution. Follow those relations as far as the question requires. An effective grant or a common constraint may already settle the question. Keep the subject whose direction is at issue distinct from the systems, work and methods on which it depends.
+Start from the strategic subject and the question the recipient needs answered. Follow a dependency across the proposed boundary when its conditions could change the answer, its grounds or the decision. A supplier can itself depend on another provider, or several branches can rely on one contribution. Follow those relations as far as the question requires. An effective grant or a common constraint may already settle the question. Keep the subject whose direction is at issue distinct from the systems, work and methods on which it depends.
 
 At a given composition scale, decide which differences the model must retain to distinguish the available directions and their grounds. Enlarge the inquiry to a whole, its constituents or their interaction when a conclusion depends on how contributions combine. A provider can be outside the enterprise and still determine what the enterprise can deliver. Tracing that dependency does not make the provider a constituent. The same subject can need a different model for another question.
 
@@ -632,7 +632,7 @@ A completed frame identifies any comparison still needed.
 
 ### STR.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. Recover the contribution sought and retain a serious alternative. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
+**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. If the direction is open, ask what users need to be able to do. Could different support for current work enable that? Keep serious alternatives open and use STR.5 if you need to develop one. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
 
 **The document becomes the strategic subject.** Reorganizing a strategy deck can improve communication while leaving the organizational choice unresolved. Name what will change for the organization or its beneficiaries.
 
@@ -1361,7 +1361,7 @@ Growth and novelty are not universal strategic purposes. A professional may pref
 
 **A technology as strategy.** “Use AI” supplies no receiving contribution. Explain whose result improves, how it is obtained and what sustaining it demands.
 
-**Projects mistaken for directions.** Training, a platform and a customer visit are counted as three strategies. Recover the contribution they jointly support, then compare a materially different account.
+**Projects mistaken for directions.** Training, a platform and a customer visit are counted as three strategies. Ask who could use the result of each project and what they could then do. Which projects support the same contribution? If another direction is needed, try varying the recipient or the way the work could continue within the agreed constraints. Compare any alternatives by the contributions they could sustain (§§4.1–4.2).
 
 **A filter that admits everything.** Every attractive proposal qualifies as innovation. Test whether the rule distinguishes proposals whose eligibility differs or remains unresolved. Refine it where that distinction matters to the intended choice.
 
@@ -1497,7 +1497,7 @@ Enter coupled problem-and-way search directly when several working problems and 
 
 Recover or develop ways through section 4.4. For a proposed transfer, identify the relation that made the way effective at the source, which target conditions it requires and what result the target recipient needs. An applicable rule and evidence of those conditions can support a forecast before anyone has tried the way there. A suitable earlier performance can establish what happened there and can inform a forecast when the conditions carry over. For a commissioned trial, secure the permissions and means, carry it out and assess the results. Propose a further trial where the attainable answer warrants the burden and delay. Say what the grounds establish about prospective use or about the performance that occurred, according to the question.
 
-Use that result to choose the next problem or way change: recover a missing target condition, narrow the requested result, revise the operation or stop the unsupported transfer. Return the examined problem–way combinations and any remaining question worth pursuing. Try only transfers whose attainable contribution warrants their burden. If an existing way already answers the fixed target problem adequately, use it without generating more problems.
+Use that result to choose the next problem or way change: recover a missing target condition, narrow the requested result, revise the operation or stop the unsupported transfer. Return the examined problem–way combinations and any remaining question worth pursuing. For additional trials of a transfer, weigh what each could establish against its burden. If an existing way already answers the fixed target problem adequately, use it without generating more problems.
 
 Searching more densely within a fixed set of characteristics is different from changing what results and differences count. Use C.18's possibility-space distinctions when the project makes an open-ended-search claim. For example, a newly relevant customer-local result can warrant a new family rather than a lower score for the old cross-customer offering.
 
@@ -1623,7 +1623,7 @@ Generation can also overfit to the current comparison characteristics. Include a
 
 **A result label mistaken for a Method.** “Diagnose the error” or “AI will explain it” hides how the result would be obtained. Examine how a relevant Method works. Use a target case where needed to identify a missing connecting action or premise.
 
-**A tool priced against a service.** One estimate excludes checking and recovery. Complete each way against the same receiving result before comparing.
+**A tool priced against a service.** One estimate excludes checking and recovery. Work back from what the recipient must get. Where does each offer stop? Try moving the handover to cover any missing work (§4.2). Compare on the same terms and say what any remaining gap prevents you from concluding.
 
 **Archive membership as current merit.** An old possibility survives because it once taught the team something. State its present retention reason; remove a current-choice claim that has no support.
 
@@ -1705,7 +1705,7 @@ Describe materially different possible answers and what each would change. An an
 
 Hold the observation fixed. Could two continuations consistent with it still call for different decisions? Look for an earlier or different observation, a preparation that preserves both courses, or one course good enough for both. Compare what we could achieve even if we learnt nothing new. The trial itself can teach a team a skill, consume its last sample or bind it to support a customer.
 
-What must we already have promised to obtain the observation? Work forward from those promises to the point when the answer can reach the decision maker. If the choice in question has already been made, look for a later choice the answer could still improve. Compare the value of that use with the cost of the test and of meeting the promises it requires (§5.3).
+What must we already have promised to obtain the observation? Work forward from those promises to the point when the answer can reach the decision maker. If the choice has already been made, what could the answer still establish or help someone decide, and by when? Compare the value of that use with the cost of the test and of meeting the promises it requires (§5.3).
 
 Use a sufficient PSDA.7 uncertainty account directly. If every plausible result leaves the present choice and warranted use unchanged, identify another useful question or stop. Additional precision is useful when it materially improves the receiving use.
 
@@ -1837,7 +1837,7 @@ A low sponsor cost can conceal unpaid participant labour or exposure. Ask who be
 
 ### STR.7:8 - Common Anti-Patterns and How to Avoid Them
 
-**The pilot that cannot fail.** Every observation leads to expansion or another pilot. Name the result that rejects or narrows the proposal before proceeding.
+**The pilot that cannot fail.** Every observation leads to expansion or another pilot. Before proceeding, ask what the team would have to deliver or pay for if it expanded. Suppose it fell short. What could the pilot show in time to rule out or limit expansion? If nothing, ask what else the pilot could establish and whether that warrants the work (§4.1).
 
 **Preparation presented as commitment.** Four days of costing become approval for service delivery. Preserve the separate decision and conditions for execution.
 
@@ -2109,7 +2109,7 @@ The strategic return can therefore be an explained internal or provider way, a p
 
 A training provider may see every difficulty as a learning need; a technology provider may see a platform gap. Diagnose from the required contribution and the evidence about its limiting condition.
 
-Enterprise examples can also make formal reorganization seem inevitable. Compare ordinary continuation and a small complete improvement. Personal development retains the person's purposes and choice; a corporate capacity calculation does not supply a personal assessment.
+Enterprise examples can also make formal reorganization seem inevitable. Follow today’s work to the recipient. Check what each step supplies, what the next one needs and where several steps draw on the same resources. If the work falls short, try changing a step or how the steps fit together. Compare the proposal with continuing as we are. Could each arrangement deliver the whole result and meet existing commitments (§4.4)? Personal development retains the person's purposes and choice; a corporate capacity calculation does not supply a personal assessment.
 
 ### STR.8:7 - Conformance Checklist
 
@@ -2364,7 +2364,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 **The average winner.** Good mean performance hides failure of a required condition. Separate eligibility from the comparison among eligible options.
 
-**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. Test the materially different mechanism that could reverse the choice.
+**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. What did all three assume about demand, supply or when you would learn of a change? Try changing one shared assumption on its own where that is possible. Also test combinations the conditions allow. If one change requires another, carry both through the comparison. Where would the option fail or another become preferable (§§4.4–4.5)?
 
 **Free option value.** The fallback requires maintained interfaces and scarce support that the plan omits. Include them or state the option's expiry.
 
@@ -2412,7 +2412,7 @@ Use this pattern when a strategic option looks attractive but the obligations it
 
 The working result is a comparison of bounded commitments and their material consequences. It identifies sacrifices, irreversible effects, affected people and systems, protected conditions and unresolved professional questions. It can establish a consequence or support a later choice.
 
-A recommendation, an option description and a commitment are different results. A commitment binds specified resources or conduct through an authorized decision. For a proposed commitment, state what its terms would bind. For a commitment already made, use the decision that authorized it to establish its scope.
+A recommendation, an option description and a commitment are different results. A commitment binds specified resources or conduct. For a proposal, state what its terms would bind. For a commitment in force, establish its scope from the authorized act or the standing terms and the event that triggered it, including any required assent ([STR.11 §4](https://fpf.tools/STR.11:4)).
 
 Use an existing comparison when the configuration, horizon and commitments fit. Qualified direct evidence may settle a narrow consequence question. Use a relevant professional finding where the conclusion depends on it. A new legal, financial, ethical or safety judgement belongs to the qualified practice and authority for that question.
 
@@ -2452,7 +2452,7 @@ For example, a new support promise may divert staff from existing customers; end
 
 Use FPF A.1.CSD when discovering an omitted consequence-bearing system is the missing contribution. Use a qualified domain discovery result when it already covers the question. For a claimed effect on a community or ecosystem, identify what would experience the effect and through which pathway.
 
-Stop extending the search when further attainable discovery would not change the present comparison enough to warrant its burden. State what remains unknown and how it limits the conclusion.
+Investigate the consequences the task requires. Stop optional exploration when what it could add to the finding or comparison no longer warrants the burden. State what remains unknown and how it limits the conclusion.
 
 #### STR.10:4.3 - Compare the full consequence profiles
 
@@ -2547,7 +2547,7 @@ Attention can also overextend into speculative remote harm. Qualify the path and
 
 **One small line item, one large promise.** An initial fee is compared with a full-service benefit. Recover the continuing obligations before judging the larger commitment.
 
-**Savings outside the sponsor's view.** Work is shifted to customers and called efficiency. Include their contribution, consent and burden where they affect the choice.
+**Savings outside the sponsor's view.** Work is shifted to customers and called efficiency. Include their contribution, consent and burden where they affect the finding or choice.
 
 **Reserve as idle time.** Protected capacity is allocated before its purpose is examined. Compare an actual authorized change in protection, not a silently emptied reserve.
 
@@ -2640,7 +2640,7 @@ Identify how the participants intend to use the members of the proposed portfoli
 | Alternatives retained for later choice | The members remain possible rivals. Inclusion supplies no work order and leaves existing authorizations in force on their terms. |
 | Ordered alternatives | The basis supports an ordering for the named choice, with its qualifications |
 | Members included for one joint use | The members are intended to contribute together; their relations and joint conditions must support that use |
-| Authorized commitments | Specified resources or conduct are bound through the decisions of the holders who can make them |
+| Authorized commitments | Specified resources or conduct are bound by an authorized act or when an event triggers the commitment under standing terms, with any required assent |
 
 Use the distinctions that matter to this decision. A direct choice can be stated in ordinary decision prose.
 
@@ -2660,7 +2660,7 @@ Use an existing decision account when it carries the needed reasoning. Retain en
 
 Name the premises whose change could affect the conclusion, its grounds or the scope selected. Include an adopted criterion or filter where a changed rule would alter future selection. State what answer would matter and who can reconsider.
 
-Distinguish a warning, an occasion for renewed judgement and an already authorized stop. STR.12 can establish the observation and response relation when ongoing follow-up is needed. Arrange further observation only where continuing reliance requires it.
+Distinguish a warning, an occasion for renewed judgement and an already authorized stop. STR.12 can establish the observation and response relation when ongoing follow-up is needed. Meet any observation commitments. Arrange further monitoring where continuing reliance requires it.
 
 Where a serious rival was considered, retain the comparison and the grounds for its disposition. A preserved fallback needs the conditions and cost that make later exercise possible. A rejected direction can remain in ordinary memory without a standing work commitment.
 
@@ -2837,13 +2837,13 @@ Identify what was actually observed, for which subject, configuration and interv
 
 Establish whether a premise, its applicability, the basis of comparison, an adopted rule or its wording has changed. Identify what the observation supports for that question. A corrected link with unchanged meaning need not reopen a strategic choice. A new data-use restriction can block a dependent trial even if the expected revenue remains attractive.
 
-Use an adequate existing interpretation. Seek further evidence only when its attainable contribution to the requested finding or decision warrants its full burden and delay, under C.11.DUA. A sufficiently adverse whole-cost result can justify stopping further inquiry; uncertainty does not create an obligation to run an experiment.
+Meet any requirement to obtain or verify the evidence. Use an adequate existing interpretation where it suffices. Seek optional evidence only when its attainable contribution to the requested finding or decision warrants its full burden and delay, under C.11.DUA. A sufficiently adverse whole-cost result can justify stopping further inquiry; uncertainty does not create an obligation to run an experiment.
 
-If the question is to compare the proportion of customers or participants who took a defined step, derive the population and period from the decision the reading will support. Use the permitted evidence as follows.
+If the question is to compare the proportion of customers or participants who took a defined step, derive the population and period from the requested comparison or the decision it will support. Use the permitted evidence as follows.
 
 1. Name the event and counted unit. A visit, account, person and paying organization can give different answers. State what counts as the event, such as a first paid order, rather than treating every recorded interaction as success.
 2. Establish who is eligible and when each unit can contribute to the measure. A contract may cover all active accounts in a calendar month. For conversion within twenty-eight days of registration, group entrants by a relevant common entry rule and allow each its defined follow-up. People grouped by that entry rule form a cohort. Preserve differences in offer, eligibility, channel and exposure that matter to the conclusion.
-3. Determine what the evidence establishes about the numerator and denominator together. If the unit is a customer, count each eligible customer once in the denominator, including customers who did not take the defined step. Count those who did take it once in the numerator. Preserve what is genuinely unknown about outcomes or eligibility. Reconcile the counts with source events where the decision requires it.
+3. Determine what the evidence establishes about the numerator and denominator together. If the unit is a customer, count each eligible customer once in the denominator, including customers who did not take the defined step. Count those who did take it once in the numerator. Preserve what is genuinely unknown about outcomes or eligibility. Reconcile the counts with source events where the requested account or decision requires it.
 4. Give the counts, fraction and observation period when an exact rate is due. With no eligible cases the rate is undefined. For a threshold decision, bounds on the possible rates may already establish the answer. If the denominator can vary, account for which event counts can occur with each denominator. Compare readings under compatible definitions and state the effect of any material gaps. Totals still matter for work, cash and authorized limits.
 
 The groups provide a descriptive comparison. Selection, conditions and other differences between groups can affect the observations. Use C.16 for measurement interpretation and comparability. To attribute an effect to the changed product, use a qualified causal result under C.28, or consider a bounded comparison through STR.7 if the stronger answer warrants it. To claim practically equivalent outcomes, check that the supported differences, allowing for uncertainty, lie within the agreed tolerance.
@@ -4044,7 +4044,7 @@ These questions can establish the intelligibility and conditional coherence of t
 | Everything common goes into an office | A unit name substitutes for available contributions and authority. | Specify what is supplied, to whom, and under which conditions. Compare a dedicated office and distributed provision if that choice bears on the result. |
 | One person, three available role budgets | The plan manufactures capacity by relabelling its bearer. | Reconcile all assignments against that person's actual windows and protected commitments. |
 | A shared source eliminates adaptation | Subject models, practice, access and receiving acceptance remain unpaid work. | Trace the common result through each application and include its missing operations. |
-| Unknown long-run effect blocks any proposal | The inquiry demand costs more than it can change in the current choice. | Use current grounds for a bounded expert construction; obtain additional evidence only where its attainable answer matters. |
+| Unknown long-run effect blocks any proposal | A proposal waits for evidence needed only for a later claim. | Ask what the team could supply on the evidence available now. Honour any commitment to investigate. Before adding an optional study, take a condition the proposal relies on. Could the study show whether it holds? Would that improve the proposal or its grounds enough to justify the cost and delay (§4.5)? |
 | Arithmetic supplies authority | Hours fit, but performers, clients or access owners have not agreed. | Identify the required commitment, permission or evidence. Proceed with the dependent work when its conditions and authority are established. |
 | A successful cohort ends development | The provider can repeat one service but cannot address the next worthwhile class of problem. | Separate repetition, efficiency, expanded capability and development of the way development is done. |
 | The teaching case becomes the method boundary | One provider's nesting or resource split becomes a universal design. | Preserve the result/dependency/support construction and vary branches, authorities and means with their actual grounds. |
@@ -4148,7 +4148,7 @@ Identify the work, recipient, result, constraints and period the question concer
 
 Identify the current or earlier way of working if known, and the obstacle or opportunity under examination. Determine what different answers would establish. They may change the account of a past result, justify developing a contribution, alter an existing premise or identify a worthwhile research question. Use the longer horizon when learning or a later possibility is the intended gain.
 
-Choose the breadth of search from that question. Begin with functions that could change the answer, including materially different ways to obtain the result. Extend the search when a missing dependency or credible alternative could make the initial scope misleading. Stop when the available evidence answers the question. If further work could neither supply the needed answer nor improve its grounds enough to matter, state the remaining limit or reformulate the question.
+Choose the breadth of search from that question. Begin with functions that could change the answer, including materially different ways to obtain the result. Extend the search when a missing dependency or credible alternative could make the initial scope misleading. If only an answer is due, stop when the available evidence supplies it. Carry out any checks the assignment also requires. If further work could neither supply the needed answer nor improve its grounds enough to matter, state the remaining limit or reformulate the question.
 
 #### STR.17:4.2 - Map functions and the contributions that make them usable
 
@@ -4231,7 +4231,7 @@ Compare pursuing that contribution with continuing what we do now. Who could use
 
 **For a consequential unanswered question, assess further inquiry.** Identify the unresolved claim, an attainable way to investigate it, if any, and what different results would establish. STR.7 helps compare the full burden with existing evidence, a narrower question, reversible continuation, deferral and stopping. Include access, competent interpretation, participants’ effort, delay and displaced work. If evidence cannot be obtained in time, return that limit.
 
-**Return an adequate present answer.** State what the observations establish about the period or use examined. If a choice is at issue, explain which premise remains supported or what the finding changes. Keep a conditional possibility for later use when it matters. Arrange further inquiry only if its attainable contribution warrants the effort.
+**Return an adequate present answer.** State what the observations establish about the period or use examined. If a choice is at issue, explain which premise remains supported or what the finding changes. Keep a conditional possibility for later use when it matters. Arrange any further checks that are due. For optional inquiry, weigh what you could learn against the effort and delay.
 
 For a needed later return, identify who will use it and the date or observable change that would make reconsideration useful. STR.12 and an applicable PSDA.15 result can help arrange it. Implementation requires its own authorization, and technical qualification its own grounds.
 
@@ -4322,7 +4322,7 @@ For the result in question, examine the relevant observations and the subject ex
 | --- | --- | --- |
 | Ranking layers by a single score of “progress” | Performance, diversity, integration, resource burden and attention answer different questions; hidden weights can select the direction. | Keep the relevant differences and their conditions visible. Compare explained whole possibilities under the receiving choice's values. |
 | Reading publicity as technical movement | Repeated announcements and changed tests can create apparent acceleration without a comparable result. | Recover the underlying observations and compare the technical task separately from the attention history. |
-| Treating an empty cell as a stable technology | Source delay, poor coverage and unavailable evidence can produce the same blank. | Return the specific missing observation or access limit, and investigate only when distinguishing it is worthwhile. |
+| Treating an empty cell as a stable technology | Source delay, poor coverage and unavailable evidence can produce the same blank. | Identify the missing observation or access limit. Report any required check that remains outstanding. Weigh the benefit of resolving the gap against the cost of any optional inquiry. |
 | Declaring the whole contribution feasible from a component gain | A missing complement or unchanged bottleneck can defeat delivery. | Follow the gain through its dependencies, resources and adverse effects to the receiving result. |
 | Discovering a category and calling it a new wave | Redrawing a map moves old facts without changing their dates. | Reclassify the earlier evidence explicitly and identify any separately supported technical event. |
 | Continuing a scan after it can no longer improve the answer or its grounds | Collection consumes interpretation capacity and delays a useful result. | Return what is established. Retain a possibility for later work when it has a foreseeable use. |

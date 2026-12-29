@@ -134,7 +134,7 @@ Use this language to design or revise conventions so that the intended users can
 
 A reader can recognize all the signs and still be unable to compose them, recover a dependency or perform the next transformation. Two displays can look consistent while referring to different objects. An abbreviated instruction can rely on preparation that its new reader lacks. These difficulties become especially visible when a new reader has to use a description prepared under different conventions or assumptions.
 
-Begin with what the reader must obtain. For an existing notation, identify the expression and the reading, change or action in question. For a new one, choose what a mark should denote, what an arrangement of marks should express and what the user must be able to infer or do with the whole. When several participants use an expression, establish what each writes, reads or acts on. Two services may read the same marks independently or one may pass a result to the other. Establish which readings and changes must agree and which decisions or observations remain independent. For the same container, correcting its intended destination should update the dispatch views that take the destination from that entry. A receipt recording where the container actually arrived retains its own meaning. Examine a person's own use when the question concerns their interpretation or skill. Obtain the subject rule or result needed to judge those uses. Binding, interpretation, permitted transformations, time references and the performer's available actions enter where the uses require them.
+Begin with what the reader must obtain. If that is unclear, inspect the requirements of the next task or ask the reader to show where the work stalls. If there are no entries yet, sketch what the reader has, group items by what would change them and see what the reader could now work out (NOT.1 §4.1). For an existing notation, identify the expression and the reading, change or action in question. For a new one, take an inference or action the user must perform. What would they have to distinguish to do it? Try distinct marks for parts they need to refer to separately and an arrangement showing how those parts enter the inference or action (§3.1). When several participants use an expression, establish what each writes, reads or acts on. Two services may read the same marks independently or one may pass a result to the other. Establish which readings and changes must agree and which decisions or observations remain independent. For the same container, correcting its intended destination should update the dispatch views that take the destination from that entry. A receipt recording where the container actually arrived retains its own meaning. Examine a person's own use when the question concerns their interpretation or skill. Obtain the subject rule or result needed to judge those uses. Binding, interpretation, permitted transformations, time references and the performer's available actions enter where the uses require them.
 
 Keep a sufficient notation when its conventions already serve the work. If one form suffices, [NOT.6](#not6---coordinate-complementary-representations-through-shared-references) helps you weigh what a second form adds against the effort of learning it, switching between forms and keeping them in agreement. A.6.3.RT.OE in FPF helps construct an expression around a needed operation under available conventions. Return to the conventions when they leave a consequential distinction, interpretation or operation unsupported. If the notation exposes a mistake in the subject account, correct that account using the relevant subject knowledge.
 
@@ -201,7 +201,7 @@ NOT.5 translates the rule at b=1 into the table `(0,1), (1,3), (2,5)`. Lookup at
 
 Suppose the team has independently established that at b=1 the output has a constant slope over all the q values under consideration. With exact values, the rise from 1 to 3 between inputs 0 and 1 fixes the slope at 2. The intercept is 1, the third pair fits, and the output at q=3 is 7 for b=1. The table together with that constant-slope premise determines the rule in q at this setting. Joining the points by straight segments supplies no premise about the slope beyond the plotted inputs.
 
-To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. At b=2, the reader can then certify an output of at least 7. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. For a requested setting, check whether the proposed b reaches the requested output under every rule still possible.
+To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. Together with the value 7 established at q=3, b=1, this gives a lower bound of 7 at q=3, b=2. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. To find a setting that guarantees a requested output, substitute the specified q in one possible rule and solve for the values of b that meet the request. Only those values remain candidates. For a proposed b, establish that it works under every rule still possible.
 
 For lookup at the three listed inputs, the table alone suffices. When the order calls for the generating rule itself, supply it in the agreed form.
 
@@ -360,7 +360,7 @@ Where modification matters, change an input, component or relation and follow th
 
 Separate the notation's contribution from supplied subject knowledge. In a diagram for composing functions, arrows can expose the order of application; the functions and the ability to apply them supply the numerical result. If the result cannot be obtained because an algorithm or physical law is missing, return that question to the corresponding practice.
 
-An expert walkthrough can establish an explicit loss or a useful candidate change. When it remains uncertain which structure the intended reader can recover, use C.2.8 to assess recovery with the intended preparation and access. If two cases with the same available signs require incompatible actions before further information arrives, the notation alone cannot guarantee correct performance in both. Where actual performance matters, examine an attempt or other evidence of what the user did under the working conditions. For a claim about what the user can do, establish that the necessary information, skills and support will be available under those conditions. Obtain further evidence only when its outcome could change the design or the permitted use.
+An expert walkthrough can establish an explicit loss or a useful candidate change. When it remains uncertain which structure the intended reader can recover, use C.2.8 to assess recovery with the intended preparation and access. If two cases with the same available signs require incompatible actions before further information arrives, the notation alone cannot guarantee correct performance in both. Where actual performance matters, examine an attempt or other evidence of what the user did under the working conditions. For a claim about what the user can do, establish that the necessary information, skills and support will be available under those conditions. Obtain any evidence the assignment requires. For an optional inquiry, weigh what it could add to the finding, the design or the grounds for use against its cost, the delay and the work it would displace (C.11.DUA §4.2).
 
 #### NOT.1:4.5 - Compare the work enabled and the work displaced
 
@@ -1557,7 +1557,7 @@ The opposite tendency treats every difference as inconsistency. A nominal dimens
 
 ### NOT.6:7 - Conformance Checklist
 
-When the combination needs checking, ask the questions that can change its use.
+When the combination needs checking, use the questions that bear on the required finding or decision.
 
 - Does each retained representation support a named operation or needed distinction?
 - Can the reader recover the referents and the relation between their occurrences?
@@ -1781,7 +1781,7 @@ Optimizing a visible measure can also remove the method's value. A shorter inscr
 
 ### NOT.7:7 - Conformance Checklist
 
-When the repair needs checking, ask the questions that can change its adoption.
+When the repair needs checking, use the questions that bear on the required finding or decision.
 
 - Is a concrete difficult operation identified, with its intended result?
 - Does the repair change the cause of that difficulty?
@@ -1949,7 +1949,7 @@ Distinguish reading from successful physical performance. A correctly decoded se
 
 For replay, establish which relation the replay preserves. A change of speed can aid segmentation. Return to the original timing for claims about speed or coordination. Check what continues to change while the reader pauses. Align the live processes on their own timing evidence before claiming that they stayed together.
 
-A worked interpretation supports its stated use. Claims about human fluency, learning or transfer require their own basis; C.2.8 and the applicable capability-development method characterize the relevant recovery or performance. Use the current sufficient result, and seek an additional trial only when its outcome can change the next choice.
+A worked interpretation supports its stated use. Claims about human fluency, learning or transfer require their own basis; C.2.8 and the applicable capability-development method characterize the relevant recovery or performance. Keep a sufficient result for the question it answers. Carry out any required trial. What could an optional trial establish about the reading, performance or choice, and would that justify its cost (NOT.1 §4.4)?
 
 #### NOT.8:4.6 - Retain the expression with its operative convention
 
@@ -2007,7 +2007,7 @@ A familiar carrier can also invite the wrong relation. Spoken order can be mista
 
 ### NOT.8:7 - Conformance Checklist
 
-When the expression needs checking, ask the questions that can change its use.
+When the expression needs checking, use the questions that bear on the required finding or decision.
 
 - Are the represented relation and intended reading or performance operation recoverable?
 - Are the needed origin, unit, cycle, participant and frame available?

@@ -165,7 +165,7 @@ A controller may need to explain why profit rose while cash fell. A product team
 
 ### MA.Reference:1.1 - Form the economic object from the activity and the question
 
-Start from the decision the account will serve. Identify the result under consideration and whose activity, resources and obligations could change with it. When a particular output is due, establish what counts as completing or accepting it. A sale, an accepted delivery and a payment can be different events. An hour of qualified capacity, an occupied hour and an hour charged to a customer can be different quantities. Trace the connections that bear on this question.
+Start with what the account must explain or help someone decide. For a discrepancy, [trace the amounts being compared to the work or transactions they represent](https://fpf.tools/MA.7:4.3). Identify the result under consideration and whose activity, resources and obligations could change with it. When a particular output is due, establish what counts as completing or accepting it. A sale, an accepted delivery and a payment can be different events. An hour of qualified capacity, an occupied hour and an hour charged to a customer can be different quantities. Trace the connections that bear on this question.
 
 The economic object is selected through the unresolved relationship. A customer account groups acquisition, service, receipts and surviving obligations when these are needed to understand that relationship. A product account can include development, production, maintenance and withdrawal. A decision about one additional order can use a much smaller object while retaining the common resources and other work it could displace. The chart of accounts supplies useful observations and reporting classifications; it does not determine every object that a decision needs.
 
@@ -241,7 +241,7 @@ The result of a part can revise the encompassing proposal. Unavailable maintenan
 
 When a report suggests declining an order, recover the work and payments that taking it would change. In [MA.1 §5.1](#ma151---a-test-order-below-reported-average-cost) that changes a reported loss into a prospective gain before financing.
 
-In MA.2 §5, doing the same job faster raises the reported cost per hour worked. To judge the method, keep the price of an hour fixed and compare the hours used. To judge the bill, find who can change the supply order. To judge a price offer for the time released, find the next best use open to the organization. If none of the terms, receipts or opportunities changes, a smaller use of capacity can still be worth knowing for the next contract.
+In MA.2 §5, doing the same job faster raises the reported cost per hour worked. To judge the method, keep the price of an hour fixed and compare the hours used. To judge the bill, find who can change the supply order. To judge a price offer for the time released, check which other jobs could use those hours with the skills and timings available. [Compare the best attainable outcomes for the organization with and without accepting the offer](https://fpf.tools/MA.2:4.3), including any purchase it could avoid. If none of the terms, receipts or opportunities changes, a smaller use of capacity can still be worth knowing for the next contract.
 
 Can we fund it? Follow the balance through the payment dates. An obligation common to both choices cancels in the comparison and can still prevent payment.
 
@@ -778,7 +778,7 @@ For a question about an avoidable payment, does its amount or a sufficient bound
 
 ### MA.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**Saving an allocated share by deleting its recipient.** Inspect which payments and opportunities disappear.
+**Saving an allocated share by deleting its recipient.** Compare payments with and without the activity over the same period. For a closure decision, include receipts and opportunities gained or lost (§4.4).
 
 **Calling a convenient driver causal.** Establish the consumption relationship or label the warranted convention.
 
@@ -818,7 +818,7 @@ MA.1–MA.2 supply consumption and capacity meanings. MA.4 reconciles different 
 
 ### MA.4:0 - Use this when
 
-Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Begin with the difference that changes a decision or interpretation.
+Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Start with the figures that seem to disagree and what each is meant to tell you. If you already know which difference matters to a decision or interpretation, start there.
 
 The pattern governs an explanation connecting the relevant accounts while retaining each account's purpose and rules. Its result is a reconciled difference, or a located discrepancy requiring correction or specialist interpretation.
 
@@ -1168,7 +1168,7 @@ MA.1–MA.4 supply resource and account construction. MA.6 separates forecast, t
 
 ### MA.6:0 - Use this when
 
-Use this pattern when one number is expected to predict demand, express ambition and secure resources at the same time. Negotiation can then make the expected outlook hard to see.
+Use this pattern when you need to distinguish what people expect, what they aim for, what they request or what they may commit. One number may be doing several of these jobs. Negotiation can then make the expected outlook hard to see.
 
 The pattern governs the connected meanings and uses of forecasts, targets and requested or authorized resources. It returns distinguishable accounts and the gap or decision they expose.
 
@@ -1350,7 +1350,7 @@ Recalculate paid blocks, reserves and commitments at each step. A change of mix 
 
 Ask what changed each consequential component. Compare operating evidence, terms and relevant conditions. Higher material use per accepted unit might follow a harder product mix, failed attempts, a measurement change or a process defect.
 
-Distinguish association and assigned arithmetic effect from a supported causal explanation. Test plausible alternatives that could change the explanation you owe, the response or its justification. What would distinguish them in the operating records? If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
+Distinguish association and assigned arithmetic effect from a supported causal explanation. If you still need an explanation to test, trace the figures back to the transactions or work they represent. Compare the steps or terms behind the two figures. Where they differ, try explaining how that difference could affect the amount. Could recording the same events differently produce it too? For each plausible explanation that matters to the finding, the response or its justification, work out what you would expect to see. Look for a point where those expectations differ and check it against operating records or observations. If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
 
 #### MA.7:4.4 - Return the explanation and appropriate response question
 
@@ -1481,7 +1481,7 @@ A detailed lifetime model can look more authoritative than a modest period accou
 
 #### MA.8:4.1 - Define the unit, population, observation date and any decision date
 
-State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Preserve differences in acquisition channel, tenure or use when they can change the answer.
+State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Check what triggers each receipt, payment or call on a shared resource. Would different mixes of acquisition channels, customer tenures or levels of use give the same total count but different amounts or work due on a given date? Keep the distinctions needed for the answer (§§4.2–4.5).
 
 Distinguish a prospective new customer from an existing one. Recover historical acquisition spending when explaining lifetime returns or a remaining obligation. For a continuation choice, identify the future receipts, payments or opportunities that choice can still change.
 
@@ -1499,7 +1499,7 @@ State whether a reported margin includes allocated costs, resource consumption v
 
 #### MA.8:4.3 - Put cohort activity on calendar time
 
-For an observable subscription renewal, count the customers eligible for that renewal and those who renew. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
+When renewals are observable, use the unit in the question. For a subscription renewal rate, count eligible subscriptions and those renewed. For a customer renewal rate, establish which customers qualify and what counts as renewal for each, especially when one customer holds several subscriptions. Count eligible customers and those who meet that condition. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
 
 To project a cohort under supplied or supported successive renewal rates, multiply each period's remaining population by the rate for its next renewal. For example, a 100-customer cohort at 80% and then 70% gives 80 and then 56 under the stated rates. When the rates are estimated renewal probabilities for the corresponding survivors, these are expected counts. When they specify realized fractions in one scenario, the resulting counts hold in that scenario. An existing cohort begins with its current active population and tenure. Applying a new-customer lifetime formula to it would repeat time that has already passed.
 
@@ -1543,7 +1543,7 @@ The three-month service total is **2,440**, leaving **440 after acquisition spen
 
 Before month 2, the original acquisition payment is already spent. Count the original 2,000 once in the cumulative account. Compare continuation with stopping using the future flows that change and the applicable obligations.
 
-Suppose a proposed new cohort costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
+Suppose a proposed new cohort of 100 subscribers costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
 
 #### MA.8:5.2 - Carry a product through sales and later obligations
 
@@ -1699,7 +1699,7 @@ Retain uncertainty about cause. If the causal claim or contemplated change requi
 
 #### MA.9:4.4 - Change the account or its use where warranted
 
-For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. Match the repair to the cause. Clarify a denominator, separate meanings, change the performance interpretation or supply a missing consequence. Preserve information still needed for legitimate reporting and decisions.
+For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. If the cause is established, address it. Otherwise ask how each proposed repair would affect the participant’s choice under each explanation still possible. If the case for a repair depends on which explanation holds, seek evidence that distinguishes them or try another repair. To devise a repair, start with the choice the account should inform (§4.1). What does the participant need to know then? What could the account omit or reveal too late? Compare the actions it favours with their effects on the work (§4.2). Could the same or a better reported result hide a loss? Clarify a denominator, separate meanings, change the performance interpretation or supply a missing consequence. Preserve information still needed for legitimate reporting and decisions.
 
 When performance interpretation is the missing contribution, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) develops the judgement from the aim, result, changed conditions, participants' actions and joint consequences. If the aim or comparison itself is unsound, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) reconstructs it. Use an adequate existing interpretation directly.
 
@@ -1863,7 +1863,7 @@ If a plan fits in hours but exceeds the allowance, find the next reduction in wo
 
 **When can we rely on the change?** Locate the first commitment or start that would close off a needed alternative. At that point keep a feasible response to every outcome still possible, including the full workload if it could still be required. Time saved after a deadline cannot be spent before it. But a shorter task later can leave room to move other work there and free time earlier. Try the permitted rearrangements, respecting each task’s prerequisites, deadlines and any need for uninterrupted time. Recalculate the shortages and payments for the whole plan ([§5.3](https://fpf.tools/MA.10:5.3)).
 
-Before removing several operations, identify what each supplied, including evidence needed later or a decision made possible in time. Trace every use that must survive. Try one way of meeting **all** of them with the work left, including any substitute. Two operations can each be dispensable while at least one must remain. Trace the event that calls for the work. Can a changed specification, error check or agreement prevent the event? An earlier check can add work to every unit and save rework on only some. If each prevented failure avoids the same positive cost, divide the total extra cost of checking by that saving and round up. Can the check prevent at least that many failures, the number needed to break even? If rework requires buying a whole shift, find how much must disappear before the shift can be cancelled.
+Before removing several operations, identify what each supplied, including evidence needed later or a decision made possible in time. Trace every use that must survive. Try one way of meeting **all** of them with the work left, including any substitute. Two operations can each be dispensable while at least one must remain. Trace the event that calls for the work. Can a changed specification, error check or agreement prevent the event? An earlier check can add work to every unit and save rework on only some. If each prevented failure avoids the same positive cost, divide the extra cost of checking by that saving. To break even in a particular run, round up to a whole number of failures. To break even on average, use the expected extra cost and compare the unrounded quotient with the expected number of failures prevented. If rework requires buying a whole shift, find how much must disappear before the shift can be cancelled.
 
 [C.42](https://fpf.tools/C.42:4.5) follows the work that remains. For a transfer, [C.32.MWA.PP](https://fpf.tools/C.32.MWA.PP:4.7) works back to the saving needed after briefing and checking. Rebuild the loads on both sides, including transition, correction and support. A saving helps only the plans in which it is available. A change of method, timing or rights can admit entirely different plans. If it affects what anyone can learn, decide or request, rebuild the alternatives. Find the shortfalls afresh.
 
