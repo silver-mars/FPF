@@ -2,11 +2,11 @@
 
 **DocID:** `HLP` within **FPF Library**.
 
-A pattern language for sustaining health while people keep, recover or develop the ability to do what matters to them.
+A pattern language for protecting health as an aim in itself and helping people keep, recover or develop the ability to do what matters to them.
 
 - **Version:** 27 December 2026
 - **Edition:** 1
-- **Status:** Draft
+- **Status:** Stable
 - **Publication:** [FPF Library — Health and Life Participation](https://github.com/ailev/FPF/blob/main/DPFs/HEALTH-AND-LIFE-PARTICIPATION-DPF.md)
 
 Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
@@ -17,17 +17,17 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](https://fpf.tools/HLP.1) | Draft | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
-| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](https://fpf.tools/HLP.2) | Draft | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
-| 3 | [HLP.3 - Choose Prevention That Preserves Participation](https://fpf.tools/HLP.3) | Draft | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
+| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](https://fpf.tools/HLP.1) | Stable | What do I want to keep doing, regain or learn? Which change would I value even if I did exactly the same things? | The person’s aims, opportunities, health and available support. |
+| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](https://fpf.tools/HLP.2) | Stable | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
+| 3 | [HLP.3 - Choose Prevention That Preserves Participation](https://fpf.tools/HLP.3) | Stable | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
 
 # Health and Life Participation DPF Readme
 
-**What should I be able to keep doing? What do I want to do for the first time?** Start from the next occasion. Find what the body, skill, other people and surroundings contribute. Change what makes the activity difficult. Look again at health, the opportunity to take part and the cost of being able to return.
+**What do I want to experience or be able to do?** For a change that matters in itself, ask how to recognise it and how long it should last. For an activity, trace the next occasion, even a first attempt, from preparation through recovery. Find what the body, skill, other people and surroundings contribute. Compare ways to meet or change the demand. Look again at health, the opportunity to take part and the cost of being able to return.
 
-- [Keep, recover or develop an ability](https://fpf.tools/HLP.1:4). If the same activity now takes all day, find what has begun to take more effort and what it displaces.
-- [Develop performance](https://fpf.tools/HLP.2:4). If a first success is in hand, ask what can be learned without another exposure and what needs assessment before repeating it.
-- [Choose prevention](https://fpf.tools/HLP.3:4). If a shared hazard or an offer of early detection is at issue, trace the change through to those who never come back.
+- [Keep, recover or develop an ability](https://fpf.tools/HLP.1:4). Find what the activity now takes and what it displaces. Would changing the support suffice? If a change in the person matters in its own right, [work out what would show it](https://fpf.tools/HLP.1:4.3).
+- [Develop performance](https://fpf.tools/HLP.2:4). Compare what the person can do with what the next attempt and recovery will take. What could you learn without repeating the exposure? What needs assessment first?
+- [Choose prevention](https://fpf.tools/HLP.3:4). Trace how a proposed measure could change exposure, harm and the opportunity to take part. For each alternative, whose outcomes could you miss, even before first contact?
 
 This framework helps people, practitioners and those who shape living and working conditions decide what to protect and how to learn whether it lasts. It does not diagnose, prescribe or establish fitness for participation. Use qualified care and applicable safeguards when needed.
 
@@ -43,7 +43,7 @@ Call the actual demand on an occasion the **exposure** of interest when asking a
 
 If the constraint is unclear, ask what the person wants to be possible. For an activity, trace what it takes from preparation through recovery (HLP.1 §§4.1–2). For a change valued in itself, ask what the person would notice (HLP.1 §4.3). Start where a constraint arises, if there is one. For health promotion, ask who could change the conditions and increase people's control over them. For behaviour, look for physical or psychological capability, opportunity and motivation before proposing instruction ([COM-B](https://pubmed.ncbi.nlm.nih.gov/21513547/)). In rehabilitation, compare the function regained with what becomes possible in the person's setting. In sports medicine ask about the response to a demand yet to be mastered. For prevention, find a harmful exposure or an opportunity to interrupt its consequences (HLP.3 §4.1). For primary care, relate the immediate concern to other conditions, treatment burden, continuity and referral. Seek the relevant expertise without requiring every inquiry to start at a clinic.
 
-These meet at the next occasion. **What one measure makes possible changes what another must protect.** Determine how support changes activity and hence exposure. Use the new exposure to reconsider prevention and recovery. Trace how you would learn what happened with and without the proposed change. Which observation or contact could disappear if support succeeded, failed or became burdensome? Where appropriate, agree in advance with the person how to learn about later outcomes (HLP.3 §4.2). If a shared feature recurs, compare changing the feature with adapting one person at a time. Return to those with the least access to find whether a common measure created a new constraint.
+These meet at the next occasion. **What one measure makes possible changes what another must protect.** Determine how support changes activity and hence exposure. Use the new exposure to reconsider prevention and recovery. For each alternative, trace how you could learn what happened to those who experienced it. What supports the comparison with what would have happened otherwise? Which observation or contact could disappear if support succeeded, failed or became burdensome? Where appropriate, agree in advance with the person how to learn about later outcomes (HLP.3 §4.2). If a shared feature recurs, compare changing the feature with adapting one person at a time. For those with the least access, trace which opportunities the new arrangements leave open. Use existing evidence, including their accounts. If a possible new barrier still matters and remains unclear, seek their help in identifying it on terms they accept (HLP.3 §4.3).
 
 ## HLP.Reference:3 - A connected application
 
@@ -60,11 +60,11 @@ A new goal reopens [the comparison of means](https://fpf.tools/HLP.1:4.1). A new
 ## HLP.1 - Keep, Recover or Develop an Ability to Take Part
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.1:1 - Problem frame
 
-**Use this when** something important is getting harder, may soon become impossible, or has never been within reach. Start with the life the person wants to lead. A change in the surroundings may achieve the purpose; ask whether a change in the person is also wanted.
+Use this when a person wants to keep, regain or develop an ability, or values a change in its own right (§4.3). Start with what they want to experience or be able to do. For an activity, a change in the surroundings may achieve the purpose. Ask whether a change in the person is also wanted.
 
 ### HLP.1:2 - Problem
 
@@ -80,7 +80,7 @@ An aid may increase freedom while making some unaided performances harder to obs
 
 Ask what the person wants to be able to do, rather than how often they must do it. Find when, where, how often and with what assistance it must be possible, and what must still be possible afterwards. Include a choice to abstain. Ask what they would miss if the occasion went away. That can uncover a purpose achievable another way. Ask which properties of the experience, the body or the manner of doing it matter in their own right. Keep them when comparing alternatives. Seek the person's account in a form they can use. Establish the scope of any representation; distinguish the person's wishes from a helper's aims.
 
-Reconstruct the last relevant opportunities, including those declined, cut short or never offered. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
+For past activity, ask the person about the last relevant occasions where possible. Use available evidence such as schedules and offers to help distinguish opportunities they took, declined or cut short from those they never had. For a new activity, follow a possible occasion through the available arrangements from preparation to recovery. What would let the person take part and still do what matters afterwards? A proposed arrangement can still leave actual participation unknown. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
 
 #### HLP.1:4.2 - Find what makes the activity possible
 
@@ -151,7 +151,7 @@ WHO's [ICF](https://www.who.int/classifications/international-classification-of-
 ## HLP.2 - Develop Performance While Protecting the Next Attempt
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.2:1 - Problem frame
 
@@ -169,7 +169,7 @@ The best attempt may be exceptional. Keeping a place may depend on concealing a 
 
 #### HLP.2:4.1 - Find the adaptation the next occasion requires
 
-Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. Compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
+Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. If the activity is new, trace the proposed sequence with the person before any attempt. Use what is known about the familiar parts and mark what their combination still leaves open. Where records or accounts are available, compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
 
 Use those differences to choose what to develop. A change of technique can reduce the demand. Practice can make a choice available under pressure. Physical adaptation may alter the response to the same demand. They can occur together. A professional may need to assess an unexpected response before any further attempt. The wish to perform sets neither safe exposure nor readiness.
 
@@ -181,7 +181,7 @@ With appropriately qualified help, identify grounds for proceeding, independent 
 
 #### HLP.2:4.3 - Decide what to repeat and what to alter
 
-Compare performance under the relevant conditions with the earlier attempt. Compare health and the rest of the person's activities through the relevant recovery period. An improvement in one does not settle the other. If every attempt was prompted and there is no evidence of the earlier choice, independent judgement remains untested. Establish what the person recognised before the prompt. Preserve useful help and decide whether independent judgement is required. If so, arrange a safe opportunity to recognise the occasion before advice, allowing preparation under the intended support policy. If the physical attempt itself is in question, present the conditions for the choice without requiring the effort or revealing the answer. Vary when the choice becomes appropriate. Include situations the person cannot answer from memory and occasions when it is too soon to act. Never remove a protection needed for safety.
+Compare what the person did with the intended performance under the relevant conditions (§4.2). To judge a change, use evidence of earlier performance under comparable conditions where available. A first attempt can reveal what to practise while leaving the extent of improvement open. Compare health and the rest of the person's activities through the relevant recovery period. An improvement in one does not settle the other. If every attempt was prompted and there is no evidence of the earlier choice, independent judgement remains untested. Establish what the person recognised before the prompt. Preserve useful help and decide whether independent judgement is required. If so, arrange a safe opportunity to recognise the occasion before advice, allowing preparation under the intended support policy. If the physical attempt itself is in question, present the conditions for the choice without requiring the effort or revealing the answer. Vary when the choice becomes appropriate. Include situations the person cannot answer from memory and occasions when it is too soon to act. Never remove a protection needed for safety.
 
 When problems emerge despite good performance, establish what changed in exposure, support and the person's response. Reconsider the demands, setting, sequence and recovery with the responsible practitioners, including whether to pause. When the problem recurs across participants under a shared rule, examine that rule before treating everyone separately. Check what the change displaces and who can revise it. If both aims hold, test whether the result carries to the next intended conditions rather than automatically increasing the demand. A defensible decision can be to keep the present level.
 
@@ -224,7 +224,7 @@ The attempt supplies practice, evidence and an exposure that can change the very
 ## HLP.3 - Choose Prevention That Preserves Participation
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.3:1 - Problem frame
 
@@ -250,7 +250,7 @@ If the relevant action is the same for all findings, consider making it availabl
 
 #### HLP.3:4.2 - Keep the outcome observable when contact changes
 
-Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Which contact might success remove? Which contact might a burden make impossible? Which new participants might access bring in?
+Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Start with a source you could use and trace what would bring each person to its notice. Trace who would leave the source on changing provider, no longer needing help or losing access. Check whose later experience the source would miss and who might appear for the first time.
 
 Before the last contact that could disappear, seek an acceptable independent way to learn about later health and participation. Agree with the person what can be learned, by whom, when and with what right to decline. Check access and burden for the very groups likely to go missing. If contact itself supplies help, specify that help in the comparison. Preserve a route to needed care irrespective of participation in evaluation.
 
@@ -266,7 +266,7 @@ Test what the separate counts already settle [on the unit that matters](https://
 
 Count a confirmed joint success only with evidence that both conditions held together as required. For bounds on actual successes with incomplete follow-up, start with the known joint successes. For the upper limit add at most the unresolved cases that could still meet both criteria. With only separate totals on the same population, use confirmed successes on each criterion in the lower bound above. For the upper bound, allow every unknown to be favourable. A missing report establishes neither loss of opportunity nor harm.
 
-What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, what could raise the lower bound to that minimum or bring the upper bound below it? Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
+What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, for counts, work out how many more successes the lower bound would need to reach the minimum. For a negative finding, work out how many possibilities must be excluded to bring the upper bound below it. Check what a further report could settle before asking for it. Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
 
 #### HLP.3:4.4 - Return to the choice of protection
 
@@ -278,7 +278,7 @@ If harm fell because a valued activity disappeared, look for protection that ret
 
 #### HLP.3:5.1 - Before anyone asks for help
 
-A housing association is considering a voluntary mobility check. Residents report no injury but several have stopped using a steep entrance. Inspection already supports a change to the entrance. A check of each resident need not precede that work. An individual concern can still warrant an offer of care. Ask residents who use mobility aids to try the proposed access arrangement under appropriate safeguards. A detour may remove the slope and make the distance prohibitive. Check access from both ends of the route.
+A housing association is considering a voluntary mobility check. Residents report no injury but several have stopped using a steep entrance. Inspection already supports a change to the entrance. A check of each resident need not precede that work. An individual concern can still warrant an offer of care. Trace the proposed route from both ends. A detour may remove the slope and make the distance prohibitive. Compare its demands with what is already known from the residents’ accounts and use of comparable routes. If the choice still turns on whether residents using mobility aids can actually use this route, offer a voluntary trial under appropriate safeguards.
 
 Suppose recorded falls on the route fell from four in 400 trips to two in 200 over equal periods for the same residents. Recorded falls per trip have not fallen. Did residents freely choose a new route or lose access? Counts from the entrance cannot answer. Offer residents who stopped using it a permitted, voluntary way to comment. Declining the check does not imply consent to further contact. If the change had preserved 400 trips, two falls would be a lower observed rate, still not a causal conclusion.
 

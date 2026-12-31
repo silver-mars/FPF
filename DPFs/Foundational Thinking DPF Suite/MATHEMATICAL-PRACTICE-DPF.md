@@ -96,8 +96,8 @@ You can ask an assisting agent: “Explain this and comment on my proposal witho
 
 - **Situation:** Something in the work is unexplained or fails, and you do not yet know whether another observation, a new model, a mathematical construction or a different computation is needed.
 - **Question:** What must become distinguishable or possible for the next answer to be useful?
-- **First useful result or blocker:** A conclusion about the requested subject or an account of what is still needed to reach it. In the cart example, distinguish a question about one journey from a request for a rule for reading future logs. A reliable record that the cart arrived back at the start can settle a return-to-start question. Two unit moves along a line cover the same total distance whether the second continues forward or returns to the start. For motion along a line, add the signed displacements if they are known. Seek evidence for a missing displacement when its value could change the answer. When the problem is how to represent and combine the movements, MATH.1 constructs sequences of movements and MATH.5 derives their accumulated displacement. An instrument reading needs an interpretation that relates it to the cart's movement.
-- **Start with:** FPF B.5.FM. State the working question, identify what would count as an answer and choose the objects and relations on which it depends. A direct ground can settle the question. Where a formulation is missing, derive a consequence and ask what it establishes for that use. If an unfamiliar theory supplies the account, B.5.TU helps construct its application. B.5.MPC connects the physical, mathematical and computational contributions when the difficulty lies between them. Their bodies are in the FPF publication linked above. If the problem is deciding what an object must let you form or recover, use MATH.16. If it is deciding which distinctions can be forgotten, use MATH.2. If an implication is doubtful, use MATH.6. The question determines the construction; an available formula may settle only part of it. C.29 supplies the interpretation through which a mathematical result answers the original question. C.29.2/.3 develop a needed procedure and its execution.
+- **First useful result or blocker:** The answer already warranted, or the first missing contribution. If two situations fit the same record but require different answers, find what observation could distinguish them. If the record contains the distinction, work out how to represent and combine what it gives. A rule for future records needs grounds covering those records. For example, a cart’s return may be recorded directly. For motion along a line, establish which movements the instrument recorded, form their sequence (MATH.1) and add their signed displacements if known (MATH.5). Two equal lengths can take the cart back or twice as far forward. Seek a missing direction if it could change the answer (MATH.Reference §4).
+- **Start with:** FPF B.5.FM. Start from the result sought and what is given, such as a record or a rule. Try two ways the work could proceed that fit it. Vary a step or its input, carrying through any changes it forces. Compare what the recipient could conclude or do in the two cases. If you cannot yet build such a pair, try deriving the result from what is known. Represent the quantities and operations needed at the first unresolved step. For the cart, reversing one move keeps its length but can change the endpoint. That suggests recording direction and combining changes of position. A direct ground can settle the question. Where a formulation is missing, derive a consequence and ask what it establishes for that use. If an unfamiliar theory supplies the account, B.5.TU helps construct its application. B.5.MPC connects the physical, mathematical and computational contributions when the difficulty lies between them. Their bodies are in the FPF publication linked above. If the problem is deciding what an object must let you form or recover, use MATH.16. If it is deciding which distinctions can be forgotten, use MATH.2. If an implication is doubtful, use MATH.6. The question determines the construction; an available formula may settle only part of it. C.29 supplies the interpretation through which a mathematical result answers the original question. C.29.2/.3 develop a needed procedure and its execution.
 - **Stop or return:** Stop when the record, argument or construction you have settles the original question at its required scope. If the question changes, test whether the summary still determines the answer. If two runs have the same final position but differ in a requested visit, recover the information that separates them. MATH.2 helps locate the failed identification; B.5.QD develops the next useful question. For a working method changed by the result, B.1.5.CM helps describe the proposed operations and their relations; A.3.1.CC checks the claims in that account and its description. The Architectural Reference's worked use follows these choices in detail.
 
 ### MP-COMBINE-RESULTS - Change a rule so that separately obtained results can be combined
@@ -108,7 +108,7 @@ You can ask an assisting agent: “Explain this and comment on my proposal witho
 - **Start with:** [MATH.23](#math23---develop-a-conjecture-by-changing-a-construction) to develop the question; [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) to choose compatible identification; [MATH.17](#math17---construct-mathematical-spaces-of-operations-and-operations-on-them) to work on the combining operation; [MATH.19](#math19---construct-a-proof-through-intermediate-claims) for the argument.
 - **Stop or return:** Use the proved rule within its assumptions. A new statistic, allowed transformation or arithmetic implementation can invalidate a retained-information or proof step; return to that step.
 
-When designing a way to combine results, use a construction already available for the cases it covers and identify what your task leaves to design. If you need to find out which combining rule you can devise before seeing one, make that attempt first, with the help allowed for it. What does each contribution represent? Decide which results may be joined and which relations must survive when they are joined. For successive operations this can include the order and whether the output of one is an admissible input for the next. Where counting enters the question, establish what counts once. Show why the proposed combination yields the recipient’s answer over the allowed inputs. An earlier construction of your own can supply that reasoning. A calculation under a supplied rule demonstrates its application.
+When designing a way to combine results, use a construction already available for the cases it covers and identify what your task leaves to design. If you need to find out which combining rule you can devise before seeing one, make that attempt first, with the help allowed for it. Trace each local result back to the work or data that produced it. Reconstruct the whole calculation before splitting it. Try keeping the local contributions it uses together and check which results may be joined and how. For successive operations this can include the order and whether the output of one is an admissible input for the next. Where counting enters the question, establish what counts once. Show why the proposed combination yields the recipient’s answer over the allowed inputs. An earlier construction of your own can supply that reasoning. A calculation under a supplied rule demonstrates its application.
 
 #### Worked connection for MP-COMBINE-RESULTS
 
@@ -162,11 +162,11 @@ To choose the objects, work back from a change the recipient would have to notic
 
 ### MATH.Reference:3.1 - Form objects, operations and representations
 
-[MATH.16](#math16---choose-a-mathematical-construction-from-its-required-maps-universal-property) starts one step earlier, when several constructions seem plausible. Describe the maps the new object must support, then compare arbitrary allowed ways of supplying or processing its data. The resulting universal property distinguishes, for example, carrying both components from accepting either input, and arbitrary pairs from compatible pairs. It can also specify an object that represents a prepared function. A known construction can then supply the object and its maps.
+[MATH.16](#math16---choose-a-mathematical-construction-from-its-required-maps-universal-property) starts one step earlier, when several constructions seem plausible. Describe the maps the new object must support, then compare every allowed way of supplying or processing its data. For each, require a map into or out of the proposed object that recovers the given maps by composition. Require uniqueness where the data should determine that map (MATH.16 §4.2). The resulting universal property distinguishes, for example, carrying both components from accepting either input, and arbitrary pairs from compatible pairs. It can also specify an object that represents a prepared function. A known construction can then supply the object and its maps.
 
-[MATH.1](#math1---build-a-mathematical-structure-of-composable-paths) starts with permitted elementary connections and constructs finite paths, identities and composition. Retaining a path can preserve the order and history that its final effect forgets. [MATH.5](#math5---extend-a-generator-assignment-while-preserving-operations-homomorphism) starts with assigned values for generators and obtains values for their composites while preserving the operations.
+[MATH.1](#math1---build-a-mathematical-structure-of-composable-paths) starts with permitted elementary connections and constructs finite paths, identities and composition. Retaining a path can preserve the order and history that its final effect forgets. [MATH.5](#math5---extend-a-generator-assignment-while-preserving-operations-homomorphism) extends assigned values from generators to composites by applying the corresponding operations. Where the source identifies expressions, check that their values agree before using the map on classes (MATH.5 §4.4).
 
-When several descriptions should count as the same input, [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. Follow the further equalities forced by the operations. If they conflict with a required answer or with availability, trace the conflict back to the identifications that forced it. Separate the inputs and retest where you have that freedom. Otherwise decide which requirement, if any, you can revise.
+When several descriptions should count as the same input, [MATH.2](#math2---treat-objects-as-the-same-while-preserving-operations-quotient) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. Follow the further equalities forced by the operations. If they conflict with a required answer or with availability, trace the conflict back to the identifications that forced it. Separate the inputs and retest where you have that freedom. Otherwise show where the requested identification conflicts with an operation or answer that must be preserved. Establish which choice, if any, may be revised and by whom.
 
 [MATH.7](#math7---transport-a-mathematical-structure-through-a-bijection) addresses a reversible change of representation. It constructs the operations in the new representation and carries results back. Renaming the elements while keeping an unsuitable operation can change the problem; the transported operation supplies the repair.
 
@@ -203,13 +203,13 @@ Symmetry and variation can simplify the same problem while answering different q
 
 [MATH.22](#math22---change-axioms-and-trace-their-consequences) changes the permitted objects or reasoning by changing assumptions. Follow the affected proof steps and constructions, retaining a conclusion when its justification survives or can be repaired. MATH.18 supplies interpretations between accounts; MATH.6 can separate a claimed consequence from what the new assumptions allow.
 
-[MATH.23](#math23---develop-a-conjecture-by-changing-a-construction) turns a variation, obstruction or unexplained regularity into a next mathematical claim and a proving or refuting operation. When each occurrence in a concatenated list counts once, its groups may have different sizes. Their sums and counts recover the pooled mean. For distinct subjects across overlapping groups, take the size of the union of their membership sets. With finite lists, start at zero. For each list add the number of distinct subjects on it and subtract the number it shares with the union already counted. Match records by the rule that identifies the same subject. If you have only summaries, hold them fixed and vary the memberships they allow (MATH.23 §4.4). Can the size of the union change? If the summaries give the number of distinct subjects on each list, it suffices to recover the total overlap correction to their sum. Which summaries suffice depends on how the inputs combine. Proof construction, countermodels and changed axioms then provide different continuations.
+[MATH.23](#math23---develop-a-conjecture-by-changing-a-construction) turns a variation, obstruction or unexplained regularity into a next mathematical claim and a proving or refuting operation. Try changing one input or repeating an operation. Compare the resulting expressions, propose a relation and find which premise a proof of it needs. Try defeating that premise while respecting the proposed claim’s assumptions (MATH.23 §§4.1–4.4). For example, when each occurrence in a concatenated list counts once, its groups may have different sizes. Their sums and counts recover the pooled mean. For distinct subjects across overlapping groups, take the size of the union of their membership sets. With finite lists, start at zero. For each list add the number of distinct subjects on it and subtract the number it shares with the union already counted. Match records by the rule that identifies the same subject. If you have only summaries, hold them fixed and vary the memberships they allow (MATH.23 §4.4). Can the size of the union change? If the summaries give the number of distinct subjects on each list, it suffices to recover the total overlap correction to their sum. Which summaries suffice depends on how the inputs combine. Proof construction, countermodels and changed axioms then provide different continuations.
 
 ### MATH.Reference:3.4 - Return a construction to further work
 
 Name what one construction returns and what the next one uses. A set of solutions, one chosen solution, a proof of existence and an executable selection support different continuations. Enter at a contribution already available and stop when the requested mathematical result has been supplied.
 
-For a question about another subject, use FPF C.29 to establish the correspondence through which the mathematical result answers that question. C.29.2 develops a missing computational formulation; C.29.3 connects a computation with the arrangement that prepares its inputs, performs it and exposes an interpretable result. B.5.MPC coordinates mathematical, physical and computational reasoning when their contributions must be developed together.
+For a question about another subject, use FPF C.29. Trace a mathematical step back to the actions or events it represents. Check in the practice how they combine and how the result becomes observable. Try changing the conditions of that combination while keeping the notation. Carry the mathematical conclusion back only as far as the correspondence holds. C.29.2 develops a missing computational formulation; C.29.3 connects a computation with the arrangement that prepares its inputs, performs it and exposes an interpretable result. B.5.MPC coordinates mathematical, physical and computational reasoning when their contributions must be developed together.
 
 ### MATH.Reference:3.5 - Use this contribution within the wider repertoire
 
@@ -230,7 +230,7 @@ FPF B.1.5.EW helps recover these constituent–whole connections; B.1.5.RS exami
 
 A team must identify which recorded runs of a cart returned to their starting points. The summaries give the same total distance for two runs and say that one returned. What do those summaries establish, and what further information would identify the run?
 
-**Recover the subject account.** B.5.FM asks what can change the answer. Reversing the direction of a step preserves its distance and can change the endpoint. Return to the starting point can be checked relative to the start, with either choice of positive direction. A log may record observed movement or only a command. To infer actual displacement from a command, establish the corresponding movement. B.5.MPC keeps that physical contribution distinct from the subsequent calculation.
+**Recover the subject account.** B.5.FM asks what can change the answer. Reversing the direction of a step preserves its distance and can change the endpoint. Return to the starting point can be checked relative to the start, with either choice of positive direction. A log may record observed movement or only a command. Check what triggers a log entry. If it records only a command, look for a position reading linked to the same run or grounds that the cart completed the commanded movement. A stalled cart could leave the same command entry. B.5.MPC keeps that physical contribution distinct from the subsequent calculation.
 
 **Construct and interpret the mathematics.** Suppose the observed movements are unit steps along one line, each taken without reversing direction. MATH.1 forms finite sequences of forward and backward steps. MATH.5 assigns +1 and -1 to the two directions, zero to the empty sequence and addition to concatenation. Forward–backward and forward–forward both cover distance two, with displacements zero and two. Either run could have either history under the summaries. If the first run’s own log records forward–backward and the second’s records forward–forward, the identified records establish that the first returned. An independently established equality of the endpoints can settle return without a complete step history.
 
@@ -242,7 +242,7 @@ The method needed an operation on sequences, not just names for two kinds of mov
 
 **Change the working method.** For a recorded run, answer the question about the visit from what the record establishes. A detector at the mark could confirm a visit even if the final displacement is unknown. A displacement of zero alone still leaves the visit open. To design a method for future runs, specify the movement information to retain, how to interpret it and the meaning of the result. Put the change into use when the team is entrusted with changing the method. An observer can supply displacements, a mathematical contributor can define the representation and its operations, and a programmer can implement them. B.1.5.CM helps describe those proposed contributions and their relations. A.3.1.CC checks the method claims and the description used by their recipients. Make the meaning and conditions available where the result is used. For a visit inferred from steps, establish that recording and calculation use compatible starting coordinates, signs, units and order of steps. For a direct detection at the mark, establish what the detector recorded and which run it concerned. A contributor asked to explain or change that connection needs the corresponding understanding.
 
-**Develop the next question.** The failure suggests a further mathematical problem: what smaller summary, if any, preserves both displacement and the requested visit information under concatenation? B.5.QD helps turn that question into a first construction or counterexample. MATH.16 can help specify what a proposed summary must let the next operation recover; the required maps and laws still need to be established. Selecting distinctions by their use, constructing operations, justifying a compression and restoring information after a changed question are the reusable moves.
+**Develop the next question.** The failure suggests a further mathematical problem: what smaller summary, if any, preserves both displacement and the requested visit information under concatenation? Try joining two trips. Every position in the second part shifts by the displacement of the first. This suggests keeping the least and greatest positions reached relative to each part’s start, as well as its final displacement. Test whether these extremes settle visits for the allowed motions. B.5.QD helps develop the construction or a counterexample. MATH.16 can help specify what a proposed summary must let the next operation recover; the required maps and laws still need to be established. Selecting distinctions by their use, constructing operations, justifying a compression and restoring information after a changed question are the reusable moves.
 
 ## MATH.Reference:5 - Worked use - Construct a choice after finding an obstruction
 
@@ -271,7 +271,7 @@ For a use spanning several patterns, check the following relations at the joins:
 
 Use the corresponding local pattern's argument where it already answers the question. A small direct use needs only its relevant conditions. A larger claim can require more: obtaining a minimum over one orbit does not by itself settle a minimum over every solution, and a physical conservation statement requires the dynamics under which the quantity is conserved.
 
-Given the start, accumulated displacement settles the final position. To decide whether the cart visited an intermediate point you may need more. MATH.2 supplies the test for retaining an answer when cases are identified. In symmetry-dependent choice, MATH.8 and MATH.9 ask how the answer must change with the data; an invariant quantity and a choice that transforms with the input need different constructions.
+When you identify inputs, hold the retained information fixed and vary what was discarded. Check whether the answer or the availability or result of a later operation can change (MATH.2). For example, the same start and displacement fix the cart’s final position but can leave a visit to an intermediate point open. In symmetry-dependent choice, MATH.8 and MATH.9 ask how the answer must change with the data; an invariant quantity and a choice that transforms with the input need different constructions.
 
 Another failure arises when mathematical equality is used to reorganize work without examining execution. Splitting and rejoining the calculation of a fixed function (MATH.12) preserves values but can repeat work. If a call changes hidden state, repeated calls can also return different values. Restore the relevant state and use C.29.3 for the execution correspondence before transferring that mathematical transformation.
 
@@ -281,11 +281,11 @@ The language makes useful intermediate results available for reuse: composable p
 
 This arrangement adds the cost of constructing the mathematical account. A reusable proof or operation can repay that cost across many cases. For a small question, direct calculation or an existing result can be more economical. A failed construction remains useful when it exposes the premise or operation that must change.
 
-The examples favour small, inspectable constructions. They make dependence and failure visible, but do not establish that every larger instance will be computationally affordable. Existence of an answer, an efficient algorithm and an implementable calculation have different requirements.
+The examples favour small, inspectable constructions. They make dependence and failure visible, but do not establish that every larger instance will be computationally affordable. A proof may establish existence. To claim efficiency, bound the work of an algorithm for the admitted inputs. To use it on a particular machine, check the operations and resources the machine supplies.
 
 The starting repertoire concentrates on formation, proof, representation and transformations. Numerical analysis, statistical inference, signal processing and specialized algorithm design supply substantial further methods. Use those contributions when the question reaches their conditions. The present patterns can help formulate that question and carry the resulting mathematical contribution into a larger argument.
 
-An assisting agent can propose objects, examples or proofs and execute calculations. Its contribution must be understandable at the join where another contributor uses it. The mathematical statement and its justification remain available for criticism and revision.
+An assisting agent can propose objects, examples or proofs and execute calculations. At the join, take the next contributor’s starting knowledge and the statement supplied. Derive what the next step needs, including the conditions for applying it. If a witness is needed, show how to obtain it with the available operations (§3.2). The mathematical statement and its justification remain available for criticism and revision.
 
 ## MATH.Reference:8 - Architectural Rationale - Organize by reusable constructions
 
@@ -381,20 +381,20 @@ The problem is to turn the intended use into a mathematical specification, const
 
 ### MATH.16:4 - Solution
 
-**Local mantra:** start from the use; choose maps and laws; construct the object; derive its uses; revise the changed requirement.
+**Local mantra:** start from the use; choose maps and laws; construct the object; derive its uses; when the use changes, revisit the maps and laws it relied on.
 
 #### MATH.16:4.1 - Express the needed use as maps and equations
 
 Describe what a user of the mathematical object will put in and obtain. Introduce symbols after those meanings are clear. A function `f:X -> A` takes an input in X and returns one element of A. Its direction matters: receiving an A and returning an X is another operation.
 
-Ask what the data must determine. A product, for instance, must assemble the component maps into exactly one map with the given projections. If several outputs are acceptable and the user only needs one, find a suitable output or selection rule. Claim uniqueness only when the specification calls for it. Where another participant makes an independent choice, include its possibilities in the domain of the promised result.
+Hold the supplied data fixed and try varying a proposed result. Where there is a next operation, try each alternative there and compare the results. Check separately which alternatives the problem admits. If the alternatives lead to different consequences that matter to the user, or the problem admits only some of them, look for the input or rule that settles the difference. Keep the admissible possibilities open where the data do not decide between them. A product, for instance, must assemble the component maps into exactly one map with the given projections. If several outputs are acceptable and the user only needs one, find a suitable output or selection rule. If uniqueness matters, show why no other result can satisfy the same conditions. Where another participant makes an independent choice, include its possibilities in the domain of the promised result.
 
 These examples show how the required use determines which maps to seek.
 
 | Needed use | Maps and question to formulate |
 | --- | --- |
-| Carry any two supplied components together and recover each one. | Seek the two projections. For every pair of component maps with the same source, is there a unique map into the proposed object with those projections? |
-| Carry either kind of input, then process it according to that kind. | Seek maps from each input object into the new object. Do the two processing rules determine one rule on the combined object? |
+| Carry any two supplied components together and recover each one. | Seek two projections. For every allowed source and pair of component maps from it, can you form a map into the proposed object that gives back those maps under projection? Require uniqueness if the components must determine the whole (§4.2). |
+| Carry either kind of input and let the two processing rules determine how to process the whole. | Seek a map from each input object into the combined object. For every allowed destination and pair of processing rules into it, is there exactly one map from the combined object to that destination that recovers each rule on its input branch (§4.2)? |
 | Combine components that must agree about a common quantity. | Express both accounts of that quantity in one codomain and require equality. |
 | Identify inputs while retaining selected answers. | Which maps give the same answer on identified inputs, and therefore can operate on classes? MATH.2 supplies that quotient construction. |
 | Interpret everything built from generating operations. | Which assignment to generators extends to a map preserving the operations? MATH.5 supplies the extension and its uniqueness. |
@@ -405,7 +405,7 @@ Choose the mathematical setting along with the maps. In the main route, the obje
 
 #### MATH.16:4.2 - State the universal property before choosing an encoding
 
-Turn the use into a requirement by comparing the proposed object with arbitrary permitted ways of supplying or processing its data:
+To find the maps and equations that express the intended use, compare the proposed object with every permitted way of supplying or processing its data.
 
 1. Fix the objects already given by the question, together with their maps and laws. They remain the same throughout this comparison.
 2. Introduce a variable object X for a possible source of data, or Z for a possible destination. Describe the maps and equations that make it an allowed instance of the needed use. Consider every permitted instance. For example, a source of two components supplies functions from X to each fixed component set.
@@ -476,7 +476,7 @@ A new operation on the components needs a compatibility test. Here take Q to be 
 
 `s(u(a))=t(v(b))` whenever `s(a)=t(b)`.
 
-The original agreement does not settle the changed one. A failed pair identifies which update or agreement condition must change. This gives a way to work on operations themselves while keeping their required uses visible.
+The original agreement does not ensure agreement after the update. For a failing pair, compare the two proposed images in C. If `u` is fixed, collect `s(u(a))` for all `a` paired with a given `b`. Two different values exclude any single choice for `v(b)`. For one value, look for an allowed `v(b)` that `t` sends to it. If no `a` is paired with `b`, the agreement imposes no restriction there, but a total `v` still needs an allowed value at `b`. Reverse the roles when `v` is fixed. Check whether one pair of allowed update functions can satisfy the equation for every pair in Q. If none can, report the conflict before proposing any change to the shared relation. This gives a way to work on operations themselves while keeping their required uses visible.
 
 **Additional structure -- groups.** When the update must also be a homomorphism, establish preservation of the group operation. Agreement of the updated components alone establishes only a function on the set of compatible pairs.
 
@@ -486,7 +486,7 @@ Return the construction with the maps and conditions needed by its consumer. A n
 
 For a mathematical question, stop with the required map, equality, usable construction or demonstrated obstruction. For computation, obtain the procedure and resources needed for the chosen representation through C.29.2. To finish listing a pullback by exhaustive pair testing, obtain finite lists covering the candidates, computable images and a terminating equality test. Finitely many matches alone give no stopping point.
 
-For an application to another subject, C.29 supplies the correspondence that gives the mathematical objects and equations their subject meaning. A compatibility equation must represent the agreement the work requires. A pairing of functions on one input describes a different operation from two executions that modify a shared input. For the latter use, first specify which values each step reads and changes, and which intervening steps are permitted. Use that account to decide whether a function construction represents the work; the pairing alone leaves those interactions unspecified.
+For an application to another subject, C.29 supplies the correspondence that gives the mathematical objects and equations their subject meaning. To write a compatibility equation, express the shared quantity on both sides using the same reference, units and occasion. Derive the relation from the connection itself (§5.3). Check what each measurement can establish about those values. A pairing of functions on one input describes a different operation from two executions that modify a shared input. For the latter use, first specify which values each step reads and changes, and which intervening steps are permitted. Use that account to decide whether a function construction represents the work; the pairing alone leaves those interactions unspecified.
 
 When the question changes, return to the affected mapping requirement. Adding agreement can turn a product question into a pullback question. Needing to accept either input can call for a coproduct. Needing only selected answers can call for a quotient. Retain the earlier construction while it still serves its question.
 
@@ -526,7 +526,7 @@ Let A and B be the sets of possible states of two component models. Each state s
 
 The product `A × B` contains every pair. The pullback consists of the pairs `(a,b)` for which `u(a)=v(b)`. The projections return the complete states a and b, leaving their other quantities available to the next calculation.
 
-If the connection imposes a 2 V drop from the first terminal to the second, a pair with readings 5 V and 3 V now meets the condition. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
+If the connection imposes a 2 V drop from the first terminal to the second, model potentials of 5 V and 3 V now meet the condition. To use meter readings, account for reference levels and measurement error before inferring a drop. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
@@ -625,7 +625,7 @@ To locate the failure, specify the rule's domain, construction and relevant laws
 
 ### MATH.17:4 - Solution
 
-**Local mantra:** state the change to the rule; construct its admissible inputs; establish composition; construct the higher-order operation; derive its consequence; use or revise it.
+**Local mantra:** name the question about the rules → specify the admissible operations → derive the composition or transformation the question needs → establish its law or show where it fails → use the result.
 
 #### MATH.17:4.1 - Specify the operations and the question about them
 
@@ -637,7 +637,7 @@ Formulate the intended operation on rules. It might take two operations and comp
 
 #### MATH.17:4.2 - Construct the admissible collections
 
-For each relevant pair A, B, specify `Adm(A,B)`, the collection of operations allowed from A to B. Give a condition that can be used to establish membership. Examples include preserving an order, maintaining a relation between components, or mapping a designated subset into itself.
+For each relevant pair A, B, specify `Adm(A,B)`, the collection of operations allowed from A to B. To decide which operations to admit, trace what their users rely on and which changes the problem allows. Write the resulting test for an arbitrary candidate and the inputs it must handle. If a relation has to hold at every step, apply the condition to each transition, including intermediate ones (§5.1). Examples include preserving an order, maintaining a relation between components, or mapping a designated subset into itself.
 
 When the operations are functions, MATH.16 §4.3 constructs the function object and evaluation `ev(f,x)=f(x)`. Restrict that object by the required condition. A rule with several inputs can be represented by a function on their product when a tuple contains all the inputs it needs.
 
@@ -683,13 +683,13 @@ A different higher-order operation can have a different useful law. Differentiat
 
 #### MATH.17:4.5 - Use the construction to change or compare rules
 
-Compute the proposed changed operation and derive the consequence that motivated it. When comparing “transform each step” with “transform the whole”, keep both expressions until their equality is established or a separating input is found.
+Compute the proposed changed operation and derive the consequence that motivated it. When comparing “transform each step” with “transform the whole”, check their types and domains of definition first (§§4.1–4.2). For equality of functions of the same type on the same domain, compare their values on an arbitrary input. A proof that some input separates them suffices to refute equality (§5.2).
 
-The result consists of the usable construction and the conditions supporting the consequence. For a finite example, a counterexample can settle a failed universal claim. A general preservation claim needs an argument over its stated inputs.
+Return the usable construction and the conditions supporting the consequence. A general preservation claim needs an argument over its stated inputs.
 
 Return to the affected condition when the task changes. A new interaction between entries may invalidate pointwise lifting. A narrower resource budget may invalidate closure. A new question about how the operation was obtained may require retaining the construction that an input-output function discarded.
 
-When this mathematics describes a working method, use C.29's correspondence to identify what the mathematical operations represent and which practical distinctions they retain. A proposed program transformation also needs its execution semantics. Those connections let the result inform the work while keeping the mathematical and subject claims recoverable.
+When this mathematics describes a working method, use C.29's correspondence to identify what the mathematical operations represent and which practical distinctions they retain. For a proposed repetition, check whether the next run takes the previous output, rereads the original or acts on a state that has since changed. Only the first directly supplies the argument for the second application in §5.2. A proposed program transformation also needs its execution semantics. Those connections let the result inform the work while keeping the mathematical and subject claims recoverable.
 
 ### MATH.17:5 - Archetypal Grounding
 
@@ -699,7 +699,7 @@ Let `X={0,1} x {0,1}`. An update is allowed to change at most one coordinate of 
 
 If the requirement limits each elementary step, keep a sequence of these steps and inspect intermediate states. If it limits the difference between initial and final states, test the composite against that bound and reject this pair. The same counterexample distinguishes the two intended uses.
 
-Now take another requirement: the two coordinates must stay equal. Put `P={(0,0),(1,1)}` and admit functions sending P into P. The joint flip belongs; either single-coordinate flip fails. Closure follows from :4.3. This change of admissibility supplies a composable class suited to the equality requirement.
+Now change the rule. Whenever the two coordinates start equal, they must end equal. Put `P={(0,0),(1,1)}` and admit functions sending P into P. Flipping both coordinates in one update belongs to this class. Either single-coordinate flip fails. On either starting pair in P the first of the two single flips makes the coordinates unequal. The second restores equality. That sequence cannot be used when the coordinates must agree after every step. The new class is closed under composition by :4.3.
 
 #### MATH.17:5.2 - Lift a rule, then change how repetition is distributed
 
@@ -751,7 +751,7 @@ For the construction being used:
 
 - The operations have recoverable inputs, outputs, equality and admissibility conditions.
 - The required compositions preserve their stated domain, including any restriction on joint inputs. A failed closure claim identifies the obstruction and the uses it leaves open.
-- The higher-order operation has a construction and returns an admissible output.
+- For a proposed higher-order operation, the construction returns an admissible output on every required input, or the obstruction to that claim is established.
 - Each law used to derive the result has the required scope and an argument. A counterexample can refute a universal law. To infer the law from finite tests, cover its stated domain or justify the extension.
 - The resulting comparison or changed rule answers the starting question.
 - A subject or computational application supplies the correspondence or execution account needed by that use.
@@ -852,7 +852,7 @@ Construct only the paths needed for the immediate question, or describe a family
 
 For paths `p:x→y` and `q:y→z`, write `p;q` for the path obtained by putting the list of `q` after the list of `p`. Here the semicolon is read in execution order: first `p`, then `q`.
 
-Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. When the receiver needs to reach a target, examine another permitted path or find a connecting arrow that the rules permit.
+Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. On a finite graph where you can enumerate the permitted arrows from each object, mark the end of the first path. Follow the permitted arrows from marked objects, marking new objects and keeping the first arrow that reached each. Stop at the required start of the second path or when no new object can be marked. If you marked the required object, retrace those arrows to recover a connection. Otherwise every permitted arrow from a marked object ends at another marked object or the same one. Every path from the end of the first path must therefore stay among the marked objects. You can also seek another route to the target.
 
 Concatenation gives two laws:
 
@@ -871,7 +871,7 @@ If each generator has a supplied additive cost, obtain a path's cost by adding t
 
 If a representation hides an intermediate object, test the attempted composition that made the distinction matter. Refine the objects or retain the paths until the subsequent operation is well defined. MATH.2 constructs an identification that preserves selected operations; it can reduce the structure when those distinctions are no longer needed.
 
-An interpretation can associate generators with transformations in another setting. The mathematical path then specifies their composition. Whether those transformations are available and adequate in that setting is the application's question, using such common methods as FPF C.29 and B.5.MPC.
+An interpretation can associate generators with transformations in another setting. The mathematical path then specifies their composition. Use FPF C.29 and B.5.MPC to check how each transformation can occur and what enables the next. For a promised route, distinguish a step the traveller can choose from an outcome controlled by someone else. A path through a permission grant can establish possibility while leaving a guarantee open.
 
 One permitted path settles reachability. A failed join settles whether those particular paths compose. To conclude that the target is unreachable, give a reason covering every permitted route. If the available rules leave an essential connection undecided, identify it and say which conclusion is still open. When the recipient needs a rule for constructing paths, give the formation and composition rules with their conditions. Reuse an established concatenation law while its definitions hold.
 
@@ -919,7 +919,7 @@ Treating each update as one indivisible arrow would lose the second path. Requir
 
 ### MATH.1:6 - Bias-Annotation
 
-A familiar drawing can make location seem like the whole state. Compare routes to the same place. If only one permits the next move, retain the permission too.
+A drawing can hide part of the state. Compare histories that end at the same vertex. If a continuation is available after only one history, or has a different consequence, identify what distinguishes those histories and retain it in the endpoint (§4.1). In §5.1 that distinction is permission.
 
 The construction also favors retaining history. This is useful while the role of the generators is unsettled, but it can be unnecessarily expensive when only a value or an equivalence class is needed. When using a quotient or evaluation, state the operation or question it preserves.
 
@@ -935,11 +935,11 @@ The construction also favors retaining history. This is useful while the role of
 
 ### MATH.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Join by location while losing an enabling condition.** In :5.1, replacing `V0` and `V1` by `V` creates an apparent connection that the permission rule excludes. Restore the condition in the intermediate object and try the composition again.
+**Join at an endpoint that hides an enabling condition.** In :5.1, replacing `V0` and `V1` by `V` creates an apparent connection that the permission rule excludes. Restore the condition in the intermediate object and try the composition again.
 
 **Use a path value as a substitute for a path.** The same length can describe `a;b` and `b;a`. Return the list when order matters; return the value when the question only consumes that value.
 
-**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. To exchange generators, establish that they commute where used.
+**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. For a proposed exchange, check that both orders are allowed. To preserve the whole transformation, establish that they commute on the required inputs. If only cost matters, a proof of equal cost can suffice.
 
 ### MATH.1:9 - Consequences
 
@@ -1063,7 +1063,7 @@ Use this when you want to know **what you have to remember now to keep answering
 
 Thus the number of groups is the least number of distinct memory states for this task. Preparing the groups can cost more than keeping the original states. If observations arrive with the changes, use whatever they tell you in the comparison. If the task is to select any one satisfactory action, several different answers may all work. In that case ask whether a common action works throughout a group (MMP.8:4.4). The minimality argument above relies on preserving all specified answers and availability.
 
-**Is there a coarsest partition when I only need one workable response?** Suppose a sender sees one of finitely many records. They can send any one mark determined by the record. A recipient with only that mark and an agreed rule must select a response. Start with a nonempty set of workable responses for each record. If one record has none, even sending it in full would not solve the problem.
+**Is there a coarsest partition when I only need one workable response?** Suppose a sender sees one of finitely many records. They can send any one mark determined by the record. A recipient with only that mark and an agreed rule must select a response. For each record, take the responses that work in every situation that could produce it. Use these sets directly if supplied. If one record has none, even sending it in full would not solve the problem.
 
 A partition is sufficient if every group has a response that works for all its records. Ask two questions. How few groups will do? Is there a sufficient partition I could recover from **every** sufficient partition just by merging groups?
 
@@ -1098,7 +1098,7 @@ The right side is independent of the chosen representatives precisely because co
 
 This argument is reusable for unchanged conditions. The useful result is an operation on classes, together with the relation and the reason it is valid.
 
-Preserve a representative or a way to construct one when later work needs an individual object. Knowing only a class may be sufficient for one answer and insufficient for a later request about a member.
+If any member will do, keep a representative or a way to construct one. To recover the original object, retain it or the information that identifies it within the class. Knowing only a class may be sufficient for one answer and insufficient for a later request about a member.
 
 #### MATH.2:4.5 - Check which answers can be recovered and use the result
 
@@ -1161,7 +1161,7 @@ A temperature-checking method accepts values labelled Celsius or kelvin. It conv
 
 Let n(v,C)=v+273.15 and n(v,K)=v. Identify inputs when their n-values agree. Every input has a normalization result, and identified inputs have equal results; both the normalization and the following interval test therefore descend to these classes. This uses the separate input and output sorts of :4.1.
 
-A later question about the original unit cannot be answered from the class alone. Retain the label when that question matters. If the description of the working method places comparison before normalization, Method Engineering A.3.1.CC:4.4 helps locate and repair that contradiction. The mathematical compatibility test and the repair of the described work answer different parts of this example.
+A later question about the original unit cannot be answered from the class alone. Retain the label when that question matters. If the description places comparison first, check which interval it uses. Testing Celsius values against [0,30] gives the same decision here. Using the kelvin limits on those numerals does not. Check any separate requirement to normalize or to do so first. Use Method Engineering A.3.1.CC:4.4 to locate and repair a conflict. The mathematical compatibility test and the repair of the described work answer different parts of this example.
 
 ### MATH.2:6 - Bias-Annotation
 
@@ -1184,13 +1184,13 @@ A counterexample closes a failed proposed identification. It does not require a 
 
 ### MATH.2:8 - Common Anti-Patterns and How to Avoid Them
 
-**Use a resemblance as if it partitioned the set.** The distance-at-most-one example fails transitivity. Establish the relation being used before computing with its classes.
+**Use a resemblance as if it partitioned the set.** Check reflexivity, symmetry and transitivity (§4.2). To challenge transitivity, look for two objects related through a third but unrelated to each other.
 
-**Check outputs but ignore availability.** In the permission case, the absence of one output is the failure. Include the domain condition when operations are partial.
+**Check outputs but ignore availability.** For a partial operation, test whether changing representatives can turn a permitted application into an unavailable one (§4.3). Where both are defined, compare their output classes too.
 
-**Treat any valid quotient as adequate for every query.** Parity supports addition of classes while losing the numerical sum. Check the value the receiver asks for.
+**Treat any valid quotient as adequate for every query.** Within each relevant class vary the representative. A required exact value must stay fixed. If one acceptable action will do, group the possibilities by all the information available when acting. Seek a common action within each resulting group (§4.5).
 
-**Impose one equation but ignore its consequences under composition.** Identifying `a^2` with the empty path also identifies `a^3` with `a`. Carry the equation through the retained operation, or keep the objects distinct.
+**Impose one equation but ignore its consequences under composition.** Carry the equation through the retained operation (§4.3). With concatenation retained, identifying `a^2` with the empty path also identifies `a^3` with `a`. Keeping the latter two distinct then requires giving up the first identification. If both concatenation and the first identification are required, show which answers the quotient cannot supply (§5.3).
 
 ### MATH.2:9 - Consequences
 
@@ -1278,9 +1278,9 @@ List the generators and the rules for building finite expressions from them. An 
 
 Distinguish the freely formed expressions from any equations imposed on them. For example, treating `x*y` and `y*x` as the same requires a commutativity equation. The written resemblance of the expressions does not supply that equation.
 
-Name the target set and a corresponding operation for each source operation, including the value of each constant. Every required target operation must be defined on the inputs it receives. This pattern's total-operation construction does not supply a partial operation's domain.
+Name the target set. Use the corresponding target operations when given. To devise one from an intended interpretation, take arbitrary operands and try expressing the image of their result in terms of their images (§5.2). Two uses of the same operation that give identical operand images but different result images rule out that interpretation. A single operation on those images could return only one result. Where the task permits a change, try retaining more information or revising the assignment. Supply the image of each constant. To evaluate the expressions you need the target operations on all tuples that can arise. To specify total operations on the stated target set, define them on every tuple of the right arity, including any the assignment never reaches. This pattern's total-operation construction does not supply a partial operation's domain.
 
-For a word construction, state the target composition `star` and its identity `e`. The operation must be associative for unparenthesized words to denote a composition independently of grouping. MATH.1 constructs the source words or paths; here the task is to build their map into the target structure.
+For a word construction, state the target composition `star` and its identity `e`. For the target monoid, establish associativity and the identity laws throughout the target. To evaluate just the words over the assigned generators, it suffices that those laws hold on the closed collection generated by their images and `e`. MATH.1 constructs the source words or paths; here the task is to build their map into the target structure.
 
 For typed paths, assign each source object X a target object F(X). The target must supply arrows, associative composition on matching endpoints, and an identity at each object. Assign each generator `a:X -> Y` an arrow `a_target:F(X) -> F(Y)`. A target can consist of sets and functions; different source objects may then receive sets of different kinds of values. Check these domains before composing.
 
@@ -1328,13 +1328,13 @@ When the source equivalence is generated by stated equations and their use insid
 
 An equation schema such as `s*t=t*s` ranges over its permitted substitutions. Checking one numerical substitution leaves the other instances unresolved. Establish the target law for the required range or return a failing instance. If the source also has additional identifications, include them in the comparison.
 
-A failed equation gives a concrete choice: change the generator assignment, change the target operations, or use a source construction that retains the distinction. Each option changes the mathematical account. Select the one that still answers the receiving question.
+A failed equation rules out this extension with the specified assignment and operations. If a revision is open, change an assignment or target operation, or use a source construction that retains the distinction. Check the revised account against the receiving question.
 
 #### MATH.5:4.5 - Use the map and inspect what it forgets
 
 Evaluate the needed expression or pass the reusable map to its consumer. The preservation argument permits calculation by parts and supports substitution of an equivalent source expression.
 
-To find a preimage of a target value y, look for an admissible source t with `E(t)=y`. For a finite list with decidable matches, evaluate the candidates until one matches or you exhaust the list. Some target values may have no preimage. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
+To find a preimage of a target value y, look for an admissible source t with `E(t)=y`. For a finite list with decidable matches, evaluate the candidates until one matches or you exhaust the list. Some target values may have no preimage. If you know that this value was produced by evaluating an admissible input, you can identify that input by showing that only one admissible input maps to that target or by retaining enough to distinguish it from the others. A homomorphism alone need not identify it.
 
 After a changed generator value, reuse the recursive definition and preservation proof for freely formed expressions. Recheck any imposed equation whose evaluated sides can change. After a changed target operation, revisit the clauses and laws that used it.
 
@@ -1368,7 +1368,7 @@ Let a word contain commands `I` and `D`. Their mathematical effects on an intege
 
 `I(x)=x+1`, `D(x)=2*x`.
 
-Represent an affine transformation `x -> s*x+t` by the pair `(s,t)`. Thus `I` receives `(1,1)` and `D` receives `(2,0)`.
+Start with x. One command gives `x+1` and the other `2*x`. Allow both the multiplier and the added constant to vary, giving `s*x+t`. Adding one changes the constant and doubling scales both coefficients. So try keeping the pair `(s,t)` to represent the affine transformation `x -> s*x+t`. Thus `I` receives `(1,1)` and `D` receives `(2,0)`.
 
 For `(s,t)` followed by `(u,v)`, define:
 
@@ -1394,7 +1394,7 @@ Take source objects A and B, with generators `u:A -> B` and `v:B -> A`. Interpre
 
 Extension gives `E(u;v)(n)=n`, whereas `E(v;u)(n,m)=(n,0)`. The first composite therefore equals `E(id_A)`. The second differs from `E(id_B)`: it sends (7,5) to (7,0). The interpretation can descend through the source equation `u;v=id_A`, together with the equations generated from it by permitted composition. It keeps the information that the return path loses the second component.
 
-Now require `v;u=id_B` as well. The same assignment fails that new equation. Keep the free-path interpretation or the first quotient, change the assigned maps, or change the required identification. Both composites are valid paths; the failed assertion concerns their values, not whether they can be formed. This distinction lets a representation carry construction followed by recovery without claiming recovery in both directions.
+Now require `v;u=id_B` as well. The same assignment fails that new equation. The free-path interpretation and the first quotient still work for their earlier questions. With both equations and the same sets, the assigned maps would have to be mutual inverses. The function `u_target` misses (7,5), and `v_target` sends (7,5) and (7,0) to the same integer. Neither map can stay as it is. If the assignments are fixed, report the obstruction. Both composites are valid paths. Their assigned values violate the second equation. This distinction lets a representation carry construction followed by recovery without claiming recovery in both directions.
 
 ### MATH.5:6 - Bias-Annotation
 
@@ -1423,7 +1423,7 @@ If the question is whether an assignment extends to a map, one required equation
 
 **Assign unrelated values to composites.** Define their values through the target operations. Otherwise the map can fail the very composition it is intended to represent.
 
-**Carry commutative arithmetic into ordered operations.** The matrix and command cases supply counterexamples. Keep the source order or justify the commutativity required by the quotient.
+**Carry commutative arithmetic into ordered operations.** The matrix and command cases supply counterexamples. Where order is retained, evaluate in that order. Where the source equates the two orders, establish equality of the images for every required instance or report the obstruction.
 
 **Check one instance of a general equation.** Recover its substitution range. Establish the law there or return a failing instance.
 
@@ -1463,7 +1463,7 @@ The useful comparison is with a supplied map or independent evaluation of a smal
 - **Uses MATH.4:** construct the evaluation on finite expressions and prove its recursive clauses and uniqueness.
 - **Uses MATH.2 when equations identify expressions:** obtain representative-independent evaluation on the quotient.
 - **Connects with FPF C.29:** use the mathematical map in a subject correspondence and recover the result needed there.
-- **Connects with Method Engineering:** a mathematical account of composed methods can use the affine-effect construction; B.1.5.CM develops the proposed composition account; A.3.1.CC checks its claims and returns a correction to the description or construction that needs it.
+- **Connects with Method Engineering:** derive how the effects of permitted steps combine (§§4.1–4.3). Use words for freely composable steps (§5.2) or typed paths where endpoints govern availability (§5.3). B.1.5.CM develops the proposed composition account. A.3.1.CC checks its claims and returns a correction to the description or construction that needs it.
 
 ### MATH.5:End
 
@@ -1479,7 +1479,7 @@ Use this pattern when another representation makes a mathematical construction e
 
 A *bijection* pairs every element of one set with one element of another and has an inverse that recovers each starting element in either round trip. It can be used to define operations and relations on the receiving set. With those definitions, the map becomes an *isomorphism* of the chosen structures: it preserves their operations and reflects their relations.
 
-Start with one needed operation and one input. Recover the input in the source, perform the source operation, and map its result back. Return the resulting operation and its domain, or the part of the proposed correspondence that cannot be reversed.
+Start with one needed operation and an arbitrary tuple of receiving inputs. Decode each input. Where the source operation is defined, perform it and encode the result with the map for its output. This gives the transported operation and its domain (§4.3). Check it against any operation already required there (§4.5). Report a failed inverse or preservation condition.
 
 The reader needs functions, composition, inverse functions and elementary algebra. The main construction covers operations with finitely many inputs, constants and relations on sets. The worked coordinate example also uses squared Euclidean length. If the map and the needed preservation result are already available, use them. A one-way representation or a summary that deliberately forgets distinctions can instead use MATH.2, MATH.5 and FPF C.29.1 for the result it preserves.
 
@@ -1512,7 +1512,7 @@ For a single update, C.29.1's correspondence comparison can be sufficient. Use t
 
 #### MATH.7:4.2 - Establish the reversible map on its declared sets
 
-Give `h:X→Y` and `r:Y→X` and establish both equations:
+Given `h:X→Y`, try solving `h(x)=y` for an arbitrary y in Y. If the solution is unique for each y, take it as `r(y)`. For a finite table reverse the pairs and check for missing inputs and multiple answers. For this or a supplied `r:Y→X`, establish both equations:
 
 `r(h(x))=x` for every `x` in X;
 
@@ -1550,7 +1550,7 @@ For each operation, substituting `h(x_i)` into its definition and cancelling `r(
 
 `op_Y(h(x1),...,h(xn))=h(op_X(x1,...,xn))`.
 
-Any other receiving operation with this equality must coincide with the constructed one: every receiving input has the form `h(x_i)`. Thus the source operation and h determine the transported operation uniquely on Y.
+Every receiving input has the form `h(x_i)`, so this equality determines the receiving operation uniquely on its transported domain. For a partial operation the equality on defined inputs alone would still allow extra inputs. The domain rule in §4.3 excludes them.
 
 To carry an equation built from these operations, follow its expressions from the variables and constants through each operation. Variables are mapped by h, constants by their specified images, and the displayed equality carries each composite expression. This is an induction on the expression's construction; MATH.4 supplies that form of argument.
 
@@ -1618,7 +1618,7 @@ Now ask for squared Euclidean length, `L_X(x,y)=x^2+y^2`. The result is a real n
 
 The source vector `(0,1)` has squared length 1 and maps to `(1,1)`. The transported formula still returns 1. The familiar formula `u^2+v^2` would return 2.
 
-A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. A later physical interpretation of these coordinates uses C.29 for its subject correspondence.
+A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. For a physical use (C.29), trace how the readings were obtained. Check that x and y measure perpendicular components in the same units and that the instrument or conversion actually reports their sum as u and the second component as v. A pair labelled (1,1) alone leaves both length calculations open.
 
 ### MATH.7:6 - Bias-Annotation
 
@@ -1638,11 +1638,11 @@ For a claimed transport, check the conditions below. To demonstrate an obstructi
 
 **Change the labels and retain an incompatible operation.** In :5.1 ordinary addition on the new labels solves a different equation. Construct the receiving operation and compare any required incumbent.
 
-**Recover source elements and assume every target element is covered.** Establish the second inverse equation or restrict the target to the image, as :4.2 requires.
+**Recover source elements and assume every target element is covered.** Establish the second inverse equation on the required target. If a target element has no preimage, report the obstruction. Restrict the target to the image only when it suffices for the question (§4.2).
 
-**Transfer every property after checking one operation.** The coordinate example preserves addition while squared length needs another formula. Include the quantity or relation used by the requested result.
+**Transfer every property after checking one operation.** For each further quantity or relation the conclusion uses, translate its arguments and check what, if anything, changes in its result (§§4.3–4.4). A change of coordinates can leave addition unchanged while changing the formula for length (§5.3).
 
-**Choose a familiar operation for a new question.** The bit-vector example needs OR for union and XOR for symmetric difference. Translate the operation the question asks for.
+**Choose a familiar operation for a new question.** Decode arbitrary inputs, apply the newly requested operation and encode its result (§4.3). Compare that rule with the one you hoped to reuse (§5.2).
 
 ### MATH.7:9 - Consequences
 
@@ -1732,7 +1732,7 @@ Respect the domains and arities. A binary operation needs two admitted inputs; a
 
 Extend the interpretation through constructed expressions. Interpret each input, then interpret the operation applied to those inputs. A composite expression is handled by repeating this rule through its construction. MATH.5 develops the extension from generators when the source is presented that way.
 
-An assertion also has a construction. Translate equality, conditions and quantifier ranges. For `there exists x in A with P(x)`, the target must express both the interpreted domain A and the interpreted condition P. Enlarging that range can admit a solution that the original problem excludes; :5.2 works this failure.
+An assertion also has a construction. Translate equality, conditions and quantifier ranges. Keep track of which choices can depend on which variables. A witness for each input may vary with that input. To translate a claim that one witness works for all inputs, keep it fixed while the input varies. For `there exists x in A with P(x)`, the target must express both the interpreted domain A and the interpreted condition P. Enlarging that range can admit a solution that the original problem excludes; :5.2 works this failure.
 
 When an interpretation uses a basis, representative or another choice, supply it or a means of obtaining it. Determine whether changing the choice changes the result, or only changes a representation with a known comparison.
 
@@ -1774,7 +1774,7 @@ Carry the intended calculation, construction or argument into the receiving acco
 
 A changed primitive, quantifier range or allowed-map class can change the comparison. Revisit the affected construction and its argument. Keep conclusions whose ingredients and conditions are unchanged.
 
-For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For an application, use C.29 to relate the mathematics to the subject, C.29.2 to develop a missing computation and C.29.3 to check its execution and interpret the result. Mathematical agreement can then inform the application through those explicit connections.
+For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For an application, use C.29 to relate the mathematics to the subject, C.29.2 to develop a missing computation and C.29.3 to check its execution and interpret the result. Check how each account’s quantities are obtained and used. For example, trace the origin in §5.4 to the reference level used by each instrument. Comparing two reported positions can require converting to a common origin even when the same rule for differences holds in both.
 
 ### MATH.18:5 - Archetypal Grounding
 
@@ -1786,11 +1786,11 @@ One account starts with a set S and a binary operation `a∨b` satisfying associ
 
 Another starts with a partial order in which every pair has a least upper bound. An upper bound of a and b is an element z with `a<=z` and `b<=z`. The least upper bound lies below every such z. Antisymmetry makes it unique. We want to move constructions between these descriptions.
 
-From the operation, define `a<=b` to mean `a∨b=b`. Idempotence gives reflexivity. If `a∨b=b` and `b∨a=a`, commutativity gives a=b, establishing antisymmetry. If `a∨b=b` and `b∨c=c`, associativity gives:
+If `a<=b`, then b is already an upper bound of a and b, and any upper bound must be at least b. So an operation intended to give the least upper bound would have to return b. Starting with the operation, try defining `a<=b` to mean `a∨b=b`. Idempotence gives reflexivity. If `a∨b=b` and `b∨a=a`, commutativity gives a=b, establishing antisymmetry. If `a∨b=b` and `b∨c=c`, associativity gives:
 
 `a∨c=a∨(b∨c)=(a∨b)∨c=b∨c=c`.
 
-Thus the relation is transitive. Also `a∨b` is an upper bound of a and b. If z is any upper bound, then `(a∨b)∨z=a∨(b∨z)=a∨z=z`. So `a∨b<=z` and the original operation supplies the least upper bound.
+Thus the relation is transitive. Also `a∨(a∨b)=(a∨a)∨b=a∨b`, and likewise `b∨(a∨b)=a∨b`. Thus `a∨b` is an upper bound of a and b. If z is any upper bound, then `(a∨b)∨z=a∨(b∨z)=a∨z=z`. So `a∨b<=z` and the original operation supplies the least upper bound.
 
 Conversely, define `a∨b` to be the least upper bound in the ordered account. Uniqueness makes the operation commutative and idempotent. Both `(a∨b)∨c` and `a∨(b∨c)` are the least upper bound of the same three elements, giving associativity.
 
@@ -1847,15 +1847,15 @@ For the comparison being used:
 - Needed preservation, reflection and recovery claims have arguments at that scope.
 - Two-way claims inspect both composites and the compatibility required by the allowed operations.
 - A failed claim identifies a changed answer or unavailable construction and determines the retained use or repair.
-- The receiver can perform the intended transfer with the supplied result and conditions.
+- Starting with what the receiver knows and the supplied interpretation, derive the intended consequence or construct the required operation in the other account. If the receiver must recover a solution, show how to obtain it in the original domain (§§4.2–4.5).
 
 ### MATH.18:8 - Common Anti-Patterns and How to Avoid Them
 
-**Matching objects while silently widening maps.** The order-and-join comparison recovers the objects, but its operation-preserving maps form a narrower class than all monotone maps. Select the class required by the next construction.
+**Matching objects while silently widening maps.** Identify the operations or relations the next construction uses. For each kind of map admitted on the receiving side, establish that it respects them or restrict the construction to maps that do (§§4.3–4.4).
 
 **Solving the translated equation in an enlarged domain.** The integer solution in :5.2 fails the original domain condition. Translate the quantifier range and check the return of any computed candidate.
 
-**Using an equivalence for added structure.** The linear comparison in :5.3 supports linear operations. A length question adds an inner product and the obligation to carry it through the coordinate change.
+**Using an equivalence for added structure.** Trace the new question to the operations or relations it uses. For any that the equivalence leaves open, give the additional interpretation and check the transfer again. In :5.3 the length calculation needs the inner product in the chosen coordinates.
 
 ### MATH.18:9 - Consequences
 
@@ -1914,7 +1914,7 @@ Use a supplied theorem directly when its premises are met and its conclusion ans
 
 ### MATH.19:2 - Problem
 
-Forward calculation can produce true statements without approaching the wanted conclusion. Working backward can produce a useful-looking requirement that is stronger than the available assumptions. Combining the two requires discovering a statement that is both obtainable and sufficient for the next inference.
+Forward calculation can produce true statements without approaching the wanted conclusion. Working backward can suggest a premise that would suffice for one proof but is stronger than the available assumptions. Combining the two requires discovering a statement that is both obtainable and sufficient for the next inference.
 
 The difficulty can be hidden in a parameter or an order of composition. A proof for one selected object may be used as if it covered all objects; an auxiliary claim may quietly assume the theorem being proved. A recursive step can demand a result for a changed parameter even though the induction hypothesis fixes it.
 
@@ -1991,11 +1991,11 @@ Inspect any apparent cycle. Induction can justify use of a smaller case under it
 
 For cases, establish the target for every admitted branch. For an implication, discharge its temporary assumption when returning to the outer argument. For a contradiction argument, retain the logical principle that turns the contradiction into the requested conclusion; extracting a witness can remain a further question.
 
-Write enough of the completed argument for another prepared reader to recover the decisive inference. A proof assistant can check a formal derivation and its dependencies when that is useful. Compare the checked statement with the intended statement before using the result.
+To decide how much to write at the decisive inference, derive the next claim from what the passage has established and the results and rules the reader can be expected to know. If that requires a new lemma, supply its derivation or point to an accessible proof with the needed hypotheses. A proof assistant can check a formal derivation and its dependencies when that is useful. Read the checked statement back in the terms of the original problem. Compare the allowed objects, order of choices, assumptions and result. Try a case the work needs but the formal statement might exclude, such as a nonempty accumulator in §5.3 when that generalization is required.
 
 #### MATH.19:4.6 - Return the result to its use
 
-A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the work of constructing the proof is at issue, distinguish a lemma supplied in the problem, a step proposed by a collaborator or by proof search, and the inference the contributor selected, developed or checked. Use the evidence of that work to attribute the decisive step. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
+A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the work of constructing the proof is at issue, distinguish a lemma supplied in the problem, a step proposed by a collaborator or by proof search, and the inference the contributor selected, developed or checked. To attribute the decisive step, look for an earlier draft or search history showing the proposed lemma and which suggestions had reached the contributor by then. If only the final proof survives, its validity can still be assessed while authorship of that step remains open. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
 
 An incomplete proof plan can still locate useful work: name the remaining lemma, its available premises, and the step it would close. These details can be passed to whoever continues the proof. If a counterexample defeats the claim, return it and the failed premise or implication.
 
@@ -2071,7 +2071,7 @@ The proof establishes equality of the two list results. A claim that one impleme
 
 ### MATH.19:6 - Bias-Annotation
 
-A short final proof can hide the search that found its auxiliary claim. To explain how the proof was found, show which expression or missing premise suggested the lemma, as in :5.2. If the reader is learning to find that connection, let them compare what they have with what the next step needs. Supplying the lemma can still leave its proof or application to the reader.
+A short final proof can hide the search that found its auxiliary claim. To teach a way to find the proof, show which expression or missing premise suggests the lemma, as in :5.2. For an account of the actual discovery use evidence from that search (§4.6). If the reader is learning to find that connection, let them compare what they have with what the next step needs. Supplying the lemma can still leave its proof or application to the reader.
 
 Successful instances can guide that search. The universal conclusion still needs an argument covering its admitted objects; the noncommuting maps in :5.2 show why one successful calculation could miss the decisive premise.
 
@@ -2089,11 +2089,11 @@ For the argument being constructed:
 
 ### MATH.19:8 - Common Anti-Patterns and How to Avoid Them
 
-**Using the desired conclusion inside its supporting lemma.** If the lemma that justifies a rearrangement is proved by assuming that rearrangement, the gap remains. Prove the smaller commuting statement from its own premise, as in :5.2.
+**Using the desired conclusion inside its supporting lemma.** Follow the lemma’s dependencies until you reach established premises. If you meet the desired conclusion again, find an independent argument, or justify the appeal to a smaller case by induction (§4.5). See :5.2 for a separate proof of the auxiliary claim.
 
 **Fixing a parameter that the next step changes.** The empty-accumulator hypothesis in :5.3 cannot be applied to a nonempty accumulator. Generalize the statement and recheck the base and step.
 
-**Silently changing a premise to finish the proof.** Commutation makes the rearrangement in :5.2 valid. If it is absent from the intended use, state the changed theorem or retain the interleaved operation.
+**Silently changing a premise to finish the proof.** Establish the added premise for the intended use, prove the original claim another way, or state which restricted result you have. In :5.2, without commutation you can still calculate in the original order.
 
 **Closing a different composite.** The two inverse identities in :5.1 support different conclusions. Compare the operands and order of the proved statement with the question being answered.
 
@@ -2188,7 +2188,7 @@ If the base fails, inspect the specification or its parameter conditions. Do not
 
 Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Substitute the new constructor into the required property. Which parts do the smaller outputs already satisfy? For what remains, try extending or combining those outputs at the places the constructor changes or joins. If different cases need different changes, find what in the input or the smaller outputs tells them apart. Use those tests and changes to give a rule for the whole input.
 
-Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, try transforming it while preserving its property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If the step needs more information, strengthen what the recursive calls return. To find what is missing, try inputs that give the same smaller result. What must the step still distinguish? Revisit the base cases and affected steps after changing the inputs or results.
+Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, find what must change where it joins the others. Try changing that part and follow the relations it must still satisfy to see which other parts must change with it. Check the resulting output against the whole property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If information seems to be missing, hold the smaller results fixed and vary the inputs. If the step needs different answers, look first for a distinction already supplied to that step. If none is available, trace the conflicting requirements back to the information the smaller calls must provide and strengthen what they return. Revisit the base cases and affected steps after changing the inputs or results.
 
 For tree colouring, inverting both colours throughout a subtree changes its root colour and preserves every edge contrast. A root colour parameter can save this extra traversal.
 
@@ -2277,7 +2277,7 @@ Simple recursion can also look like a recommended implementation. The division c
 - When an auxiliary value or parameter is needed, do the strengthened specification, base and step agree?
 - Are all case distinctions and witness-producing operations available for the claimed executable use?
 - Do recursive calls descend through finite constituents, or is another termination argument supplied?
-- Can the receiver obtain the witness and recover the property it uses?
+- Starting from the inputs and operations available to the receiver, can you derive how to obtain the witness and justify the property the receiver needs (§§4.3–4.5)?
 - After a changed requirement, is the affected clause or missing construction identified?
 
 
@@ -2287,11 +2287,11 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Reuse smaller solutions without checking the new edges.** Where a child has the same colour as the new root, invert all colours in that child’s subtree or construct it with the opposite root colour.
+**Reuse smaller solutions without checking the new connections.** Test what the constructor adds against the results it joins (§4.3). In the two-colour tree of §5.2, if a child has the new root’s colour, swap the two colours throughout that subtree or construct it with the opposite root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 
-**Transfer the proof after changing the input's formation.** The extra edge in the triangle is absent from the tree constructors. Reopen that new case before claiming the property for the larger family.
+**Transfer the proof after changing the input's formation.** Compare the new formation rules with the clauses and property arguments they need. Cover new cases and recheck affected uses of old ones. If previously distinct inputs now represent the same object, apply §4.4. In §5.2 an added edge can defeat the property itself.
 
 ### MATH.4:9 - Consequences
 
@@ -2346,7 +2346,7 @@ Use this pattern when a mathematical proof says that an object can be obtained, 
 
 Recover the values and operations carried by the argument. A proof that a number is divisible by four can supply the quotient; a proof connecting two function types can supply transformations between their functions. When a step supplies only existence, the same reading identifies the construction still needed.
 
-**First useful move:** find where the wanted object is introduced. Write the expression for that object and the inputs used to form it. Follow each needed input back to a supplied value, an available operation or a missing construction.
+**First useful move:** start at the required conclusion. Follow its justification back to a value used to establish it, looking inside any pair, case or cited lemma (§4.2). If you find one, write the expression for it and the inputs used to form it. Otherwise locate the step that asserts existence without supplying the object. Follow each needed input back to a supplied value, an available operation or a missing construction.
 
 The reader needs functions, pairs, case distinctions and elementary mathematical reasoning. The arithmetic cases use integers and fractions. The function case explains its own notation. Use an already available operation directly when it returns the required object. An existence conclusion can be sufficient when the receiving question does not require obtaining a witness.
 
@@ -2421,11 +2421,11 @@ Write the resulting expression or procedure in a representation the receiver can
 
 #### MATH.12:4.4 - Determine which computation the argument supports
 
-Inspect every operation on which the returned data depends. Is it supplied? Does it return on the permitted inputs? Can the case distinctions be decided? Finite composition of terminating operations gives an obtaining procedure; recursion needs its stated termination argument.
+Inspect every operation on which the returned data depends. Is it supplied? Does it return on the permitted inputs? Can the case distinctions be decided? If a branch test is missing, look for inputs still indistinguishable after the observations made so far. If the output and its justification can be obtained the same way in all those cases, use that construction directly unless the case itself is required. If different branches are necessary, look for a way to refine the observations or use a justified bound. For a procedure that uses the test, show that it settles the branch after finitely many steps on each permitted input (§5.3). Finite composition of terminating operations gives an obtaining procedure. Recursion needs its stated termination argument.
 
 A proof step that invokes a classical choice of an element does not, by that invocation alone, give an executable choice procedure. Retain the existence result and either obtain a construction for that step or use another proof that supplies one. Classical reasoning can still justify a separately defined computable function.
 
-Suppose a finite list is supplied together with a terminating test P and a proof that some listed element passes. Test the elements in order and return the first that passes. The list makes the search finite, and the proof rules out exhaustion without a result. For [2,5,8] and P(n)=(n>6), this returns 8 after three tests. The existence proof may use classical reasoning: the returned data comes from the search.
+Suppose a finite list is supplied together with a terminating test P and a proof that some listed element passes. Test the elements in order and return the first that passes. The list makes the search finite, and the proof rules out exhaustion without a result. The existence proof may use classical reasoning: the returned data comes from the search.
 
 For a formalized proof, inspect the system's rules for data and proofs. In Lean, for example, an existential proposition in `Prop` is not a data-bearing dependent pair whose witness a program may simply project. A value packaged in a data type with a proof of its property can retain its data while compilation erases the proof. Choice used to manufacture the data is a separate computational issue.
 
@@ -2435,7 +2435,7 @@ The chosen logic and evaluation rules determine the proof-to-computation corresp
 
 For a commissioned value, apply the extracted operation to the input of interest and justify the result. For a procedure, supply the obtaining steps and the argument that they produce a suitable output for every promised input. Perform a particular run when the requested deliverable includes it.
 
-Trace one input to help readers follow the expression. The general output claim comes from the construction and its proof under the stated assumptions. Where the representation can overflow, round or reorder dependent updates, establish that its operations preserve the mathematical result needed here.
+To check whether the explanation supplies a value at the point of use, derive it from the inputs and operations available to the reader. Where a step needs an extra operation, supply it or state what the reader must already know how to do. When different branches need different data, show how the input selects a branch (§5.3). The general output claim comes from the construction and its proof under the stated assumptions. Where the representation can overflow, round or reorder dependent updates, establish that its operations preserve the mathematical result needed here.
 
 Retain intermediate results when recomputation would matter. A proof transformation that preserves a function's output can still duplicate an expensive calculation. Compare implementation choices under the same output requirement.
 
@@ -2506,9 +2506,9 @@ The result includes which case holds. At p=4,q=6 it returns `Inverse(3/2)`. At p
 
 Merely reporting that one of the two conclusions holds loses the branch information the continuation needs. The construction obtains that information by testing an integer, then carries it with the result.
 
-Now replace the rational representation by access to successively narrower rational intervals enclosing an arbitrary real number. The rational procedure's test p=0 is no longer available. A nondegenerate rational interval containing zero does not by itself establish that the represented real is zero, because it also contains nonzero values. An interval [0,0] would establish equality, but the representation does not guarantee reaching such an interval. The previous proof does not supply a terminating zero test for this representation.
+Now replace the rational representation by access to successively narrower rational intervals enclosing an arbitrary real number. This changes both the information supplied and the range of values. A nonzero irrational input has no rational reciprocal, since the reciprocal of a nonzero rational is rational. For the new problem let the nonzero branch return a real reciprocal by supplying rational intervals of any requested positive width or less. The rational procedure's test p=0 is no longer available. A nondegenerate rational interval containing zero does not by itself establish that the represented real is zero, because it also contains nonzero values. An interval [0,0] would establish equality, but the representation does not guarantee reaching such an interval. The previous proof does not supply a terminating zero test for this representation.
 
-The next move is to obtain an appropriate decision procedure under additional input conditions, change the requested output to allow an unresolved case, or retain the existence conclusion without claiming the obtaining operation. The rational construction remains usable on its stated inputs.
+Look for information that separates zero from the remaining possibilities. For example, suppose the input is either zero or has magnitude at least a known positive rational d, and intervals of arbitrarily small width can be obtained. Refine to width below d. An interval still containing zero then establishes equality. Otherwise take reciprocals of the endpoints in reverse order. Refine the input interval until the resulting enclosure is narrow enough. This terminates because, once the input width is below d/2, both endpoints have magnitude at least d/2. Taking reciprocals divides the width by the magnitude of the product of the endpoints, so the new width is at most 4/d² times the input width. More generally, obtain an appropriate decision procedure under additional input conditions, find out whether the recipient can accept an unresolved case and agree on any change to the requested output, or retain the existence conclusion without claiming the obtaining operation. The rational construction remains usable on its stated inputs.
 
 ### MATH.12:6 - Bias-Annotation
 
@@ -2538,7 +2538,7 @@ Recognition can recover one witness-producing step. Assurance of the general obt
 | Change a witness that depends on x into one fixed witness for every x | Keep the input parameter and the statement's quantifier order. |
 | Project program data from a formal proposition that does not expose it | Use an appropriate data-bearing construction or obtain the value by another supported method. |
 | Infer termination from a program type that permits general recursion | Establish termination for the computation or retain its partial scope. |
-| Replace one calculation by repeated calls while forgetting changing state or cost | Retain shared results and restore the state needed by the mathematical model. |
+| Replace one calculation by repeated calls while forgetting changing state or cost | Establish that the calls still implement the intended operation. Include relevant state and compare effects. Share a result when reuse is valid and saves needed work. |
 
 ### MATH.12:9 - Consequences
 
@@ -2618,7 +2618,7 @@ Name the carrier sets, constants, operations and relations that may vary. Retain
 
 Write the proposed implication in the form “under these assumptions, this conclusion holds.” Keep a definition or assumption separate from the conclusion being tested. For example, adding transitivity to the assumptions would remove all nontransitive relations from a test of whether reflexivity and symmetry imply transitivity.
 
-If the claim comes from another practice, first recover its mathematical formulation and the intended interpretation through FPF C.29. The mathematical countermodel will test that formulation. Its consequence for the practice depends on that correspondence.
+If the claim comes from another practice, first recover its mathematical formulation and the intended interpretation through FPF C.29. The mathematical countermodel will test that formulation. To challenge a guarantee about the practice, recover the permitted choices and what the chooser could know at the time. Check that each case needed for the refutation can occur as described. For a guarantee of success in every case, one case in which the specified policy can fail refutes its guarantee. To rule out every policy, show how each could fail on an allowed case (§4.2). To say the failure happened, obtain evidence from the work itself.
 
 #### MATH.6:4.2 - Work out what failure requires
 
@@ -2643,7 +2643,7 @@ For a finite relation, a table can make the critical choices visible. For a func
 
 Use the assumptions to reduce the choices. Symmetry determines the reversed relation entry; an identity law determines part of an operation table. After a forced assignment, return to any assumption that uses the changed entry. A conflict means this attempted construction needs revision.
 
-Try a larger carrier or another kind of structure when the failure condition needs it. Smallness is useful for discovery and explanation; a smallest countermodel is required only when its minimality answers the question. A symbolic construction can cover an infinite carrier without listing its elements.
+To see how much room the witnesses need, try identifying two of them. If the assumptions would then force the conclusion for that configuration, keep those witnesses distinct (§5.1). If a whole class of carriers resists the construction, try proving the claim there. Which step would fail outside that class (§5.2)? Try a larger carrier or another permitted structure where that step can fail. Smallness is useful for discovery and explanation; a smallest countermodel is required only when its minimality answers the question. A symbolic construction can cover an infinite carrier without listing its elements.
 
 A model finder can supply assignments when the interacting constraints make manual construction expensive. Give it the assumptions together with the negated conclusion and the chosen search scope. Retain the meaning of its types, arithmetic and undefined values when interpreting the returned assignment.
 
@@ -2711,7 +2711,7 @@ Let `X=Y={0,1}` and let `R(x,y)` mean `x≠y`. For every x there is a y satisfyi
 
 To defeat that conclusion, take any proposed y and choose `x=y`. Then R fails. This gives the required argument for both possible choices of y.
 
-The useful result can instead be a function `h(x)=1-x`, satisfying `R(x,h(x))` for every x. MATH.4 supplies inductive witness construction when a comparable task has finite inductively formed inputs and suitable base and constructor clauses. The countermodel identifies which input dependence the requested result must retain.
+The useful result can instead be a function `h(x)=1-x`, satisfying `R(x,h(x))` for every x. MATH.4 supplies inductive witness construction when a comparable task has finite inductively formed inputs and suitable base and constructor clauses. For a decision, check whether the chooser can learn x before choosing y. If both inputs still look alike at that point, this function supplies no guaranteed choice then. A later record of x can settle which y would have worked.
 
 ### MATH.6:6 - Bias-Annotation
 
@@ -2834,9 +2834,9 @@ Choose a construction whose relation to the unknown can be proved with available
 
 Other constructions can use symmetry, a conserved quantity, a norm inequality or a comparison theorem. Select the property that supplies the missing direction. A familiar shape or similar-looking value is a candidate for investigation until that relation is established.
 
-**How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To raise a whole set excluding s, use the edges entering it. A path attaining the bound proves optimality (§5.1).
+**How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. The slack of an edge from u to v is its cost minus the rise `p(v)−p(u)`. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To tighten the bound, trace edges with equality backwards from t, marking all vertices reached, including t. If s is marked, a path of such edges attains the bound by cancellation (§5.1). Otherwise a path from s to t would have to enter the marked set. If no edge enters, report that no such path exists. Otherwise every entering edge has positive slack, since equality would have brought its source into the marked set. Raise the whole set by the smallest such slack. Internal differences stay fixed and at least one more vertex can now be marked. Repeat only as far as needed.
 
-**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
+**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. The induced operator norm bounds the factor by which a matrix can enlarge a vector in the chosen norm. Thus `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. To bound the largest absolute error in any coordinate, measure both the error and the residual by their largest absolute coordinate. For this vector norm, subtract the sum of off-diagonal magnitudes in each row from its diagonal magnitude. If the least difference d is positive, take K=1/d. At an index of largest absolute error, the diagonal contribution outweighs any cancellation by at least d times that error. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
 
 #### MATH.20:4.3 - Establish the bound over its claimed domain
 
@@ -2850,9 +2850,9 @@ Where the comparison cannot be established, return the condition that is missing
 
 #### MATH.20:4.4 - Propagate the comparison through the needed operations
 
-For an order-preserving map F, `L≤q≤U` implies `F(L)≤F(q)≤F(U)`. For an order-reversing map, the endpoints exchange roles. Establish the relevant behavior on the admitted domain.
+For an order-preserving map F, `L≤q≤U` implies `F(L)≤F(q)≤F(U)`. For an order-reversing map, the endpoints exchange roles. Establish the relevant behavior on the admitted domain. If neither rule applies, bound the whole image. Where possible, split the domain into pieces on which one rule works, then enclose the union of their images.
 
-For example, multiplication by a nonnegative scalar preserves numerical order, while multiplication by a negative one reverses it. Squaring is increasing on nonnegative inputs; an interval crossing zero needs its minimum and maximum square computed on that interval. From `-2≤x≤1`, the bound is `0≤x²≤4`.
+For example, multiplication by a nonnegative scalar preserves numerical order, while multiplication by a negative one reverses it. Squaring is increasing on nonnegative inputs. On a closed bounded interval crossing zero the smallest square is zero and the largest is the larger endpoint square. Use whichever bound the question needs. From `-2≤x≤1`, the bound is `0≤x²≤4`.
 
 For sets, image and preimage under a fixed function preserve inclusion; complement reverses it in a fixed ambient set. Thus an enclosure can be carried into a subsequent transformation without requiring the original set to be enumerated.
 
@@ -2868,7 +2868,7 @@ Improve the part that can change the receiving result. For an optimum, try solvi
 
 Check attainability and equality conditions. When a feasible value meets a proved bound in the opposite direction, the optimum is established. When equality conditions conflict, the current bound can remain valid while failing to identify an attainable result. A sequence approaching a bound can establish an infimum or supremum without an attaining object.
 
-To expose an information limit, construct two cases that agree on the information available but give different answers to the question. A guaranteed interval must cover both and be at least as wide as their absolute difference. Look for an observation that distinguishes the cases.
+To expose an information limit, construct two cases that agree on the information available but give different answers to the question. A guaranteed interval must cover both and be at least as wide as their absolute difference. To narrow that interval further, trace a difference between the cases to an observable quantity. Allow for uncertainty and the recording procedure (MMP.16). Could both cases yield the same record? If so, the interval for that record must still cover both values.
 
 #### MATH.20:4.6 - Use the bounded result and stop at the needed strength
 
@@ -2910,15 +2910,7 @@ Follow edges attaining equality back from t to obtain s-a-b-t. It has length 4, 
 
 #### MATH.20:5.2 - Convert a residual to the error actually requested
 
-Suppose `Ax=b` has an invertible linear map A, and an available approximation is xhat. Define its residual by `r=A xhat-b`. Then
-
-`xhat-x=A⁻¹r`.
-
-If the chosen vector norm and induced operator norm give `||A⁻¹||≤K`, it follows that
-
-`||xhat-x||≤K||r||`.
-
-The bound K is the missing comparison between residual and solution error. It can come from a proved estimate of the inverse action; forming the entire inverse is unnecessary when a cheaper bound is available.
+For an approximation `xhat` to `Ax=b`, §4.2 gives `||xhat−x||≤K||r||` with `r=A xhat−b` and a proved upper bound K on the induced norm of the inverse. How much does the direction of the residual matter when we only have a tolerance on its norm?
 
 For a concrete case, A is diagonal with entries 1 and 0.001, b=(1,1), and xhat=(1,999). Use the maximum absolute coordinate as the vector norm. The inverse scales the coordinates by 1 and 1000, so its operator norm is 1000. The residual is (0,-0.001); the bound on solution error is 1. The actual solution (1,1000) attains that error.
 
@@ -2936,7 +2928,7 @@ The diamond `L={(x,y): |x|+|y|≤1}` lies inside S, because `x²+y²≤(|x|+|y|)
 
 Over L, `x+y≤|x|+|y|≤1`, attained at (1,0). Over U, `x+y≤2`. Therefore the maximum over S lies between 1 and 2. Its existence follows, for example, from continuity of g on the compact disk.
 
-The point (1,1) attaining the outer bound is outside S. To tighten that bound, retain the relation between the coordinates:
+The point (1,1) attaining the outer bound is outside S. Try squaring the objective to bring in the known sum of squares. The extra term is `2xy`. Bound it by `x²+y²`. This gives
 
 `(x+y)²≤2(x²+y²)≤2`,
 
@@ -2965,11 +2957,11 @@ For the comparison being used:
 
 ### MATH.20:8 - Common Anti-Patterns and How to Avoid Them
 
-**One attainable value used as a universal bound in the wrong direction.** A path of length 7 bounds the shortest length from above. The potential inequalities supply the lower bound.
+**One attainable value used as a universal bound in the wrong direction.** A feasible value bounds a minimum from above and a maximum from below. For the opposite bound prove a comparison valid for every feasible candidate (§§4.2–4.3).
 
 **The comparator's optimizer used as an original solution.** The square's maximizing point in :5.3 is outside the disk. Check membership in the original feasible set before using it as a candidate.
 
-**An operation applied without its order conditions.** Squaring an interval crossing zero requires inspecting zero and both endpoints; simply squaring endpoints in their original order gives the wrong enclosure.
+**An operation applied without its order conditions.** Check which endpoint, if either, gives the required bound throughout (§4.4). For endpoints of opposite signs, the larger square gives an upper bound. The smaller square fails as a lower bound because the interval contains zero.
 
 **A discrepancy used as the requested error.** In :5.2 the inverse action amplifies the residual, and singularity removes the full-solution bound. Derive the relation or restrict the requested output.
 
@@ -3063,7 +3055,7 @@ For an invariant I, the required preservation statement is:
 
 `x → y implies I(y)=I(x).`
 
-It concerns each allowed step. When several rules or branches are available, each needs that equality. If X describes an external process, establish the correspondence between the mathematical steps and that process through C.29.
+It concerns each allowed step. When several rules or branches are available, each needs that equality. If X describes an external process, use C.29. To rule out an outcome, check that the model covers every relevant way the process can change, including outside additions and losses. To realise a proposed sequence, check instead that each step can be made under the conditions left by its predecessors.
 
 #### MATH.11:4.2 - Choose a small expression family
 
@@ -3073,11 +3065,11 @@ Look at what the transformations add, remove or combine. For states represented 
 
 The unknown weights let different kinds contribute differently. For additive changes x → x+d, the change in that total is `w1*d1+...+wn*dn`.
 
-If the update combines variables or changes an accumulated sum, try a few expressions suggested by those operations. For example, an update containing n can make n² useful because `(n+1)^2-n^2=2*n+1`. Write a candidate as `I(x)=c1*p1(x)+...+ck*pk(x)`, where the expressions pi are chosen and the coefficients ci are unknown.
+Start with a quantity the answer uses. Look for expressions whose changes under the same update could cancel the terms in its change. For a running sum s with an increment linear in n and a counter n advancing by one, try s together with n and n². Their changes include 1 and `(n+1)^2−n^2=2*n+1`. To recover s, look for coefficients that cancel the changes and let you solve for s in the chosen arithmetic. Write a candidate as `I(x)=c1*p1(x)+...+ck*pk(x)`, where the expressions pi are chosen and the coefficients ci are unknown.
 
 A known invariant, a calculated short sequence or an equation needed at the target can suggest these expressions. Choose only as large a family as the next question warrants. A larger polynomial degree adds unknowns and substitution work.
 
-Choose the value arithmetic too. If the question concerns a remainder, calculate the proposed invariant modulo the relevant integer. That can preserve a distinction which an ordinary rational-valued linear expression misses.
+Choose the value arithmetic too. If the question concerns a remainder, calculate modulo the relevant integer. For integer counts, try one count or an integer-weighted total. Look for a divisor greater than one common to every permitted change in that quantity. Check whether it also divides the difference in that same quantity from the start to the target. If it does not, remainders modulo that divisor separate them. That can preserve a distinction which an ordinary rational-valued linear expression misses.
 
 #### MATH.11:4.3 - Derive and solve the preservation equations
 
@@ -3103,9 +3095,9 @@ Let a=x0 → x1 → ... → xm be any finite allowed sequence. Preservation give
 
 Equivalently, use induction on the number of steps: the zero-step state has value I(a), and one more preserving step keeps that value.
 
-Now use the relation. If `I(b)≠I(a)`, no finite allowed sequence reaches b. If an invariant equation determines an output quantity from other known quantities, derive that output under the equation's conditions. When several invariants are retained, every component must agree.
+Now use the relation. If `I(b)≠I(a)`, no finite allowed sequence reaches b. If an invariant equation determines an output quantity from other known quantities, derive that output under the equation's conditions. When several invariants are retained, every component must agree. To interpret a conserved expression as a particular quantity in the work, establish how its terms, weights and units correspond to that quantity (§5.1).
 
-For a set of initial states, compare the target's invariant value with the values of I on that set.
+For a set of initial states, compare the target's invariant value with the values of I on that set. To exclude the target by this comparison alone, its value must differ from each starting value. For several invariants compare their tuples at the same start. Matching each component at a different start need not give a match.
 
 #### MATH.11:4.5 - Resolve what equality leaves open
 
@@ -3146,7 +3138,7 @@ The same invariant helps formulate a useful alternative: six C units have value 
 
 Now start at (0,3,0) and ask for (2,0,0). Both values are 6, but the first rule cannot create A and the second only consumes B to create C. Thus the requested target is unreachable. Adding the reverse exchange `(a,b,c) → (a+2,b-3,c)` when b≥3 makes that target reachable in one step. Its invariant change is `2*3-3*2=0`, so the old invariant survives while the reachability answer changes.
 
-For a material or operational application, interpret the counted kinds and allowed exchanges before using this mathematical result. The calculated weights express preservation by these rules; identifying them with physical mass or monetary value requires the corresponding subject account.
+For a material or operational application, interpret the counted kinds and allowed exchanges before using this mathematical result. These weights give a constant weighted count under the two rules. To read it as mass, check the mass per unit of each kind against the ratio 3:2:2 and supply the scale. To read it as monetary value, check the corresponding valuation and when it applies.
 
 #### MATH.11:5.2 - Derive an accumulated sum from an update
 
@@ -3199,7 +3191,7 @@ For the construction and use at hand:
 3. The preservation equations cover all allowed rules, with any stronger polynomial-identity requirement visible.
 4. The constructed expression satisfies those equations. For an initial-value claim, it gives the stated value on the specified starting state.
 5. The finite-sequence argument supplies the reach of the conclusion.
-6. To prove impossibility by this invariant, exhibit distinct values. To establish reachability, give a sequence or a sufficient theorem.
+6. To prove impossibility by this invariant, show that the target value occurs at none of the allowed starts (§4.4). To establish reachability, give a sequence or a sufficient theorem.
 7. A failed invariant search retains the family and scope searched.
 8. Changes to initial data, target, transformations or arithmetic reopen the corresponding calculation.
 
@@ -3297,7 +3289,7 @@ A second error begins after a real symmetry is established: the solver assumes m
 
 Recover the problem: admitted candidates, supplied data, conditions, criterion if there is one, and the required kind of answer.
 
-Choose a transformation g and say how it acts on those participants. A permutation can exchange components; a rotation can change coordinates or rotate a physical configuration. Explain which operation is intended. For a symmetry claim, the transformation must be invertible on the relevant domain and retain the stated structure.
+Use a proposed transformation g or look for one by comparing how two components enter the constraints and criterion. If they seem interchangeable, try swapping them. State how g acts on the data, candidates and answers. A permutation can exchange components; a rotation can change coordinates or rotate a physical configuration. Explain which operation is intended. For a symmetry claim, the transformation must be invertible on the relevant domain and retain the stated structure.
 
 Several transformations may form a group: they include doing nothing, composing transformations and undoing each transformation. Name the action on the objects used by the problem. A familiar group name alone leaves that action unspecified.
 
@@ -3339,7 +3331,7 @@ When symmetry reduces a calculation, state what the reduced answer means in the 
 
 For an invariant output use any representative. For an equivariant output, if `h*d=d0` and the answer there is `y0`, use the inverse output action to return `r(h)^(-1)(y0)`. When several transformations normalize the input, compare their **inverse** actions on `y0` to see whether the choice affects the answer.
 
-For example, rotating an image to a standard orientation can help classify the object. Reporting a location in the original image additionally requires the corresponding inverse coordinate transformation. If the task distinguishes orientations, the normalization must retain that information.
+For example, try rotating an image to a standard orientation. Check the labelling rule first. A rotation might preserve the category ‘arrow’ while changing ‘points left’ to ‘points up’. Reporting a location in the original image additionally requires the corresponding inverse coordinate transformation. If the task distinguishes orientations, the normalization must retain that information.
 
 Use C.29.1 when establishing this representation-and-return relation is itself the difficulty. Use C.29.2 to construct the computation; the existence of a symmetric formulation does not supply an efficient algorithm.
 
@@ -3409,7 +3401,7 @@ A conserved-looking scalar can also invite the wrong inference from equivariance
 
 | Question | Passing result |
 | --- | --- |
-| What structure is preserved? | The transformation, its domain, inverse and action on relevant participants are stated. |
+| Which conditions, relations or quantities does the transformation leave unchanged? | Identify them and give the transformation, its domain, inverse and action on the relevant objects. |
 | Which problem is related? | The argument identifies a fixed problem or a problem with transformed data. |
 | How does the answer transform? | The solution condition, criterion or required input-output relation is preserved as claimed. |
 | What follows from that relation? | The transferred solution, fixed-point restriction or output obstruction follows with its needed uniqueness or equivariance premise. |
@@ -3429,7 +3421,7 @@ A conserved-looking scalar can also invite the wrong inference from equivariance
 
 ### MATH.13:9 - Consequences
 
-Symmetry can reduce calculation, generate useful related solutions or expose an impossible selection requirement before implementing a solver. The preservation argument also locates what new information would make a choice possible.
+Symmetry can reduce calculation, generate useful related solutions or show that no solver can choose an answer in the prescribed way. A symmetry of the input that moves every permitted answer suggests looking for data that would change under that symmetry. If those data are available, check the symmetries and the permitted answers again (MATH.9 §4.5).
 
 The main cost is identifying the relevant structure and following the transformation through the whole problem. Large or continuous symmetry groups may require substantial mathematical methods. The direct consequence obtained here can make that further work worthwhile or show that the simpler calculation already suffices.
 
@@ -3513,7 +3505,7 @@ For a fixed datum d, retain only transformations with `g*d=d`. These form its st
 
 Show that `S(d,x)` implies `S(g*d,g*x)` for every transformation and candidate in the claimed range. Applying the same implication to the inverse gives the converse. The transformation therefore pairs the two solution sets.
 
-For an equation, substitute the transformed variables and data. For several constraints, preserve each one used by the solution. An optimization result needs both transformed feasibility and the corresponding criterion: if feasible candidates are paired bijectively and `J_(g*d)(g*x)=J_d(x)`, a better transformed candidate would return a better original candidate. Thus a minimizer transfers.
+For an equation, substitute the transformed variables and data. Derive each required target constraint from the source conditions. A permutation can exchange two constraints while preserving their joint effect. An optimization result needs both transformed feasibility and the corresponding criterion: if feasible candidates are paired bijectively and `J_(g*d)(g*x)=J_d(x)`, a better transformed candidate would return a better original candidate. Thus a minimizer transfers.
 
 Preservation for generating transformations and their inverses extends to every finite composition by applying the implications successively. Use MATH.4's finite-construction argument when that extension needs explanation. A check on a few candidate values establishes only those cases unless a general argument is also available.
 
@@ -3541,9 +3533,9 @@ The transformations fixing x form its stabilizer `H_x={h in H | h*x=x}`. Two tra
 
 Choose one transformation h0 in H. All transformations returning the answer `h0*x` have the form `h0*k` with k in H_x: composing with k leaves x unchanged, and any h giving that answer satisfies `h0^-1*h` in H_x. These sets of transformations are called the left cosets of the stabilizer. They partition H, and each contains as many transformations as H_x, since multiplication by h0 is reversible. Therefore, for finite H, the number of distinct answers is `|H|/|H_x|`. Use this count when it helps construct or check the requested family; explicit comparison can be simpler for a small example.
 
-To obtain the orbit of a solution x under the stabilizer of d when the full G-orbit of `(d,x)` is finite, you can also generate that full orbit by the procedure above and retain the pairs with first entry d. If you use reports, check that you can recover exactly the solutions paired with d, even when a report also covers other data. Discarding a generator as soon as it changes d may lose compositions that return to d. One orbit contains exactly the answers reachable from its starting member under H. To claim all solutions, establish that every solution belongs to a represented orbit. This can use a complete finite classification, a mathematical reduction, or an argument that H acts transitively on the solution set, meaning that every solution is reachable from the starting solution. Finding no new member in the current orbit proves its closure, not that another orbit is absent.
+To obtain the orbit of a solution x under the stabilizer of d when the full G-orbit of `(d,x)` is finite, you can also generate that full orbit by the procedure above and retain the pairs with first entry d. If you use reports, check that you can recover exactly the solutions paired with d, even when a report also covers other data. Discarding a generator as soon as it changes d may lose compositions that return to d. One orbit contains exactly the answers reachable from its starting member under H. To claim all solutions, establish that every solution belongs to a represented orbit. This can use a complete finite classification, a mathematical reduction, or an argument that H acts transitively on the solution set, meaning that every solution is reachable from the starting solution. Once every generator and inverse sends every member found back into the set, it is closed (§4.3). There may still be other orbits.
 
-When another solution lies outside the family, use it as the starting member of another orbit. A property unchanged by every transformation can show that two candidates cannot belong to the same orbit. Such a property can also suggest what a wider transformation group would need to change.
+To seek another orbit, keep the solution conditions and exclude the orbits already reached. On a finite list try the remaining candidates. For a symbolic search, try a value of an invariant absent from the current family (MATH.11) and solve with that extra condition. Use any solution found outside the family to start another orbit. A property unchanged by every transformation can show that two candidates cannot belong to the same orbit. Such a property can also suggest what a wider transformation group would need to change.
 
 #### MATH.8:4.5 - Use an orbit representative without losing the requested result
 
@@ -3624,7 +3616,7 @@ Familiar visual symmetry can also hide supplied labels or coefficients. The equa
 
 **Transform variables while silently retaining changed data.** Swapping variables and coefficients preserves the linear relation; swapping only the variables can fail it. Return the corresponding data with the solution.
 
-**Use every old rotation after a mark is added.** The fixed mark changes the permitted subgroup. Recompute the identification from the new data.
+**Reuse the old symmetries after the fixed data change.** Find which transformations leave the new data fixed, including compositions that return them after intermediate changes (§§4.1, 4.4). Use that subgroup for the fixed problem.
 
 **Return a normalized answer without its coordinate relation.** An invariant quantity and an equivariant answer need different return information. Retain the transformation or expose the remaining ambiguity.
 
@@ -3681,7 +3673,7 @@ Use this pattern when a mathematical rule must choose an answer and transforming
 
 Start with one transformation that leaves the supplied input unchanged. Ask which permitted answers it leaves unchanged too. This can exclude a candidate or expose an impossible choice before a selector is implemented. To use a surviving answer across the orbit, check that it respects every symmetry fixing the input and remains permitted on transport to each related input.
 
-The method then constructs a rule from one suitable answer for each represented input orbit. When the symmetries of an input preserve its solution set, uniqueness restricts the solution to their fixed points. A useful result is a compatible choice rule, a restricted candidate to calculate, or a requirement that must change.
+The method then constructs a rule from one suitable answer for each represented input orbit. When the symmetries of an input preserve its solution set, uniqueness restricts the solution to their fixed points. A useful result is a compatible choice rule, a smaller set of candidates to check, or a proof that no rule works. To rule out a selector on an orbit, show that each answer permitted at a representative is moved by some symmetry fixing that input or is carried by some transformation to an answer forbidden at the transformed input (§§4.2–4.3).
 
 The reader needs sets, functions, composition and elementary algebra. MATH.8 supplies group actions, orbits and stabilizers; the definitions needed for the choice argument are restated here. The plane example uses vector length and rotation. If a supplied rule already has the required correspondence, apply it. If the task accepts any answer in the given coordinates and requires no symmetry relation, use an ordinary selection method.
 
@@ -3700,7 +3692,7 @@ The task is to determine which permitted outputs respect the symmetries of the s
 | One answer and indistinguishable alternatives | A deterministic output may require a distinction absent from the input. |
 | A symmetric problem and its individual solutions | Symmetry preserves the solution set; uniqueness supplies the additional step that fixes an individual solution. |
 | Reduced input and returned coordinates | The transformation used for normalization can affect an output even when the normalized input is unchanged. |
-| Pointwise consistency and other requirements | A rule can satisfy the transformation law while its evaluation is expensive or its values change discontinuously. |
+| Equivariance, cost and continuity | A rule can satisfy the transformation law while its evaluation is expensive or its values change discontinuously. |
 
 ### MATH.9:4 - Solution
 
@@ -3732,9 +3724,9 @@ For every g in `K_d`, equivariance requires `f(d)=g*f(d)`. This gives the local 
 
 `B(d) = {y in A(d) | g*y=y for every g in K_d}`.
 
-To construct B(d), first obtain the transformations fixing the supplied data, then solve their fixed-point conditions together with membership in A(d). For a finite supplied group and a finite decidable answer set, enumerate those elements and test them. When either is infinite, use an algebraic description or another available construction; a failed finite search leaves the unsearched range open.
+To construct B(d), first obtain the transformations fixing the supplied data, then solve their fixed-point conditions together with membership in A(d). Given finite lists of group elements and permitted answers, apply each transformation to the input. For those that fix it, retain only answers they fix too. This enumeration requires that you can compute the actions and decide the equalities on both inputs and answers. When either is infinite, use an algebraic description or another available construction; a failed finite search leaves the unsearched range open.
 
-If B(d) is empty, no deterministic equivariant rule can answer this input under these requirements. Return the input symmetry and the fixed-output condition that permitted answers fail. This result concerns the supplied data and output requirement; it identifies what a repair must change.
+If B(d) is empty, no deterministic equivariant rule can answer this input under the stated choice law. Give the grounds for emptiness. If there are permitted answers, show that for each of them some symmetry fixing the input moves that answer. The symmetry can differ from one answer to the next. This rules out keeping the same input, permitted answers and choice law together. Check which of them the use allows you to change (§4.5).
 
 If the original problem has a unique permitted answer y and the relation carries it to a permitted answer for each g in `K_d`, uniqueness forces each `g*y` to equal y. The fixed-point equations can therefore restrict or find that answer. Establish existence and uniqueness on the range used by this deduction. With several permitted answers, the fixed-point calculation gives candidates at this input. Test their transport in :4.3 to find a choice compatible throughout its orbit.
 
@@ -3762,11 +3754,11 @@ If a direct formula works, check membership in A(d) and equivariance. For a fini
 
 **How much has to agree?** In each component start anywhere. Try one permitted answer there. Use a spanning tree to carry that answer to each input. If you need to build the tree, follow the links from each newly reached input, starting with the chosen one. Keep the first link by which you reach each new input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. If no starting answer survives, that component alone defeats the rule. To establish this, check a complete finite list or give an argument covering every permitted starting answer. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
 
-This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, start at a site from which all sites in the component are reachable in the given directions. If you need to find such a root, try each site in turn, following links only in their given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
+This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, start at a site from which all sites in the component are reachable in the given directions. If you need to find such a root, try each site in turn, following links only in their given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Start another tree at an unreached site until the trees cover the component. Try the permitted root answers together and check every link, including those between trees. The number of combinations can grow as a product of the menu sizes. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
-For V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
+For one tree per connected component, V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time to propagate the candidates and check site permissions and links with the trees given and constant time per candidate, map application, equality and membership test. Count graph construction and any further constraints separately. If a constraint couples components, check that their surviving choices can satisfy it together. An input orbit can itself be enormous.
 
-**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. This suffices mathematically. Draw once and propagate. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
+**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. For these site probabilities and link constraints, this suffices mathematically. Draw once at the root and propagate. That fixes the joint law on the component too. Compare it with any further requirement on how the outcomes occur together. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
 
 For a larger or infinite range give a formula or other grounds for the compatible choices across the required orbits. Existence on each orbit can leave both the simultaneous choice and its evaluation unresolved. Check further demands such as continuity separately. Pointwise choices on nearby orbits can be unrelated. Compare the cost of repeated use with a direct rule.
 
@@ -3774,7 +3766,7 @@ For a larger or infinite range give a formula or other grounds for the compatibl
 
 
 
-A supplied distinguished attribute can reduce the stabilizer. Include the attribute and its transformation in the new input, then check the fixed-output and orbit-admissibility conditions affected by that change under :4.2–4.3. The marked-cycle case below constructs such a rule.
+If there is no permitted answer at an input, check what excludes the candidates. If a proposed answer fails on transport, identify the transformed input and the restriction its transported value violates (§4.3). Try any remaining candidates before concluding that none works. Check which restrictions the task allows you to revise. To repair a failure caused by a symmetry that fixes the input but moves a proposed answer, look for an attribute that changes under that symmetry, such as a physical mark on one position. Establish that the chooser is allowed and able to use it in time. This can reduce the stabilizer. Include the attribute and its transformation in the new input, then check the fixed-output and orbit-admissibility conditions affected by that change under :4.2–4.3. The marked-cycle case below constructs such a rule.
 
 A different output may retain the alternatives the input leaves open. When the full solution relation is preserved as in :4.1, returning A(d) respects its induced transformation. A uniform distribution on finite nonempty A(d) then does too, if a distribution is the requested result. Sampling a single value is a further calculation with its own randomness and comparison requirement.
 
@@ -3808,7 +3800,7 @@ With c=(1,3,1,3) and m=3, the distances of minimizers 0 and 2 are 1 and 3, so th
 
 For the unmarked input, returning {0,2} is a compatible set answer. If a probability distribution is wanted, assign probability 1/2 to each of those positions. Both alternatives retain the choice left open by the input.
 
-Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. No rule returning a single minimizing index can be continuous there.
+Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. Treat the four indices as distinct discrete outputs. Continuity there would require the same index throughout some neighbourhood of the tie. The two approaches force different indices however small the neighbourhood.
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
@@ -3859,21 +3851,21 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 ### MATH.9:8 - Common Anti-Patterns and How to Avoid Them
 
-**Use coordinate order as an unannounced priority.** The cycle's smallest-label tie-break fails a half-turn. Supply a distinguished priority that the task permits, or return the alternatives.
+**Use coordinate order as an unannounced priority.** The cycle's smallest-label tie-break fails a half-turn. If the chooser can obtain a permitted priority in time, include it in the input and check the resulting rule. Return the alternatives if the task accepts a set. If the original choice is impossible, state why (§§4.2–4.5).
 
-**Infer a symmetric optimum from a symmetric feasible set.** Preserve the criterion and establish the premise needed for the fixed-point deduction. The sum-of-squares maximum and weighted minimum give different answers.
+**Infer a symmetric optimum from a symmetric feasible set.** Check that the criterion is preserved too. Uniqueness then forces the optimum to be fixed. With several optima test which, if any, are fixed by all the input symmetries (§4.2).
 
 **Normalize the input and discard the transformation.** An answer in source coordinates needs the inverse return. If several normalizing transformations remain, check that their inverse actions agree on the proposed output.
 
-**Average valid answers into an invalid answer.** The zero mean of opposite unit directions is outside the required output set. Test the averaged result's membership or retain the set.
+**Average valid answers into an invalid answer.** The zero mean of opposite unit directions is outside the required output set. Check whether the mean is permitted and transforms as required. Return a set only if it answers the question and respects the transformation law (§4.5).
 
-**Call a compatible pointwise rule continuous.** The cycle's minimizing index jumps near a tie. Apply the receiving regularity requirement when it is part of the task.
+**Call a compatible pointwise rule continuous.** Where continuity matters, compare answers as the input approaches a point along different allowed paths or sequences. In a metric space, different forced limits there exclude a continuous choice. Passing selected comparisons alone does not establish continuity.
 
 ### MATH.9:9 - Consequences
 
 A fixed-output calculation can prevent work on an impossible selector and identify what information or output change would make it possible. Where a compatible answer exists, the orbit construction turns it into a reusable rule for related inputs.
 
-Different representatives can support different valid rules. Their evaluation cost, continuity and usefulness for a receiving task can differ even when each satisfies equivariance. The mathematical construction supplies a comparison basis; the receiving requirements select the rule.
+Even at one representative, different admissible choices that pass the transport test can give different valid rules. Their evaluation cost, continuity and usefulness for a receiving task can differ even when each satisfies equivariance. Rule out any that violate a stated restriction. If a further choice matters in use, compare the remaining rules on the intended inputs, checking how their cost and sensitivity affect the next operation. Several can still serve.
 
 ### MATH.9:10 - Architectural Rationale
 
@@ -3923,7 +3915,7 @@ Reopen when the input attributes, action, permitted answer, demanded regularity 
 
 Use this pattern when you have a candidate allocation, shape, history or other mathematical construction under constraints, and need to find an improving change or a condition that an optimum or stationary construction must satisfy.
 
-For example, two allocations obey the same resource limit, but it is unclear how moving some resource between them changes the criterion. Or a proposed physical history has fixed endpoints, and you need to find what its action principle requires of the motion between them. In both cases, construct changes that preserve the relevant constraints, calculate their effect and determine the strength of the resulting conclusion.
+Start with one candidate. Change a part that affects the quantity you are comparing. Work out what else must change with it and how far the constraints let you go (§4.2). Compare the resulting values of the quantity. Which conclusions extend beyond the changes you tried (§§4.3–4.5)?
 
 The subject of the Method is a family of admissible mathematical candidates and the change of a stated scalar quantity over that family. A *variation* is a specified change within the family; *admissible* means that the changed candidate satisfies the conditions retained for this question.
 
@@ -3989,7 +3981,7 @@ For a differentiable comparison with a scalar parameter h near zero, write
 
 when that expansion is justified. The coefficient a is the first variation along this family. Higher-order terms or a bound on the remainder can be needed when a vanishes, or when choosing a finite step.
 
-A derivative tells how sufficiently small changes behave under its limit assumptions. To select a step, check the finite difference or a bound that covers that step. For a discrete family, compare its admissible members directly; differentiability is not an entry requirement.
+A derivative tells how sufficiently small changes behave under its limit assumptions. To select a step, check the finite difference or a bound covering it. For minimization with a nonzero derivative, try an allowed step of the opposite sign. If the test fails to certify improvement, try halving. With all sufficiently small steps of that sign allowed and exact comparisons, the expansion guarantees eventual decrease. A fixed numerical tolerance can hide it. For a discrete family, compare its admissible members directly; differentiability is not an entry requirement.
 
 If the calculation uses a numerical approximation, relate its error to the sign or comparison being used. C.29.2 develops that computational task. For a closed enclosure `[L,U]` of new minus old in minimization, `U < 0` proves improvement. `L ≥ 0` rules out strict improvement. Otherwise the interval alone leaves that question open.
 
@@ -3999,7 +3991,7 @@ For minimization, an admissible h with `DeltaJ(h)<0` supplies an improvement. Fo
 
 At a local minimum, a differentiable family allowing sufficiently small changes of both signs must have `a=0`: a positive or negative a would give a decrease in one of those directions. If only small nonnegative h are allowed, the necessary condition is `a>=0`. For other parameter domains, test the available directions.
 
-When a is zero, inspect the remaining change. The differences `h^2`, `-h^2` and `h^3` all have zero derivative at zero but respectively give a minimum, a maximum and neither on a two-sided neighborhood. This distinction changes whether the candidate is selected, rejected or needs a stronger argument.
+When a is zero, inspect the remaining change. The differences `h^2`, `-h^2` and `h^3` all have zero derivative at zero but respectively give a minimum, a maximum and neither on a two-sided neighborhood. This distinction changes whether the candidate is selected, rejected or needs a stronger argument. When terms in the remaining change have opposite signs, look for an admissible family in which their relative sizes vary. Try to make each term dominate in turn. Check the sign of the whole difference and, for a local claim, that changes of the required sign occur arbitrarily close to the candidate (§5.2).
 
 For a vector of variation parameters, keep their joint constraints. Checking one coordinate at a time can miss an improving combination.
 
@@ -4049,7 +4041,7 @@ Keep the weighted cost `J=x1^2+2*x2^2`, make the units divisible again, and add 
 
 This family covers every newly feasible allocation. Thus `(6,4)`, with cost 68, is the unique global minimizer despite its nonzero derivative along the unrestricted line. The parameter domain carries the decisive information.
 
-These are calculations for the stated cost model. Its use in an allocation decision requires the supplied cost to represent the consequence being compared.
+These are calculations for the stated cost model. To advise on an actual allocation, trace how shifting units between the uses would change the cost, including any shared preparation. Check the relative weights against those consequences. A change affecting both uses can also require a term absent from these separate squares.
 
 #### MATH.10:5.2 - Compare histories between fixed endpoints
 
@@ -4065,7 +4057,7 @@ The first integral is `eta(T)-eta(0)=0`. The remaining term is nonnegative, and 
 
 
 
-Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
+Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. To look for changes of both signs, keep the endpoints fixed and vary the frequency. Faster oscillations can raise the squared derivative term without raising the integral of the squared displacement. The admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 
@@ -4174,21 +4166,21 @@ Even established convergence can leave a practical question open: which stage su
 
 ### MATH.21:4 - Solution
 
-**Local mantra:** name the limiting object and its next use; construct the approximation family; choose and establish convergence; obtain the object in the admitted space; carry only the justified properties and operations; return a sufficient finite result or the remaining mathematical question.
+Local mantra: name the observation, object or operation you need. Choose how to compare stages and construct them. If a finite stage already settles the question, show why. For a claim about the limit, establish the convergence, existence and any transfer of properties or operations the claim needs.
 
 #### MATH.21:4.1 - State what approximation must preserve
 
 Name the space of intended objects, the approximating objects and how the latter are compared with the former. If they initially have different kinds, supply an embedding or interpretation. For example, a rational number can approximate a real number; a finite word can determine the beginning of an infinite word.
 
-State the requested result. Does the receiver need a value, an operation on the limit, an existence theorem, or a finite observation? For a numerical use, specify the error quantity and tolerance. For a prefix use, specify which entries must be settled. The mathematical question determines the approximation requirement.
+State the requested result. Does the receiver need a value, an operation on the limit, an existence theorem, or a finite observation? For a numerical use, specify the error quantity and tolerance. For a prefix use, specify which entries must be settled. If the tolerance is open, vary the approximation and trace the error through the next operation. Find a range over which the conclusion still holds, allowing for when the input will be chosen.
 
-Choose a convergence notion that supports that result. In a metric space, with distance d, a sequence x_n converges to x when, for every positive epsilon, all sufficiently late terms satisfy d(x_n,x)<epsilon. For functions, pointwise convergence allows the sufficiently late index to depend on the input; uniform convergence requires one index to work for all inputs in the named set. For infinite words, convergence can mean eventual agreement on every fixed finite prefix.
+When the approximation will be applied to an input, establish when that input becomes known. If one stage must meet a tolerance for any input chosen afterwards, seek a bound valid across those inputs. If the input is fixed first, a bound for it alone may suffice. Choose a convergence notion that supports the required operation (§4.4). In a metric space, with distance d, a sequence x_n converges to x when, for every positive epsilon, all sufficiently late terms satisfy d(x_n,x)<epsilon. For functions, pointwise convergence allows the sufficiently late index to depend on the input; uniform convergence requires one index to work for all inputs in the named set. For infinite words, convergence can mean eventual agreement on every fixed finite prefix.
 
 These are different constructions of the convergence requirement. Use their definitions to decide what they permit. Numerical distance is useful when it measures the requested difference; finite observation or another mathematical relation can be more suitable elsewhere.
 
 #### MATH.21:4.2 - Construct and compare the finite stages
 
-Give the approximating rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
+To devise a rule, isolate a finite part of the requested information. Try fixing one more entry at each stage or excluding part of the remaining range by a comparison you can perform. Give the rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
 
 For a continuous strictly increasing function on a closed interval, suppose its endpoint values bracket the target. Compare the midpoint value with the target. Stop at equality or keep the half that still brackets the target. The nested closed intervals shrink to one point by completeness. Continuity gives the target value there and strict increase gives uniqueness. Each halving halves the width, so the required input accuracy gives a stopping rule. Use reliable comparisons or stop when the enclosure already answers the question (§4.5). If equality might remain undecidable but arbitrarily tight enclosures of the target and function values are available, try the two trisection points instead. Narrow all three enclosures until one function value is separated from the target. Strict increase makes the values distinct, so at least one comparison will resolve. Discard the portion it excludes. Each repetition retains at most two thirds of the width.
 
@@ -4218,7 +4210,7 @@ Check the property the next operation needs. A limit of objects in a closed subs
 
 To pass a limit through integration on a finite interval, suppose the functions and their limit are integrable. A uniform bound on the absolute difference bounds the absolute error of the integral by that bound times the interval length. If the bound tends to zero, the integrals converge.
 
-For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Hold that late function fixed and shrink the secant to the point. Since the derivative bound can be made arbitrarily small, the limiting derivative is the limit of the derivatives. Uniform control of values alone leaves this step open (§5.3).
+For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Call the point x and the limit of the derivatives g. For any ε > 0 take the functions so late that their derivatives differ from g by less than ε/4 throughout the subinterval. The bound on the difference of secant slopes is then ε/2. Now fix one such function. For all sufficiently short secants from x, its slope differs from its derivative at x by less than ε/4. Adding the three bounds puts the limiting function’s secant slope within ε of g(x). This proves that its derivative exists at x and equals g(x). Uniform control of values alone leaves this step open (§5.3).
 
 When an interchange fails, retain the established limit and repair the affected operation. Strengthen the convergence condition, choose another family, restrict the domain, or calculate that operation by a different argument. Select the repair from the receiver's need.
 
@@ -4238,7 +4230,7 @@ Use the limiting object in the argument, or use the finite result for the select
 
 A changed tolerance can require a later stage. A changed operation can require a stronger convergence result. A changed space can remove existence or uniqueness. Reopen the affected argument and retain the finite constructions and proved consequences that survive.
 
-In modeling, interpret the resulting mathematical consequence against the subject using C.29 and the corresponding modeling method. The approximation's mathematical convergence and its ability to answer the subject question remain separately assessable.
+In modeling, interpret the resulting mathematical consequence against the subject using C.29 and the corresponding modeling method. Trace the requested quantity to the measurement or operation that uses it. For instance, if a sensor reports a time average, first carry the approximation through that average. A claim about an instantaneous rate also needs grounds relating the rate to the average (MMP.12 §5.3).
 
 ### MATH.21:5 - Archetypal Grounding
 
@@ -4287,19 +4279,19 @@ The examples use ordinary classical mathematics. An effective or constructive ac
 For the proposed construction:
 
 - The intended space, approximation family and comparison between their objects are stated.
-- The receiving observation or operation determines the convergence requirement.
+- The chosen notion of convergence supports the receiving observation or operation with the input available at the stated time.
 - The general argument covers the stages claimed, including the unresolved tail when it matters.
-- The limit exists in the admitted space, or the required extension is justified.
+- If the answer relies on a limit, its existence in the admitted space or the required extension is justified. Where a finite observation suffices, the construction establishes that observation.
 - Uniqueness and representative independence are established where the subsequent use needs them.
 - Each retained property or limit interchange has its applicable condition.
-- A finite return supplies the requested error or observation; an executable return has an obtaining or stopping rule.
+- A finite result supplies the requested accuracy or observation. For execution, show how to find a suitable stage or how to recognize one and why the procedure will reach it.
 - A failed condition leaves the remaining valid construction and a useful next question identifiable.
 
 ### MATH.21:8 - Common Anti-Patterns and How to Avoid Them
 
 **Small increments used as a tail bound.** The harmonic increments in :4.2 shrink while their sum grows. Derive a remainder estimate before using such an increment to decide that the requested approximation has been reached.
 
-**An absent limit treated as an object of the original space.** The intervals in :5.1 have no rational point in common. Admit the real extension or return a finite rational approximation.
+**An absent limit treated as an object of the original space.** Check that the intended space contains the limit. If it does not, establish what the receiving work allows you to extend or what finite result would still answer it (§4.3). The intervals in §5.1 retain their rational error bounds even though their common point is irrational.
 
 **A property inherited merely because every stage has it.** Each padded word in :5.2 has finitely many ones; its limit does not. Establish preservation for the property.
 
@@ -4329,7 +4321,7 @@ Avigad, Lewis and van Doorn's [Logic and Proof, §§21.3-21.4](https://leanprove
 
 Bauer and Kavkler's [A Constructive Theory of Continuous Domains Suitable for Implementation](https://math.andrej.com/wp-content/uploads/2008/01/constructive-domains.pdf), 2008, is an implementation-oriented methodological anchor. It compares prescribed approximation rates with interval representations that test a requested width during computation, keeping the logical assumptions of that implementation explicit. The adopted contribution to :4.5 is the choice between a supplied rate and a justified stopping observation. Its logic and real-number implementation provide one way to obtain the requested approximation.
 
-Use the weakest established condition that supports the requested result. Reopen the comparison when the space or operation changes, when a claimed approximation cannot be obtained, or when a different representation supplies the same use with less work. These sources support the stated constructions; choosing a numerical algorithm is a separate question when execution is needed.
+Use an established condition that suffices for the requested result. If you need to extend the result, identify which assumptions the argument uses and try weakening them. Verify the inference over the wider range. Reopen the comparison when the space or operation changes, when a claimed approximation cannot be obtained, or when a different representation supplies the same use with less work. These sources support the stated constructions; choosing a numerical algorithm is a separate question when execution is needed.
 
 ### MATH.21:12 - Relations
 
@@ -4429,9 +4421,9 @@ If the result will generate data or a program, trace what the new principle supp
 
 #### MATH.22:4.5 - State what the model or proof establishes
 
-In a sound interpretation of a deductive system, a proof preserves truth in every model of its premises. Therefore a model of T where A fails rules out a proof of A from T. If another model of T satisfies A, it likewise rules out a proof of not-A. Together these establish that A is independent of T, relative to the logic and semantics being used.
+In a sound interpretation of a deductive system, a proof preserves truth in every model of its premises. Therefore a model of T where A fails rules out a proof of A from T. To rule out a proof of not-A, find a model of T in which not-A fails. In classical logic a model of T satisfying A does this. Together the two exclusions establish that neither A nor not-A can be proved from T in the chosen logic.
 
-A model also supports consistency: a sound derivation of a contradiction from its axioms would have to make a contradiction true in that model. The construction of the model relies on background mathematics. Keep that dependence when reporting a consistency result, especially when comparing foundations. An unsuccessful search for a contradiction does not establish that a model exists.
+To establish consistency by the same argument, exhibit a model of the axioms in which the contradiction whose derivability would count as inconsistency cannot hold. If inconsistency means deriving both a sentence and its negation, check that the model cannot satisfy both for any sentence. The construction of the model relies on background mathematics. Keep that dependence when reporting a consistency result, especially when comparing foundations. An unsuccessful search for a contradiction does not establish that a model exists.
 
 For a definitional extension, expand the new symbols in the affected claims and arguments. When all new operations are definable in the old theory and the definitions can be eliminated, conclusions stated wholly in the old language retain their old justification. If an existence principle or inference rule has been added, examine its consequences separately.
 
@@ -4443,7 +4435,7 @@ Return the changed assumptions together with the construction, theorem or obstru
 
 Choose between revised theories by the work they enable and the costs they impose. One can admit more objects, another can make a needed construction available, and another can retain an effective procedure. FPF's ordinary characterization and choice methods apply when these alternatives must be compared; the present method supplies their mathematical consequences.
 
-To revise a model or method, locate the affected step. Where a new result or construction is available, substitute it and check what the next step requires. To pose a new problem, ask what still follows up to a failed step. Which consequence of the old assumption did that step use? Could that consequence alone suffice? State any extra premise separately. If a construction survives, ask which relations its outputs still preserve. Where possible, test the conjecture on a case that separates the theories (§4.3, MATH.23 §§4.1–4.3). A later failure reopens the assumption or inference on which the failed use depends.
+To revise a model or method, locate the affected step. Where a new result or construction is available, substitute it and check what the next step requires. To pose a new problem, follow the argument to the first unsupported step. Try replacing the old axiom by just the instance or consequence used there, then repeat the argument (§5.1). State any extra premise separately. If a construction survives, apply it to inputs linked by a retained relation and try to derive that relation for the outputs. Where possible, test the conjecture on a case that separates the theories (§4.3, MATH.23 §§4.1–4.3). A later failure reopens the assumption or inference on which the failed use depends.
 
 ### MATH.22:5 - Archetypal Grounding
 
@@ -4473,7 +4465,7 @@ The partial-order axioms alone do not supply that operation. Take four distinct 
 
 Consequently, writing "x join y" for every pair in an arbitrary partial order adds an existence requirement unless a construction has already supplied it. The work can select an order where joins exist, add the join assumption and accept its narrower class of models, or undertake a construction that enlarges the objects. Choosing one of u or v alone supplies an upper bound, not the missing least one.
 
-This separates two changes that a generic instruction to "relax the order" would hide: allowing incomparability and requiring a combining operation. A model of alternatives can use the resulting order; any decision to prefer one alternative remains a separate choice.
+This separates two changes that a generic instruction to "relax the order" would hide: allowing incomparability and requiring a combining operation. To use this order for plans, check what the two coordinates measure and which pairs the same plan can achieve. A coordinatewise maximum may combine the speed of one plan with the quality of another. It represents an available option only if a plan attains both. Choosing a preferred option is a separate task.
 
 #### MATH.22:5.3 - Introduce total reciprocal notation without retaining a false law
 
@@ -4589,11 +4581,11 @@ Start with the construction and its use. Vary an ingredient that could change th
 
 #### MATH.23:4.1 - Recover what makes the starting construction work
 
-Write the inputs and the operations that produce the result. Identify a relation the result satisfies and where that relation is used. Separate what has been proved from what has only occurred in inspected cases.
+Write the inputs and the operations that produce the result. To find a relation, apply the last operation once more if possible, or change one input. Compare the expressions before and after the change. Look for terms that cancel, repeat or depend only on earlier results. Identify a relation the result satisfies and what that relation could help establish. Separate what has been proved from what has only occurred in inspected cases.
 
 Look inside the operation. Repeated updates may expose a recurrence. Combining two constructions may expose closure or an order dependence. A successful quotient may reveal which distinctions can be discarded. MATH.17 helps make the operations themselves available for this investigation.
 
-Compare the objects a program generates with those the conjecture covers. A tree is a graph. A generated finite tree that meets the other premises and violates the conclusion refutes a claim about every such graph. An admissible tree exhibiting the required property witnesses existence. Success on every tree would extend to every graph only through a mathematical argument covering the remaining graphs. A run on some trees supplies the results for those inputs. Use the generator in the direction the question warrants.
+Compare the generated objects with the domain of the claim. One checked admissible witness can establish existence or refute a universal claim. To conclude that the property holds throughout the domain, show how the argument covers every admissible object, including any the generator misses.
 
 #### MATH.23:4.2 - Construct a variation with a reason
 
@@ -4610,15 +4602,15 @@ Choose an ingredient whose change could affect the wanted relation. Useful mathe
 
 Choose a variation that the starting construction gives you reason to investigate. MATH.8, MATH.11 and MATH.13 supply symmetry or invariant reasoning; MATH.18 supplies interpretations; MATH.22 develops changed assumptions. Use their fuller methods when that mathematical contribution is needed.
 
-Keep the original use visible. If every reading is to count equally for arbitrary group sizes, requiring equal-sized groups leaves part of that request unanswered. The construction in :5.2 repairs it. If the agreed unit is a group with equal weight, averaging the group means already answers that different request.
+Check what the original question asks you to preserve. Which allowed inputs would a restriction leave out? If the unit changes, what now counts as one? Where units count equally, work back to the weight of each original item. Does the new rule still answer the question (§5.2)?
 
 #### MATH.23:4.3 - State the proposed law and its answer form
 
-Give the objects, domains, allowed operations, assumptions and proposed conclusion. State the order of the quantifiers. These statements ask different questions:
+Give the objects, domains, allowed operations, assumptions and proposed conclusion. State the order of the quantifiers. For a property of a construction applied to an input, fix the inputs and the constructions being compared. Say whether each construction is available on every input. With a common range of constructions, distinguish these claims.
 
 - For each input, some construction has the property.
 - One construction works for every input.
-- Every admitted construction has the property.
+- Every construction in that range has the property on every input. If availability varies, you can instead ask whether the property holds for every admissible pair. Check separately whether every input admits a construction.
 
 A finite pattern of results can suggest a formula. Derive it from the generating operation, a recurrence, an invariant or another mathematical relation when possible. If that derivation is missing, retain the formula as a conjecture and identify the step that would establish it.
 
@@ -4630,7 +4622,7 @@ Check whether the proposed law is already a known result under another descripti
 
 Use MATH.19 to find intermediate claims connecting the construction to the proposed conclusion. Identify which mathematical property each step consumes. This can expose a condition that the conjecture has not yet stated.
 
-At an uncertain step, construct a case that challenges that condition. Prefer one that distinguishes plausible accounts. To test whether a summary supports composition, find inputs with the same summary and place them in the same surrounding construction. If their required outputs differ, the summary has lost information that composition needs.
+At an uncertain step, construct a case that challenges that condition. Prefer one that distinguishes plausible accounts. To test whether a summary supports composition, find inputs with the same summary and place them in the same surrounding construction. If their required outputs differ, the summary has lost information that composition needs. For the converse and the separate question of computing the operation, see §5.2.
 
 Inspect the status of a failure. A counterexample satisfying the conjecture's premises refutes the conjecture. A failure of an auxiliary lemma may leave a different proof possible. A failed program may instead concern its representation or implementation. Recover the mathematical obstruction before revising the claim.
 
@@ -4644,9 +4636,9 @@ Use the failure to choose the next mathematical change. Three common returns are
 2. **Repair the construction.** Retain the original problem and change the objects, representation or operation so that the required property can be obtained.
 3. **Change the conclusion.** Obtain a conditional answer, bound, obstruction or weaker property that still serves a useful question.
 
-A sufficient condition can be worth developing before necessity is known. Label that difference: a proof that uniform convergence preserves continuity does not show that every continuous limit was obtained uniformly.
+A sufficient condition can be worth developing before necessity is known. Test the converse separately (§5.3).
 
-A counterexample can itself become a constructive ingredient. Ask what class it belongs to, which transformations preserve its obstruction, and which related conjectures it can test. The new question can concern the method of generating cases as well as the cases themselves.
+A counterexample can itself become a constructive ingredient. Locate the premises and the failed condition in the example. Vary one feature while keeping those premises true, then check whether the same obstruction remains. Try the resulting family on a conjecture that uses the disputed step. For several examples, compare the conditions under which the obstruction persists. The new question can concern the method of generating cases as well as the cases themselves.
 
 Retain the result that survived. Changing the theorem should not erase a valid construction or an earlier unresolved requirement.
 
@@ -4704,7 +4696,7 @@ It is also sufficient for defining a combining operation on attained summaries: 
 
 For means alone, take u=[0], u'=[0,0], and v=v'=[6]. The input summaries match, but the concatenated means are 3 and 2. The necessary condition fails. Sum and count repair it by an explicit operation.
 
-Now ask whether median and count suffice. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
+Now ask whether median and count suffice. Hold the middle of a sorted triple fixed and vary its largest entry. Try appending two copies of a number larger than the middle. The new median is the smaller of that number and the old maximum. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
 
 The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. To begin the restricted-class inquiry, take lists whose entries can only be 0, 1 or 2 and whose combined length is odd. Keep the count of each value. Adding the two lists’ counts gives the counts for their concatenation. The first value whose cumulative count reaches the middle rank is its median. This answers the restricted question and gives a concrete alternative to retaining both full lists.
 
@@ -4755,7 +4747,7 @@ For the conjecture being developed:
 
 A result becomes material for developing another mathematical problem. A failure can yield a condition, a construction or a new object of study. A success can reveal a family of operations and a way to transfer the result.
 
-A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
+A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. For a proof, derive each claim needed for the conclusion from the admitted premises. For computation, show how to obtain the result from the available inputs. To assess present skill, examine what the learner can do with the intended help. To establish a gain, compare the learner’s own contribution with what they could do before on comparable work, taking changes in help into account. For a physical application, establish how the mathematical premises apply to that system.
 
 ### MATH.23:10 - Architectural Rationale
 

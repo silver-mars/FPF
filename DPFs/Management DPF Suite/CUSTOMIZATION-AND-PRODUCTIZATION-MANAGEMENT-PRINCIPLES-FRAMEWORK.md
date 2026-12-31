@@ -31,11 +31,17 @@ Search by the working question or required result. CUST identifiers are stable p
 | 2 | [CUST.2 - Recover Client Deltas and Choose Their Disposition](#cust2---recover-client-deltas-and-choose-their-disposition) | Stable | delta, context, meaning, disposition; What differs and what should happen to it? | SIE.1; SIE.4 when meaning or correspondence is unsettled |
 | 3 | [CUST.3 - Develop a Repeatable Offering Family](#cust3---develop-a-repeatable-offering-family) | Stable | family, solution space, invariant, variation, primitive; What can become common? | SYSE.8; SYSE.23; SYSE.25; SYSE.26; SYSE.27; MKT.14 as needed |
 | 4 | [CUST.4 - Configure a Customer Solution and Place Differentiation](#cust4---configure-a-customer-solution-and-place-differentiation) | Stable | configuration, choice navigation, postponement, order decoupling; Which member and when to differentiate? What can the customer choose now and still decide later? | CUST.3; SYSE.8; OPS.10 where needed |
-| 5 | [CUST.5 - Run Field Learning and Return a Productization Candidate](#cust5---run-field-learning-and-return-a-productization-candidate) | Stable | field learning, FDE, probe, inquiry, product feedback; What explains this delivery? What can we learn from it for the shared offering? | IS.1; IS.2; IS.3; IS.5; MKT.12; Engineering.Reference:22 |
+| 5 | [CUST.5 - Investigate a Delivery for the Customer and the Offering Family](#cust5---investigate-a-delivery-for-the-customer-and-the-offering-family) | Stable | field learning, FDE, probe, inquiry, product feedback; What explains this delivery? What can we learn from it for the shared offering? | IS.1; IS.2; IS.3; IS.5; MKT.12; Engineering.Reference:22 |
 | 6 | [CUST.6 - Establish Repeatable Deployment and Service Delivery](#cust6---establish-repeatable-deployment-and-service-delivery) | Stable | deployment, service delivery, implementation support, transfer; Can another prepared performer obtain the result? | IS.3; IS.5; SYSE.26; SYSE.27; MKT.14 where needed |
 | 7 | [CUST.7 - Evaluate Growth and Customization with Full Resource Obligations](#cust7---evaluate-growth-and-customization-with-full-resource-obligations) | Stable | economics, scale, growth, variety, support tail; What grows and where does the burden go? | MA.8; OPS.10; OPS.13; OPS.14; SYSE.8 where needed |
 | 8 | [CUST.8 - Change the Offering Family with Compatible Customer Transitions](#cust8---change-the-offering-family-with-compatible-customer-transitions) | Stable | release, compatibility, migration, coexistence, retirement; How can present customers continue? | SYSE.27; SYSE.29; MKT.11; CUST.7; other changed contributions |
-| 9 | [CUST.9 - Let Customers Adapt What You Supply](#cust9---let-customers-adapt-what-you-supply) | Draft | user innovation, design toolkit, local changes, approval, customer adaptations; Which changes can customers make themselves? What can we approve in time (§4.3) and support together (§4.5)? | CUST.3; CUST.4; CUST.6; CUST.7; SYSE.27 for engineering extensions |
+| 9 | [CUST.9 - Let Customers Adapt What You Supply](#cust9---let-customers-adapt-what-you-supply) | Stable | user innovation, design toolkit, local changes, approval, customer adaptations; Which changes can customers make themselves? What can we approve in time (§4.3) and support together (§4.5)? | CUST.3; CUST.4; CUST.6; CUST.7; SYSE.27 for engineering extensions |
+
+## Links from earlier editions
+
+### “CUST.5 - Run Field Learning and Return a Productization Candidate”
+
+[CUST.5 - Investigate a Delivery for the Customer and the Offering Family](#cust5---investigate-a-delivery-for-the-customer-and-the-offering-family).
 
 # Customization and Productization Management Principles Framework Readme
 
@@ -69,7 +75,7 @@ Bring the question you need to answer. These three entries are examples. If none
 
 ## Use the whole Method or a sufficient part
 
-**Start with the supported offering and the actual customer result. Recover their consequential differences, then construct a compatible local and shared continuation.** Productization can produce a repeatable service or reusable contribution; it does not require every local adaptation to become a common product.
+**Compare what the customer needs with what you can supply and support.** If there is no supported offering yet, [construct a proposal](https://fpf.tools/CUST.2:4.1). Identify differences that affect delivery or support. Plan this order and future provision together where they constrain each other. Productization can yield a repeatable service or reusable contribution while some adaptations stay local.
 
 The intended reader manages a product, service, customer delivery, implementation practice or another undertaking with continuing customer commitments. Use the full CUST.1 Method when the customer case and future offering must be developed together. Use a smaller Method when the problem is bounded. A supported configuration needs no new productization programme.
 
@@ -124,7 +130,7 @@ The framework is a repertoire of related Methods, including a large immediately 
 | A particular delivery needs explaining, or a choice depends on an unknown condition | CUST.5 establishes what the available field evidence supports for the customer and the family owner. An explanation can complete the inquiry. Where a promise or family boundary is at issue, use the finding to decide its scope. |
 | Repetition depends on its author | CUST.6 establishes the method, preparation and support for another performer. For completed transfer check what that performer actually did. Failure may reveal a false family assumption. |
 | Growth appears attractive but its burden is unclear | CUST.7 compares complete provision over a stated population and period. The result can change the family, assistance, differentiation point or growth decision. |
-| A common change affects current users | CUST.8 constructs compatible customer continuations and an attainable transition. Its result changes the family and its support burden. |
+| A common change affects current users | CUST.8 compares ways for customers to continue, including retaining what works. Check what each would change in the family and the work of supporting it. |
 | Customers need to make changes themselves | [CUST.9](#cust9---let-customers-adapt-what-you-supply) works back from the changed result to the means of adaptation, the conditions of approval and the service the supplier must provide. Return the terms to family and delivery design. |
 
 Start with what the recipient needs to know or decide about the customer’s work. What must the provider supply if an input is missing? It may be responsible for establishing the input, entitled to request it from its owner, or able to use an earlier qualified result. This determines how far back to trace the operations in the delivery method. For a change to the shared offer, also trace which uses of that input in other configurations would be affected. Keep the distinctions that could change the decision or the reason the recipient must give. The actual work of one delivery and the method proposed for future deliveries can then be related through what was performed and what the method requires.
@@ -141,7 +147,7 @@ Customer usefulness, common reuse, current service, resources and permission con
 
 CUST.1:4.3 explains how to make the relevant decisions governable. Recover the needed contributions, actual decision authority and timing, then join the answers before a consequential promise. A shared role holder may supply several answers; a consequential conflict can require separate judgement.
 
-Meaning differences should be treated where they affect work. The customer's “active” status, the provider's supported calculation, the deployment team's observed records and the commercial promise may differ. Use the full Semantic Integration methods when an adequate correspondence is missing. Separating those viewpoints is a beginning; explain the correspondence needed to use each result.
+Resolve differences in meaning where the work depends on them. The customer's “active” status, the provider's supported calculation, the deployment team's observed records and the commercial promise may differ. Use an adequate existing mapping where available. If you need to establish one, trace how the customer determines that status and which records the provider counts. CUST.2 §4.2 points to the Semantic Integration methods for establishing the correspondence. For this order, compare the answers and their grounds, including which records qualify if the promise depends on that. If that settles the order and no wider mapping is due, stop there. For a wider claim, vary the features on which the tests differ, together if necessary, within the range the work permits. To show that every record counted by the provider qualifies for the customer, rule out a record that passes only the provider’s test. For full equivalence, check the converse too (CUST.2 §4.3). Explain which records can count towards the promise and why.
 
 Two recurring loops have different receiving results. The **customer loop** obtains a useful local continuation, including preparation, assistance, acceptance and support. The **common-development loop** constructs and qualifies a reusable contribution and makes it obtainable in later provision. They exchange deltas and evidence, but either can end without the other succeeding. A valuable local adaptation may remain local; negative field evidence may improve the common boundary even when local deployment stops.
 
@@ -163,11 +169,11 @@ These constructed examples follow the decisions for an analytical service and a 
 
 A provider offers a hosted monthly eligibility report. A new customer needs private hosting, enterprise sign-on, a different meaning of “active,” a local report layout and urgent support. Treating this as one customization price would conceal several different problems.
 
-CUST.1 first places the existing provision beside the customer's required result. CUST.2 separates the linked deltas. Enterprise sign-on may fit a supported adapter. Private hosting changes preparation and support. The meaning of “active” requires an explained correspondence or a distinct profile. The report layout may remain a local service. Urgent support changes capacity even if no code changes.
+CUST.1 first places the existing provision beside the customer's required result. CUST.2 separates the linked deltas. Enterprise sign-on may fit a supported adapter. Private hosting changes preparation and support. Check what the two meanings of “active” change for this report and its required justification (§4). Where the difference matters, establish the correspondence or provide a distinct profile. The report layout may remain a local service. Urgent support changes capacity even if no code changes.
 
 CUST.3 constructs a candidate family: a common monthly reporting purpose, qualified input meanings, an ordinary hosted member and a private member with stated access and preparation conditions. A disconnected immediate-response service is excluded because its operation and support do not fit the common basis.
 
-The order excludes hosting by the provider. For private hosting the engineer checks access (CUST.4) and investigates the first setup (CUST.5). In a successful attempt the team both obtained access and corrected the input by hand. Which difference mattered? What must recur for the next delivery?
+The order excludes hosting by the provider. For private hosting the engineer checks access (CUST.4) and investigates the first setup (CUST.5). In a successful attempt the team both obtained access and corrected the input by hand. Trace which data the team could read and which values actually entered the report. For the next delivery, check what would happen with access restored but without manual correction (CUST.5 §§4.1–4.2).
 
 The delivery lead makes the correction, input decisions and handling of exceptions explicit (CUST.6), arranges preparation and schedules help. Check what another prepared performer can now deliver. If the service still requires help from the author, secure it, improve the method or narrow the offer.
 
@@ -183,13 +189,13 @@ A public library offers digital-skills sessions. Another branch asks for transla
 
 The useful result is participation in a specified learning activity with the needed help, not merely distribution of a translated deck. CUST.2 distinguishes language, access, device preparation and facilitator capability. CUST.3 constructs a family around the common learning activity and its acceptance basis, with supported language and delivery variations. A need for continuing individual device repair falls outside the session offering and receives a separate service decision.
 
-CUST.4 compares an assisted group session, a supported remote session and a local individualized arrangement. The choice includes the resident's actual preparation and access. CUST.5 uses permitted participation to learn whether the obstacle is the language, the device or missing help; it does not infer a general causal effect from one session.
+CUST.4 compares an assisted group session, a supported remote session and a local individualized arrangement. The choice includes the resident's actual preparation and access. Use CUST.5 to compare the instructions with the controls and help available. If the evidence leaves open where this resident gets stuck, a permitted attempt can help locate the difficulty. One session leaves a general causal effect open.
 
-Show facilitators how to compare what a step requires with what the resident can do on the device. With permission, check what the device allows. Even with clear instructions, could the resident still need help finding or using a control? Would showing where it is or how to operate it let the resident finish the step? Arrange practice and that help (CUST.6). Can the receiving branch now run the session under the promised conditions? If one central expert is still needed for every difficult device, the method may be repeatable with that help, but expanding branches has not removed the central constraint.
+Show facilitators how to compare what a step requires with what the resident can do on the device. With permission, check what the device allows. If the resident wants help, notice where the attempt stops. Try pointing out the control or demonstrating its use as needed. See which part the resident can then complete and what help the facilitator must still provide. Arrange practice and that help (CUST.6). Can the receiving branch now run the session under the promised conditions? If one central expert is still needed for every difficult device, the method may be repeatable with that help, but expanding branches has not removed the central constraint.
 
 **Supply another adaptation or a way to make one?** Start with a change the receiving branch may face. A resident must practise submitting a form. The branch may inspect the resident's device locally but may not send the screen contents to the central team. If the device model alone settles which instructions work and the branch can report it in time, a reply from the team may suffice. If the facilitator can look up the steps by device model in a local guide, they need not wait for that reply.
 
-Now let the available controls differ in a way the guide does not cover. Could an existing rule still produce the steps from what the facilitator sees? If so, what would it take to supply that rule and enable the facilitator to use it? If the branch only asked for steps and this meets the agreed terms, deliver them.
+Now let the available controls differ in a way the guide does not cover. If there is a rule for other layouts, work back from submitting the form. Match each required action to a control the facilitator can identify locally by that rule. Check what a second facilitator can derive with the access and help available there. Use a permitted practice form for training or to settle a remaining question about actual operation. If the branch only asked for steps and this meets the agreed terms, deliver them.
 
 **Who should adapt the instructions next time?** Where the choice is open, [compare all the feasible arrangements](https://fpf.tools/C.40.LG:4.6). Even with a usable rule, it might pay to have the central team adapt the instructions again or to prepare facilitators to devise and check a route on a practice form. Can the resident complete the task? Can the facilitator recognise when to stop and seek help? Which changes could they now handle without sending a screen or waiting for a reply? Retain the local work, permission and support each alternative requires. [C.40.LG:4.3](https://fpf.tools/C.40.LG:4.3) helps distinguish learning to apply a rule from learning to devise a new route. [MA.10:4.2.1](https://fpf.tools/MA.10:4.2.1) asks whose time will be available to make and check the adaptation when several branches need help.
 
@@ -203,13 +209,13 @@ The field combines knowledge about customization and productization with practic
 
 Those claims guide the nine Methods. Their application, in turn, can expose a false or too-broad claim. Compare what the method calls for with [what people actually did](https://fpf.tools/CUST.6:4.2). To propose an explanation, trace how an omitted step, extra help or a local difference could account for the outcome. [Look for evidence that distinguishes the explanations](https://fpf.tools/CUST.5:4.1) and revise the general claim or the method's conditions where warranted. This is different from quietly adding a customer-specific exception while leaving the general claim untouched.
 
-The characteristic of **CUST.1's result** is the coherence of repeatable customer commitments: the selected customer path, common contribution, delivery, resources and obligations fit together and can be reconstructed. The characteristic of **the discipline as a whole** is practice-constrained revisability of customization and productization knowledge: general claims and working Methods remain open to correction by qualified practice results. The first can hold for one case while the second fails.
+For **CUST.1’s result**, show what the provider can deliver in this case and what it can repeat with the resources available. Explain how any common provision and local work fit together. Show which obligations the parties can meet and where an offer would exceed what they can do. For **the discipline as a whole**, follow a finding that could challenge the general advice. Trace how practitioners can use such evidence to reconsider and, where warranted, correct both the underlying claim and the methods that rely on it. A supplier can honour a particular order while that correction remains out of reach.
 
 For example, a provider funds author assistance, protects old obligations and successfully completes each customer case. Yet it keeps asserting that package P alone is sufficient for independent delivery in every environment S. Every instance of necessary author help is classified as a local exception and cannot change the general claim or the standard method. The customer paths may be coherent; the knowledge–practice relation is only one-way.
 
-A different arrangement compares insufficient performer preparation, a package defect and an irreducible specialist contribution as explanations. It may establish that P supports assisted delivery in S and independent delivery only in a narrower S′ after adequate preparation. It changes the general statement and the corresponding delivery method while preserving supported customer work. That reciprocal correction is the field-level property.
+A different arrangement compares insufficient performer preparation, a package defect and an irreducible specialist contribution as explanations. To test the need for the author, keep the agreed preparation and support fixed and try deriving the delivery from P without the author. A choice that must differ on inputs the performer cannot distinguish in time rules out that promise if no permitted alternative can serve both. The comparison may establish that P supports assisted delivery in S and independent delivery only in a narrower S′ after adequate preparation. It changes the general statement and the corresponding delivery method while preserving supported customer work. That reciprocal correction is the field-level property.
 
-A single successful case does not establish the property for a whole practice community. A missing observation leaves its state unknown. An unresolved question can remain part of the discipline while it has a meaningful route to investigation and revision. Replacing a claim or Method need not create a different field when the governed customer/common relation and reciprocal correction remain. Removing that relation, or treating field evidence as incapable of revising general knowledge, alters that field boundary rather than merely one method.
+A single successful case does not establish the property for a whole practice community. If the same evidence fits both a practice that can revise its advice and one that can only repair individual cases, leave that question open. An unresolved question can remain part of the discipline while it has a meaningful route to investigation and revision. Replacing a claim or Method need not create a different field when the governed customer/common relation and reciprocal correction remain. Removing that relation, or treating field evidence as incapable of revising general knowledge, alters that field boundary rather than merely one method.
 
 This field belongs within Management because its recurring decisions concern commitments, provision, resources and their reconsideration. Engineering, accounting and other external results contribute to those decisions without making their entire disciplines constituents of this one.
 
@@ -357,7 +363,7 @@ Urgent local work can put the next delivery first. Shared development can turn t
 
 #### CUST.1:4.1 - Recover the two receiving results
 
-Describe what the customer needs to be able to do, with whom, under which conditions and by when. Identify the evidence of an adequate result and the parties whose acceptance matters. Then recover the provider's present offering: supported inputs, configurations, delivery work, assistance, exclusions and continuing obligations. Use the actual agreement and operating practice, not only the sales description.
+Follow the work from the request, plans, operating evidence or the participants’ own account. If someone has requested a change, try carrying on with exactly that change. If the setting has changed, try using the current offering there even if nobody has asked for more. Locate the step that fails, takes extra work or could now be improved. Describe what the participants need to do there, with whom and by when. If the same request could serve different uses, trace what each would demand of the offering. Use the agreed terms and available evidence to settle what they can. Involve those affected where their judgement, agreement or knowledge of the work is needed. Identify the evidence of an adequate result and the parties whose acceptance matters. Check which inputs and configurations the provider supports now, how it delivers and helps, what it excludes and which duties continue. Check operating practice and any terms already agreed as well as the sales description.
 
 Ask separately what the present case needs and what a later customer or performer might receive. The second result might be a reusable component, an extension, a delivery method, a training contribution or no common change. Treat it as a candidate until its scope and provision are supported. A local success does not select its shared form.
 
@@ -396,7 +402,7 @@ Obtain any evidence you owe. For further work, ask what remains uncertain about 
 
 For customer inquiry, [MKT.12 — Investigate a Customer or Market Question for a Decision](MARKETING-PRINCIPLES-FRAMEWORK.md#mkt12---investigate-a-customer-or-market-question-for-a-decision) supplies the question, discriminating evidence and permitted information use. For implementation difficulty, [IS.1 — Agree a Useful Implementation-Support Undertaking](../IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is1---agree-a-useful-implementation-support-undertaking) and [IS.2 — Find the Implementation Difficulty and Obtain the Next Useful Contribution](../IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is2---find-the-implementation-difficulty-and-obtain-the-next-useful-contribution) establish the undertaking and the next useful contribution; [IS.3 — Construct and Adapt a Support Strategy with Its Recipients](../IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is3---construct-and-adapt-a-support-strategy-with-its-recipients) constructs support with its recipients. Use the result of that work within its limits. Trace each finding to the condition it establishes for this delivery. Which conditions for using the contribution remain to be secured?
 
-Use [CUST.5](#cust5---run-field-learning-and-return-a-productization-candidate) when field work must answer both the local question and a shared-development question. Preserve stopped, inconclusive and local-only outcomes. Protect current service while the question is open. If a result changes the interpretation of the customer's need or the supported basis, return to those affected choices before continuing.
+Use [CUST.5](#cust5---investigate-a-delivery-for-the-customer-and-the-offering-family) when field work must answer both the local question and a shared-development question. Preserve stopped, inconclusive and local-only outcomes. Protect current service while the question is open. If a result changes the interpretation of the customer's need or the supported basis, return to those affected choices before continuing.
 
 #### CUST.1:4.5 - Construct the common continuation and its delivery
 
@@ -424,9 +430,9 @@ The joint decision must hold together: the customer can obtain the result; the s
 
 State how local work can proceed and what was decided or remains open about shared development. Mark the extent and duration of each commitment. Where it depends on a further result, distinguish what the parties can already undertake from what would need their agreement once the result is known ([§5](https://fpf.tools/CUST.1:5)).
 
-Leave the receiving participants able to recognize what was decided, what remains uncertain, who supplies the next contribution and what change reopens the decision. A short agreed explanation can suffice.
+Use the explanation and the terms available to each participant to work out what they can undertake now, who must supply what next and what change would reopen the decision. Compare that reading with what was proposed and what, if anything, was agreed for this order and for future customers. Restore any missing limit, unresolved point or choice. A short agreed explanation can suffice.
 
-Return recurring practice results to the general knowledge they test. If the proposed way of supplying the offer fails under its stated conditions, establish which assumption failed. Does it concern this family or the reason for expecting repeatability across families? Revise the claim at the scope the finding warrants. Before admitting a local exception, ask whether the claim already covered it.
+Return recurring practice results to the general knowledge they test. If delivery fails under the stated conditions, compare what the method required with what happened (CUST.Reference §6). Trace any defeated assumption into the advice for this family and for others that depend on it. If the cause is still open, distinguish the failed prediction from its possible explanations. Revise the claim at the scope the finding warrants. Before admitting a local exception, ask whether the claim already covered it.
 
 ### CUST.1:5 - Archetypal Grounding
 
@@ -440,7 +446,7 @@ The team attended training. Can they deploy the service? Under [§4.4](https://f
 
 Change the condition: materials obtained for the first customer cannot be shared with a partner. Local provision may continue. The family and delivery work must obtain permitted alternative material or stop that transfer.
 
-In a public library service, the same composition can connect local language and accessibility needs with reusable teaching materials and supported facilitators. Funding and workload replace customer margin as the relevant resource questions. Educational effectiveness still requires educational grounds.
+In a public library service, the same composition can connect local language and accessibility needs with reusable teaching materials and supported facilitators. Suppose the library has a fixed teaching budget and offers the classes free. Check whether preparation and support for those classes leave the funds and facilitator time needed for the places already promised (§4.6). Educational effectiveness still requires educational grounds.
 
 **Why test losses together in [§4.5](https://fpf.tools/CUST.1:4.5)?** The library also offers reserved places in its classes. [If the booking system and its status display fail together, how can the provider tell which bookings to honour?](https://fpf.tools/C.40.OP:4.4.1) Agree how customers can show an independent receipt or obtain the service without that confirmation. A receipt will do if it stays available, establishes the current claim and the facilitator can honour it. If the library reissues a cancelled place and the two holders have indistinguishable receipts, agree how to recognise the cancellation or arrange capacity and terms that let the facilitator admit both claimants.
 
@@ -452,14 +458,14 @@ The examples emphasize observable delivery. Less tangible service results requir
 
 ### CUST.1:7 - Conformance Checklist
 
-- Can the participants distinguish the customer's result from the proposed common result?
-- Have the requirements for the customer’s work, including assistance and continuing support, been established for the proposed or actual use?
+- Which result does this customer need, what is agreed, and what, if anything, is proposed for other customers (§4.1)?
+- Can the customer do their part in the proposed or actual use? What assistance and continuing support would that take, and what have the parties agreed to supply?
 - Do those making promises have the required contributions and authority?
 - Can customers make and obtain support for the changes they were promised, on the information and with the means available to each side?
 - Does the selected combination have compatible conditions, resources and evidence?
 - Are local-only, unchanged, stopped and inconclusive outcomes allowed?
 - Can existing customers continue under supported obligations?
-- Can the next recipient act without reconstructing the missing joins privately?
+- From what the next recipient will know in time, can you work out the next permitted step and the help or agreement it still needs (§4.7)?
 
 ### CUST.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -508,9 +514,9 @@ CUST.Reference:2 explains the field boundary; CUST.Reference:3 distinguishes com
 
 ### CUST.2:1 - Problem frame
 
-Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. You need a supported basis, an intended or observed customer result, and access to participants or material that can reveal the consequential work.
+Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. Use a supported comparison where one exists or construct a provisional one (§4.1). Start with an intended or observed customer result and access to participants or material that can reveal the consequential work.
 
-The first useful move is to compare the result and the conditions for obtaining it with the supported offering. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
+The first useful move is to compare what the customer needs and what it would take to supply it with the result and means available under the supported offering or envisaged in the proposal. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
 
 If an established configuration already explains the case and its obligations, use that configuration. A label such as “enterprise” or “special customer” is not a reason to reconstruct all its details.
 
@@ -524,7 +530,7 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 | --- | --- |
 | Enough detail and decision cost | Split differences where they affect the answer, its grounds, a decision, a dependency, the performer or the qualification needed. |
 | Local meaning and familiar vocabulary | Preserve the meaning needed for the customer's decision before translating it into provider terms. |
-| Distinct changes and coupled effects | Keep a report, input repair and support obligation separate while preserving their dependence. |
+| Distinct changes and coupled effects | Separate changes you could decide on independently. Check that you can deliver the chosen combination. |
 | Known work and unknown causes | Keep the observed extra action distinct from its possible explanations. |
 
 ### CUST.2:4 - Solution
@@ -533,15 +539,15 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 
 Name the supported offering or method from which this case differs. Include the version or effective conditions when they change use. Recover the conditions ordinary delivery relies on for inputs, participants, skills, access, timing, acceptance and support. A marketing description can locate the offering but may not expose its operating basis.
 
-Describe the customer's intended result in their work. Separate what is explicitly required from your inference and from a proposed solution. Ask what the customer will do with the requested change and how long the result must remain available. Could the same request serve uses needing different provision ([§5](https://fpf.tools/CUST.2:5))?
+Describe the customer's intended result in their work. Separate what participants have asked for, what the parties have agreed, what you infer and what you propose. Trace how the customer would use the result and how long it must remain available (CUST.1 §4.1). Could the same request serve uses needing different provision ([§5](https://fpf.tools/CUST.2:5))?
 
-When there is no supported predecessor, state the proposed basis clearly enough to compare alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
+When there is no supported predecessor, start with what the customer needs to receive and any agreed acceptance test. Look for work that already supplies the same kind of result. Compare its output with what the customer needs and try changing the step that would have to produce any missing feature. If there is no comparable work, take a property the result must have. Look for a way of producing it with the available means. Try that step on paper or ask a practitioner to show how it could be done and checked. Work back to the inputs each step needs, who could supply them and on what terms. Use that proposal as the basis for comparing alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
 
 #### CUST.2:4.2 - Recover changes backward and forward
 
-Work backward from the agreed use and acceptance. Identify the operations and conditions whose differences could change the answer, its grounds or the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, the agreed requirements and a design for the proposed work may establish what it needs before it has ever been performed. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
+Work back from the intended use and how the participants would recognise a satisfactory result. Keep any agreed basis for acceptance. Identify the operations and conditions whose differences could change the answer, its grounds or the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, rehearse the proposed work with the inputs, access and help the parties could supply. Compare what would reach the user with what they could use and with any terms already agreed. This can reveal a dependency before anyone has performed the work. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
 
-For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. Which other causes would lead to the same intervention? For a remedy alone, one that works across the remaining possibilities can suffice. If the remedy depends on the cause or the assignment calls for an explanation, seek evidence that distinguishes the causes and report what remains open ([§5](https://fpf.tools/CUST.2:5)).
+For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. Compare what the worker received, what the rule required and what the available procedure could handle. Try explaining the intervention first by a difference in the input or rule, then by a limitation of the procedure (§5). For a remedy alone, one that works across the remaining possibilities can suffice. If the remedy depends on the cause or the assignment calls for an explanation, seek evidence that distinguishes the causes and report what remains open ([§5](https://fpf.tools/CUST.2:5)).
 
 Inspect meaning where a mismatch changes the answer. [SIE.1 — Bound the Receiving Use and Semantic Contract](../Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sie1---bound-the-receiving-use-and-semantic-contract) supplies a bounded semantic-use question; [SIE.4 — Judge Cross-Source Correspondences and Their Permitted Uses](../Engineering%20DPF%20Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sie4---judge-cross-source-correspondences-and-their-permitted-uses) qualifies cross-source correspondences and their permitted uses. Receive what can be mapped, under which interpretation and with what loss or restriction. Use that result to change the delta and the proposed action. A matching field name is insufficient.
 
@@ -567,7 +573,7 @@ Then distinguish three choices:
 - How will the contribution be realized and provided? Consider configuration, code, hardware, a procedure, training or an assisted service, and whether a partner should supply it.
 - What is promised, to whom, for how long and with which support?
 
-Combine the answers explicitly. How much local work remains under the proposed common provision? Who will perform it on each occasion, and what would have to change to use a different provider?
+Combine the answers explicitly. Follow an order from preparation through support. Where the common provision stops short, allow for the work left at each site and check who can do it each time. To change providers, compare what the replacement needs and supplies at each handover (§4.5).
 
 For a candidate common change, identify the property or operation expected to transfer and the difference that could defeat it. Send that question to CUST.3 with the recovered cases and their limits. For a known permitted variation, send the fit question to CUST.4. For an unresolved causal or transfer question, ask CUST.5 for a discriminating answer.
 
@@ -616,14 +622,14 @@ Change the setting to a public literacy service. “Translate the course” can 
 
 ### CUST.2:6 - Bias-Annotation
 
-The method can favor what is easy to record. Ask recipients and performers about invisible preparation, relationship work and assistance. Observations may still be partial; preserve that limit.
+The method can favor what is easy to record. Trace a delivery back through its handovers. Look in the work already recorded for who had to prepare, negotiate or help. If the disposition still depends on work that left no clear trace, ask recipients and performers what they had to do or obtain at that point. Observations may still be partial; preserve that limit.
 
 A provider's standard is only the chosen comparison basis, not a judgement that the customer's difference is defective.
 
 ### CUST.2:7 - Conformance Checklist
 
 - Is the supported or proposed basis explicit?
-- Can a recipient understand each difference's consequence for useful work?
+- From the account and the operating rules available to the recipient, what would change in their work for each difference? Compare the two ways of supplying the result through the step affected.
 - Are observations separated from hypotheses about their cause?
 - Are distinct decisions separated without losing their dependencies?
 - Are local/shared result, realization/provision and promise choices distinguished?
@@ -637,7 +643,7 @@ A provider's standard is only the chosen comparison basis, not a judgement that 
 
 **One route per customer.** Several compatible dispositions may be needed within one case.
 
-**A semantic label settles meaning.** Obtain the interpretation and permitted correspondence needed by the receiving decision.
+**A semantic label settles meaning.** Compare what each plausible reading permits you to deliver and on what grounds. Resolve differences that matter to this order or to a rule you must establish for reuse (§4.3).
 
 ### CUST.2:9 - Consequences
 
@@ -651,7 +657,7 @@ The method organizes comparison around consequential work rather than artifact s
 
 ### CUST.2:11 - SoTA-Echoing
 
-Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST uses it to inspect requirements, integration, deployment and continuing help.
+Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST follows how the parties work out what the customer will use, integrate it into the work, put it into service and obtain continuing help.
 
 A request tracker can record a feature before its meaning or the work needed to supply it is clear. The SIE and Implementation Facilitation methods help resolve these questions before assigning the feature. CUST adopts those results and adds the particular local/shared disposition and recombination. Reopen the recovery method if repeated cases reveal a consequential class of difference it cannot expose.
 
@@ -704,7 +710,7 @@ Compare how each case obtains its result. Identify the common useful function, t
 
 For apparently common operations compare what each receives and supplies, the time available, the permitted response to failure and the evidence required. If their conditions differ, look for a narrower operation that can serve both ([§5](https://fpf.tools/CUST.3:5)).
 
-Build an initial account of the invariants: what must remain true for all proposed members. Include meaningful input conditions, required operations, acceptance, support and continuing responsibilities where they determine the result. Explain why each invariant matters. Try a permitted substitution. If it preserves the required result, retain the property on which that result depends and allow the implementation to vary. If the order prescribes the implementation, retain it too. Membership answers whether a configuration satisfies the family rule. To plan delivery of that configuration, establish what preparation, components, work and support constitute its provision. Admission to the family alone leaves open how this order will be fulfilled.
+Build an initial account of the invariants: what must remain true for all proposed members. Include meaningful input conditions, operations on which the result depends, acceptance, support and continuing responsibilities where they determine the result. Explain why each invariant matters. Try a permitted substitution. If it works, trace how the next operation uses what both versions supply. Try changing that contribution too. Before treating it as indispensable, show why no permitted alternative can deliver the result without it. Keep any terms that apply to the family in their own right. Allow substitutions over the range you can support. If the order prescribes the implementation, retain it too. Membership answers whether a configuration satisfies the family rule. To plan delivery of that configuration, establish what preparation, components, work and support constitute its provision. Admission to the family alone leaves open how this order will be fulfilled.
 
 #### CUST.3:4.3 - Construct variations and choose their home
 
@@ -727,7 +733,7 @@ When later engineering change, platform development or interface evolution is th
 
 Take a proposed member and assemble it from the common basis plus the selected variations. Follow input preparation, operation, delivery, acceptance and support. Explain any conversion between supplier results and the receiving work. Where the common module falls short, take a local job at the first step the module leaves undone. Which output could the next user already work with? [Find an operation that converts an available result into that input](https://fpf.tools/C.39.INV:4.4.1). If it works within the promised conditions, test it as a variation. Keep a case outside the supported family until a complete way of serving it is available. For a commission about the family, identify its permitted configurations and the service each must provide. Check compatibility across whole configurations.
 
-**How far must a check reach?** Suppose each check rules out a selection of options wherever they occur together. First establish that no permitted configuration contains any selection ruled out. Checks on single options and pairs then suffice exactly when every inadmissible configuration under consideration contains at least one of those forbidden singles or pairs. Otherwise the offending configuration passes them all. To find what to add, take a failure that still passes. If a permitted configuration contains all its options, no ban on their presence alone can exclude this failure. Include relevant absences as explicit choices or change the test. Otherwise start with all its options. For a finite selection remove options one at a time while no permitted configuration contains the remainder. Stop when no further removal preserves that property. The remainder can be forbidden without losing a permitted configuration. This gives one sufficient exclusion for this failure. Other failures can need different exclusions. Continue until every remaining failure is caught or change what the checks can observe ([C.39.RQ §4.1.1](https://fpf.tools/C.39.RQ:4.1.1)). State any dependence on the surrounding conditions. If the same selection works elsewhere, include the conditions that make the difference or test the whole constraint directly ([§5](https://fpf.tools/CUST.3:5)).
+**How far must a check reach?** Suppose each check rules out a selection of options wherever they occur together. First establish that no permitted configuration contains any selection ruled out. Checks on single options and pairs then suffice exactly when every inadmissible configuration under consideration contains at least one of those forbidden singles or pairs. Otherwise the offending configuration passes them all. Use the family’s promises and the means of delivery to judge whole configurations independently of the checks you are testing (§§4.1–2). To look for a failure that still passes, trace several options to a step they all rely on. Try exercising them together within the selection rules. Could they overrun what that step can provide? For a short, complete list, compare what the checks admit with what the family supports, configuration by configuration. Leave disputed cases open. Once you find a failure that passes, work back to the options that let it through. If a permitted configuration contains all its options, no ban on their presence alone can exclude this failure. Include relevant absences as explicit choices or change the test. Otherwise start with all its options. For a finite selection remove options one at a time while no permitted configuration contains the remainder. Stop when no further removal preserves that property. The remainder can be forbidden without losing a permitted configuration. This gives one sufficient exclusion for this failure. Other failures can need different exclusions. Continue until every remaining failure is caught or change what the checks can observe ([C.39.RQ §4.1.1](https://fpf.tools/C.39.RQ:4.1.1)). State any dependence on the surrounding conditions. If the same selection works elsewhere, include the conditions that make the difference or test the whole constraint directly ([§5](https://fpf.tools/CUST.3:5)).
 
 Vary a condition where it can affect admission. A configuration may remain supported, require requalification or fall outside the family. For a recommendation about one member, establish its fit. For a claim about every admitted member, explain why the family rules and arrangements cover all permitted combinations. A rule can cover the entire stated domain without excluding a member from it.
 
@@ -741,7 +747,7 @@ Identify the materials and knowledge proposed for reuse, the next recipient and 
 
 Construct the common contribution from permitted inputs. Options include a separately agreed use, a narrower explanation, independently obtained evidence or another allowed component. Removing customer names or calling derived data synthetic does not alone establish that the receiving use is allowed.
 
-Replace an illustration with permitted material that helps the next reader recognise the same distinction. If the original also supplied evidence, which findings can the next recipient still rely on? Establish any affected properties that still need support on a permitted basis. Without permission or an adequate replacement, preserve the local result and stop the affected transfer.
+What distinctions must the recipient make to use the replacement? Trace each to what they can find in it. If the same details fit cases the recipient must tell apart, supply the missing clue from permitted material. If the original also supplied evidence, which findings can the next recipient still rely on? Establish any affected properties that still need support on a permitted basis. Without permission or an adequate replacement, preserve the local result and stop the affected transfer.
 
 #### CUST.3:4.6 - Make provision part of the family
 
@@ -755,7 +761,7 @@ For a changed delivery or outcome model, receive the integrated concept from [SY
 
 Admit the common contribution only when its result, applicable members, variations, provision, permissions and ongoing responsibilities fit together. The decision can instead require a narrower family, a separately funded investigation, a local service or no change.
 
-Identify who is responsible for the common contribution and who is responsible for any local one. Check responsibility separately from repository access. Give future users enough explanation to recognize membership and return an exception. CUST.4 provides the choice method and CUST.8 the change method.
+Identify who is responsible for the common contribution and who is responsible for any local one. Check responsibility separately from repository access. Show how to apply the admission rule with the information users will have. If the same information fits both a supported configuration and an exception, give users a way to get the missing distinction or refer the case for a decision. CUST.4 provides the choice method and CUST.8 the change method.
 
 When a case challenges the family, decide whether it exposes a local error, an omitted variation, a failed invariant or a mistaken general rule. Revise only the affected scope. Preserve existing supported members and their obligations while a broader claim is reconsidered.
 
@@ -856,11 +862,11 @@ A technically selectable combination may be unusable, confusing or too expensive
 
 #### CUST.4:4.1 - Translate the customer situation into consequential choices
 
-Recover the intended result, operating environment, timing, recipient capability and constraints. Separate requirements from preferences. Which conditions must every admissible choice meet? What does the customer prefer among choices that satisfy them?
+Recover the intended result, operating environment, timing, recipient capability and constraints. Follow the customer’s work to a step that could fail. Try varying what the offer supplies there and check what the customer could still achieve. Keep any terms of the order in force until an authorised change takes effect. Where a change might help, explore it with the customer. When a preference among suitable options matters, use the customer’s stated priorities or ask which differences matter and what they would trade for them.
 
 Use the family's variation rules to identify live choices. Explain each in the customer's terms: what changes in result, effort, delay, support or responsibility. Do not expose every internal parameter as a customer decision. A default is useful when its assumptions are visible and it does not conceal a consequential trade-off.
 
-Check understanding where a term can change selection. Establish what both parties take it to require of each before comparing prices or configurations.
+Where a term could change selection, use the order and the rules available to each party to work out who would have to do what. Compare the choices under any readings still open. If the choice or its grounds differ, settle the term before relying on it. Check what the parties themselves understood where their understanding matters and is still in doubt.
 
 #### CUST.4:4.2 - Help the customer navigate the solution space
 
@@ -920,7 +926,7 @@ Find which remaining operation first runs out of time or capacity as selection m
 
 Follow the selected member from preparation to acceptance. Name the customer-dependent input, its supplier and required arrival time. Join it to the operation that consumes it. Resolve what happens if it is late, ambiguous or unusable. Where customers retain choices, trace their permitted combinations back to the first commitment the supplier cannot undo.
 
-**From orders to preparation.** For a guarantee to fill whichever order the customer chooses, take each order they might name at the proposed time of selection. For each one find the states of preparation from which the supplier can finish it on time, including acceptance and support. If orders may arrive together, use the combination as one order. For every outcome of the proposed preparation, check that the state reached works for every order the customer can then demand. A missing continuation defeats the promise. If one supplier can learn the state and order in time and choose the remaining work freely within those terms, the check also suffices. It can use the corresponding continuation. This argument allows different preparations to serve overlapping ranges.
+**From orders to preparation.** For a guarantee to fill whichever order the customer chooses, take each order they might name at the proposed time of selection. For each order, work back from the agreed delivery, acceptance and support. Keep a state of preparation if the supplier has a way to meet those terms on time from that state. If anything can still go several ways, follow **every** outcome of the proposed work and check what the supplier can do at each later choice, as below. Knowing the order and the present state can still leave those outcomes open. If orders may arrive together, use the combination as one order. For every outcome of the proposed preparation, check that the state reached works for every order the customer can then demand. A missing continuation defeats the promise. If one supplier can learn the state and order in time and choose the remaining work freely within those terms, the check also suffices. It can use the corresponding continuation. This argument allows different preparations to serve overlapping ranges.
 
 **What can the supplier guarantee on partial information for every permitted order?** For a finite sequence of decisions work back from delivery. For each proposed way of handling the earlier choices, consider only courses of work that could arise under that plan. Include all outcomes and all choices still entrusted to the customer. Rebuild the set of possible courses if a different preparation or response changes the possibilities. At the last decision group together the combinations of order and state still possible on the same information. Include the supplier's own observations and what it remembers of its actions as well as messages, missed messages and permitted revisions. Keep actions that work throughout the group. At each earlier commitment keep a choice only with a continuation that covers every possible outcome and later demand on the information then available. If two continuations call for different actions on the same information, try other continuations before giving up that choice. Fit the customer's decisions to the same plan (§4.2.1). Include authority, resources and time to act.
 
@@ -928,7 +934,7 @@ Why does this work? The actions of any feasible plan survive each step back. Con
 
 To construct a different offer, pick a response for each situation the supplier can distinguish in time. For the same guarantee the plan must work for every possible delivery condition and sequence of messages, including delays. For a different promise, such as delivery on time for nine orders in ten, compare complete plans against that requirement. Missing one deadline may be allowed. Check which ones are protected separately. Recheck the entire offer if combining variants changes the orders, information or work that can occur. Change responses or preparation and compare the resulting offers (C.39:4.3.4). To establish that a new preparation has [made a later choice possible](https://fpf.tools/C.40.NP:4.2), rule out every earlier way of keeping that choice open. Delivering each variant separately could have been possible all along.
 
-**How long can the choice stay open?** For a finite list of proposed times, start with the latest and test the complete promise at each time until one works. To rule out all later times from a failure at one time, first establish that any plan available later could also serve earlier. This holds if the customer already has the information and authority to make the required choice and can communicate it, the supplier can leave it unused until the later time, and doing so preserves all the means, information and terms of the later plan. An earlier choice can itself fail for lack of customer information. Without the implication from later to earlier, check the other times separately. With a continuous range, check whether the boundary itself permits a decision and delivery. If feasible times approach it but exclude it, report the limit and give a feasible time. For the effect of a message arriving by a fixed reservation deadline, see [§5](https://fpf.tools/CUST.4:5).
+**How long can the choice stay open?** For a finite list of proposed times, start with the latest and test the complete promise at each time until one works. To rule out all later times from a failure at one time, first establish that any plan available later could also serve earlier. This holds if the customer already has the information and authority to make the required choice and can communicate it, the supplier can leave it unused until the later time, and doing so preserves all the means, information and terms of the later plan. An earlier choice can itself fail for lack of customer information. Without the implication from later to earlier, check the other times separately. For a continuous range, work back from delivery through the time needed for each completion and forward from when the customer can decide and the supplier can learn the choice. Compare the resulting time windows under each plan, including any interruptions in availability. Check whether a limiting time itself permits a decision and delivery. If feasible times approach it but exclude it, report the limit and give a feasible time. For the effect of a message arriving by a fixed reservation deadline, see [§5](https://fpf.tools/CUST.4:5).
 
 Obtain an operating-capacity result through [OPS.10 — Qualify Operating Capacity Under Variability](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops10---qualify-operating-capacity-under-variability) when variability or a shared resource can defeat the timing. Check the relevant demand mix, waiting, variability, resource availability and supported operating conditions. An average utilization figure alone cannot settle the timing. Revise the differentiation point or promise if they do not fit. Distinguish an agreed appointment, a forecast and a guarantee. For a promised proportion or a risk limit, test that condition and any individual guarantees ([OPS.13 §4.3](https://fpf.tools/OPS.13:4.3)). Establish which calls can coincide. Separate frequencies alone need not settle this.
 
@@ -1024,7 +1030,7 @@ CUST.3 supplies the supported solution space; CUST.2 receives differences outsid
 
 ### CUST.4:End
 
-## CUST.5 - Run Field Learning and Return a Productization Candidate
+## CUST.5 - Investigate a Delivery for the Customer and the Offering Family
 
 > **Type:** Method pattern
 > **Status:** Stable
@@ -1057,7 +1063,7 @@ Local delivery produces rich experience but often returns only requests, anecdot
 
 Establish what each receiver is asking. Their questions can coincide, or each may need a different answer. Which particular performance or proposal is at issue? What, if anything, must the finding establish about the conditions for repeating it?
 
-For a choice, identify the unresolved condition that could change the choice or its grounds. For an explanation, identify what would distinguish the possible causes of the observed result.
+For a choice, follow each option through the work it depends on. Vary an uncertain part of that account, such as the help available, within the possibilities the evidence allows. Check whether the choice or its grounds change. For an explanation, follow the work from the inputs to the observation, including how it was made. At each handover try accounting for the observation by what was supplied, what the recipient did or what was recorded. Compare the accounts with evidence from the delivery (§4.2).
 
 When different courses of work could produce the same result, find where they would first leave distinguishable evidence. For an explanation of a past delivery, look for evidence from that delivery before testing a new one. Carry a later finding back only if the relevant conditions and the connection to that earlier work warrant it ([§5](https://fpf.tools/CUST.5:5)). The two recipients can need this explanation even when neither has an immediate choice to make.
 
@@ -1073,7 +1079,7 @@ Use [MKT.12 — Investigate a Customer or Market Question for a Decision](MARKET
 
 Preserve the conditions needed to interpret the result: relevant configuration, input meaning, performed actions, observed outcome, help supplied and significant deviations. Record enough to distinguish a product limitation from exceptional rescue. Do not accumulate personal or sensitive information merely because the setting makes it accessible.
 
-Use [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference22---how-can-a-team-organise-search-while-keeping-current-service-workable) to allocate people, equipment and time between developing a new integration and maintaining current service. Decide below which results can be shared.
+If the inquiry competes with current service, set aside what the service must retain and check which observations or trials can still finish in time. [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference22---how-can-a-team-organise-search-while-keeping-current-service-workable) shows how to make that allocation for an integration trial. Decide below which results can be shared.
 
 #### CUST.5:4.3 - Arrange people, decisions and permitted information use
 
@@ -1093,7 +1099,7 @@ If successive improvisations change the object of the trial, re-establish the qu
 
 #### CUST.5:4.5 - Produce two qualified answers
 
-For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty.
+For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty. If one way of serving the customer fails, trace the obstacle through the other ways the order permits. Rule out the result only if none can deliver it (§5).
 
 If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. When both recipients asked only for an explanation, an account that answers both questions can complete the work. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
 
@@ -1167,7 +1173,7 @@ Local delivery and shared development can use the same field finding for differe
 
 Official FDE descriptions from Palantir and OpenAI describe work spanning customer implementation and feedback to product teams. The full-text practitioner account by akshayk emphasizes continuing field/product learning rather than a temporary deployment squad. These sources establish described practice, not comparative effectiveness.
 
-CUST adopts the continuing feedback connection and qualifies it with bounded questions, permissions, protection of current service, and local and shared answers that may be positive, negative, inconclusive or limited to one use. Use the Implementation Facilitation methods and Engineering.Reference:22 for the relevant inquiry and support work.
+CUST adopts the continuing feedback connection and qualifies it with bounded questions, permissions, protection of current service, and local and shared answers that may be positive, negative, inconclusive or limited to one use. Use the Implementation Facilitation methods for inquiry and support. Engineering.Reference:22 illustrates how to protect a running service during an investigation.
 
 Compared with a success-only pilot or a feature-request pipeline, the selected line changes what returns: conditions, hidden assistance, exclusions and the next receiving action. Reopen it when field inquiry repeatedly fails to produce a usable or permitted contribution.
 
@@ -1244,8 +1250,8 @@ Supply the means required by that account: accessible tools, permitted templates
 
 | Missing contribution | Constructive response |
 | --- | --- |
-| The performer cannot recognize a valid input | Compare a valid input with one that fails the deciding condition. Supply a decision or escalation for ambiguity. Check recognition on another input. |
-| A local choice has no rule | State the purpose and consequence of the alternatives, the conditions selecting them and when to obtain a qualified decision. |
+| The performer cannot recognize a valid input | Compare a valid input with one that fails the deciding condition. Show how to decide from what the performer can inspect. Where the same signs fit both, supply the missing evidence, a decision or a way to escalate. To assess the performer’s own recognition, use comparable work (§4.5). |
+| A local choice has no rule | Work back from the intended result. Show what each alternative would achieve, what could defeat it and how the performer could tell in time. Explain which alternatives remain usable on each indication and when to seek a qualified decision. |
 | The procedure assumes unavailable access | Change the delivery method or arrange actual permission and access before promising execution. |
 | An exception requires author rescue | Explain the repair, prepare a qualified helper or exclude the condition from ordinary use. |
 | A result cannot be accepted | Obtain any missing grounds or evidence. If the result fails the agreed test, repair it or report the unmet condition. |
@@ -1254,7 +1260,7 @@ For material from a customer case, establish what may be shared ([CUST.3 §4.5](
 
 #### CUST.6:4.5 - Perform the receiving connection
 
-Establish who can supply the next service, which decisions the performer makes and what assistance will be available. A qualified duty roster can supply the service before a particular individual is named. Where adaptation depends on the performer’s judgement, establish that the agent on duty can recognize the condition and make the required choice in time with that support. Earlier comparable work may already show this performer's choices, the result and the help used. Use it when the conditions fit. If the uncertainty concerns tacit work the receiving agent must now take over, give that receiving performer an appropriate case, the intended materials and the ordinary support. Observe the contribution at issue, including any intervention by the original author.
+Establish who can supply the next service, which decisions the performer makes and what assistance will be available. A qualified duty roster can supply the service before a particular individual is named. Where adaptation depends on the performer’s judgement, establish that the agent on duty can recognize the condition and make the required choice in time with that support. Earlier comparable work may already show this performer's choices, the result and the help used. Use it when the conditions fit. If the uncertainty concerns tacit work the receiving agent must now take over, use a case where the missing judgement affects the work. Vary the condition that calls for it and let the receiving performer decide with the intended materials and ordinary support before suggesting the choice. Observe the contribution at issue, including any intervention by the original author.
 
 Record how the result was obtained, which method the performer used and what help they received. They may use the intended method, use a different permitted method, obtain additional help or leave the work unfinished. Success with a different method can settle an order for the service while leaving competence in the intended method open. An order to perform that particular method still requires its use. Honor promised support. When the arrangement is open, compare the benefit of continuing help with the work, access and time required of both recipient and provider. Establish that they can carry it out on the applicable terms. To conclude that the service depends on that help, establish what the performers can deliver without it.
 
@@ -1276,7 +1282,7 @@ When repetition exposes a family assumption rather than a delivery gap, return i
 
 The first private analytical deployment was successful, but its author performed four hidden actions: interpreted an ambiguous status code, requested temporary network access, corrected a data export and explained the acceptance result to the customer's operator. Under [§4.1](https://fpf.tools/CUST.6:4.1) “any consultant” will not do. The next team must be able to interpret the customer's status policy, operate the deployment tools and secure help with the access decision.
 
-A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Specify what determines a valid status. Show how to recognise the difference between two easily confused inputs. Network access becomes a customer preparation condition. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning. The customer must arrange a monthly export and keep its administrator available. For the qualified status mapping, the team checks that the supplied codes and policy still have the agreed meaning before applying the mapping to that export.
+A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Specify what determines a valid status. Show how to recognise the difference between two easily confused inputs. For the next private deployment the lead proposes that the customer arrange access in advance. Check who can authorise it and whether the delivery team can obtain it in time. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning. Suppose the agreed service also obliges the customer to arrange a monthly export and keep its administrator available. For the qualified status mapping, the team checks that the supplied codes and policy still have the agreed meaning before applying the mapping to that export.
 
 A second qualified team interprets the statuses and obtains network access but stops at an undocumented export error. The scheduled specialist repairs the export, and the team completes the handover. Retain the specialist’s measured contribution when offering assisted delivery. Independent delivery remains open.
 
@@ -1290,7 +1296,7 @@ Suppose now that only one branch will need a specialist, for the whole session, 
 
 What can be written is easier to package than tacit skill, trust, preparation or continuing support. Examine actual receiving work before deciding the carrier.
 
-If an operation appears to depend on the original expert, establish why. A skill can be taught, access can be granted and a decision may be reserved to its holder. Use an explanation or practice trial for an unresolved skill question. When the contract calls for approval by a named specialist, using a substitute requires whatever change those terms provide for. Preserve specialist help when it is a suitable way to provide the needed contribution.
+If an operation appears to depend on the original expert, establish why. A skill can be taught, access can be granted and a decision may be reserved to its holder. Trace the decision from what the performer can inspect, using the explanation and the skills the assignment presupposes. If the question is whether this performer has the skill, use comparable work or, where that leaves the question open, a practice trial (§4.5). When the contract calls for approval by a named specialist, using a substitute requires whatever change those terms provide for. Preserve specialist help when it is a suitable way to provide the needed contribution.
 
 ### CUST.6:7 - Conformance Checklist
 
@@ -1345,7 +1351,7 @@ CUST.6 can develop a repeatable local service without a shared technical product
 
 Use this method when a customization, common contribution or provider change is justified by growth, repeatability or economics, but the full work and resource consequences are unclear.
 
-Start by naming what is expected to grow, the useful result that must remain available and the boundary of comparison. Growth in customers, variants, execution volume, partners and support years can create different burdens.
+Start with the useful result to keep available and the alternatives to compare. For a growth claim, name what is expected to grow. Growth in customers, variants, execution volume, partners and support years can create different burdens.
 
 Use an already adequate accounting and operating result directly when it covers the same alternative, period and obligations. Use accounting, finance and capacity analysis for their respective questions, then apply their results to the customization decision.
 
@@ -1371,7 +1377,7 @@ The decision needs a continuation for which the required resources can be obtain
 
 Name the customer result, customer population or case mix, period and service conditions that the alternatives must support. Include current obligations affected by the choice. Use a common horizon. Include any further work needed to keep the result available throughout it. When the method changes how many customers come, which requests they make or how often they need support, use comparable starting conditions and estimate the work that follows under each method. Report the change in service or reach alongside its resource cost.
 
-State the growing quantity. “Scale” might mean more customers with the same mix, more variants, greater throughput, more operating locations, longer support or more delivery partners. If several grow, keep them distinct and explain their interactions.
+For a growth claim, state the growing quantity. “Scale” might mean more customers with the same mix, more variants, greater throughput, more operating locations, longer support or more delivery partners. If several grow, keep them distinct and explain their interactions.
 
 State the proposed mechanism. Shared preparation may reduce setup per case. Automation may reduce a particular operation. A partner may add capacity. Standard interfaces may reduce change work. Specify which burden the proposed mechanism would change. Calling an offering productized supplies no evidence that the change occurred.
 
@@ -1387,7 +1393,7 @@ Avoid double counting common development across customers and show how the commo
 
 #### CUST.7:4.3 - Test the claimed burden change
 
-Compare what changes in the intended growth condition.
+Compare the work each alternative would take under the conditions in §4.1. For a growth claim, test the proposed change in burden as the relevant quantity grows.
 
 | Proposed change | Expected advantage and mechanism | What would put that advantage in doubt? |
 | --- | --- | --- |
@@ -1411,7 +1417,7 @@ Compare those results on the same boundaries as the accounting answer. Exclude v
 
 Before offering a later choice, compare what else could be supplied with and without protecting that choice ([CUST.4 §4.2.1](https://fpf.tools/CUST.4:4.2.1)). Include the cost of holding capacity even if it is never called on. Count as displaced only work that could otherwise have gone ahead. Compare the alternatives together if they compete for the same capacity.
 
-**Could one fee cover the reservation?** Hold the other terms fixed. Suppose each party has a limit in the same currency for the same period. A fee meets the supplier's requirement at or above its minimum and the customer's at or below its maximum. A permitted fee must lie between the two, inclusive. If even the lowest the supplier might require exceeds the most the customer could pay, no fee works. A permitted fee high enough for the greatest possible requirement and low enough for the smallest possible ceiling works throughout those bounds. If the limits remain uncertain, distinguish a fee for the actual case from one that must work throughout. The second question may already be settled. What would resolve any remaining question about the first? Meeting both limits still leaves the agreement to be made. For one fee that must work across a finite list of cases, take the highest minimum and the lowest maximum. A fee meeting both extremes meets every intervening limit. Missing either extreme loses a case. If the fee can depend on information available later, apply that test within each group still indistinguishable when setting it. Check the authority to vary the fee. If it changes demand or delivery, reassess the alternative on the new terms ([§5](https://fpf.tools/CUST.7:5)).
+**Could one fee cover the reservation?** Hold the other terms fixed. Use any applicable limits already supplied. If both parties can accept a particular permitted fee on those terms, that settles whether such a fee exists. When you need a missing limit, look in the applicable terms or, where authorised, ask whoever can set it. To propose a minimum, estimate the cost of holding capacity and the net contribution forgone, counting each cost once. To propose a ceiling, compare what the customer could gain from reserving the choice, before the fee, with the best available alternative, including waiting or declining (MKT.2 §4.3). Check the proposal with the party before adopting it as their limit. Suppose both limits use the same currency and period and apply to every otherwise permitted fee. The supplier’s test is met at or above the minimum, the customer’s at or below the maximum. Look for a permitted fee in that interval, including its endpoints. If even the lowest possible minimum exceeds the highest possible maximum, no fee works. A permitted fee high enough for the highest possible minimum and low enough for the smallest possible ceiling works throughout those bounds. If the limits remain uncertain, distinguish a fee for the actual case from one that must work throughout. The second question may already be settled. For the actual order, vary the uncertain limits together where they are linked. Which differences could change whether a permitted fee passes both tests? Check any cost or capacity assumption you rely on. Before making a commitment, confirm willingness and authority on both sides. Meeting both limits still leaves the agreement to be made. For a single fee across a finite nonempty list of cases, take the highest minimum and the lowest maximum. Look for a fee in that interval permitted in every case. Meeting both extremes meets every intervening limit. Missing either extreme loses a case. If the fee can depend on information available later, apply that test within each group of cases that the person setting the fee still cannot distinguish at the time. Check the authority to vary the fee. If it changes demand or delivery, reassess the alternative on the new terms ([§5](https://fpf.tools/CUST.7:5)).
 
 Does supplying a means of adaptation [change what customers can do for themselves](https://fpf.tools/CUST.9:4.6)? Compare that with arranging the same approvals or help for the present method. Include the cost of trials, rejected submissions, changes of version and continued support. If the hours are interchangeable and total time is the only remaining limit, use [MA.2 §4.2](https://fpf.tools/MA.2:4.2) to find how much time the provider could commit before knowing which customers will make changes. Otherwise check who can do the work in each required window.
 
@@ -1452,7 +1458,7 @@ Forecast precision can conceal uncertain demand. Keep the decision-sensitive ass
 ### CUST.7:7 - Conformance Checklist
 
 - Do the alternatives answer the same decision over comparable conditions and time? For a fixed order set, compare delivery of those orders. For a change that affects demand, include the resulting volume, mix and obligations under each alternative.
-- Is the growing quantity and proposed burden-reduction mechanism explicit?
+- For a growth claim, is the growing quantity explicit? For a claimed saving, what would reduce the burden?
 - Are common preparation, local work, assistance, support, migration and ending included?
 - Are transferred work and scarce resources visible?
 - Do accounting, cash and capacity assumptions fit together?
@@ -1538,9 +1544,9 @@ For each materially different use, recover what the recipient must still obtain,
 
 Compare old and proposed provision along the dimensions that change the customer's result. These may include result meaning, permitted inputs, interface behavior, acceptance evidence, performer preparation, timing, access, payment or funding, and continuing support.
 
-**Can the customer still act on the old classification?** Identify what they must recover. Group the possible old assignments by everything the recipient will see in time, including the new classification and other available records. If one exact answer is required, it must agree throughout each group. Otherwise a decision on that information will fail for at least one possible assignment. Agreement suffices for the distinction: use the common answer. Establish how the customer can actually obtain it. Apply the test separately to totals and to membership ([§5](https://fpf.tools/CUST.8:5)).
+**What must the customer still be able to tell or do?** Find where their work relies on information that could change or disappear. Group the possible situations by all the evidence the customer could use in time under the new provision. For an exact answer, check that it agrees throughout each group. If it varies, any single answer fails somewhere in that group. If it agrees, show how to obtain it. For a change of classification, work back from the new report to the sets of original records consistent with it and the other evidence. If a total is fixed, try shifting a contribution between records. For a short list, run the new rule on each set and keep the matches. Apply the old rule to all remaining possibilities. Check totals and individual membership separately ([§5](https://fpf.tools/CUST.8:5)).
 
-If the agreement allows any one of several treatments, find a treatment acceptable throughout each group. If it promises a choice, preserve that choice as well. When this fails, identify what distinction would separate the conflicting demands. Preserve it, supply a timely lookup or change the terms with the parties concerned.
+If the agreement allows any one of several treatments, find a treatment acceptable throughout each group. If it promises a choice, preserve that choice as well. If a common treatment is missing or a promised choice would be lost, use CUST.4 §4.2.1 to identify the cases and choices that cannot be served together. Where the recipient cannot tell apart cases needing different responses, trace where the earlier provision let them recognise the difference. Test whether retaining a distinction or supplying a timely lookup would let the customer exercise each right after each possible reply or absence of a reply. If provision falls short, revise it or agree new terms with the parties concerned.
 
 Obtain technical compatibility through [SYSE.27 — Evolve Platform Interfaces and Contribution Paths](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse27---evolve-platform-interfaces-and-contribution-paths) when a platform interface or contribution path is involved. Receive the supported combinations, known losses and maintenance conditions. A preserved file format or successful request is insufficient if the recipient interprets the result differently.
 
@@ -1656,14 +1662,14 @@ Reopen the selected transition when actual reliance differs from the recovered u
 
 CUST.8 is directly useful for an existing family even when no new customer request initiated the change. Within CUST.1 it constrains a proposed common release before that release becomes a wider promise.
 
-CUST.2 identifies consequential differences; CUST.3 receives the revised family; CUST.4 identifies configurations and provision forms; CUST.6 supplies delivery capability; CUST.7 compares the full burden. Their results can be reused where unchanged. A transition that alters an outcome promise returns to [SYSE.8 — Develop an Integrated Offering and Provider Concept for Using an Engineered Result](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) for the integrated offering and provider concept before wider reliance.
+CUST.2 identifies consequential differences; CUST.3 receives the revised family; CUST.4 identifies configurations and provision forms; CUST.6 supplies delivery capability; CUST.7 compares the full burden. Their results can be reused where unchanged. If the transition changes the outcome promised from using an engineered result, return to [SYSE.8 — Develop an Integrated Offering and Provider Concept for Using an Engineered Result](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) for the integrated offering and provider concept before wider reliance.
 
 ### CUST.8:End
 
 ## CUST.9 - Let Customers Adapt What You Supply
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 
 ### CUST.9:1 - Problem frame
 
@@ -1727,7 +1733,7 @@ Suppose approval takes one decision before use. For now, fix the changes custome
 
 **Must the same change always get the same answer?** A supplier may also promise the same decision about a particular design for a given use however the evidence arrives. For that promise, link reports that could come from the same design in that use. A decision on one must then apply to the other. Follow these links as far as they go. Treat all reports connected this way as one for the decision. Mark the whole group if it contains a required approval. If a marked group includes an unsuitable submission, the terms conflict. Otherwise approving the marked groups and refusing the others meets both requirements. For service capacity (§4.5), count the actual work due to each customer. A common verdict can commit you to several deliveries. See [§5](https://fpf.tools/CUST.9:5) for the difference between deciding on a report and committing to a verdict on the design.
 
-**Which check would help?** Put a submission that must pass beside each unsuitable one that could give the same evidence. What property differs? Who could establish it in time? With a fixed set of submissions, an added check resolves a pair if no possible joint report from the checks still fits both. Insist on this for every such pair. That is enough for those approvals when decisions may depend on the report: no unsuitable submission can then accompany a required one on the same evidence. If a consistent verdict is also due, rebuild the links and check for conflicts across the whole group. A private detail may matter only through a property a local test can establish. What would let the approver rely on that test without seeing the detail? If several people must agree, [what evidence must reach each of them](https://fpf.tools/Management.Reference:3)?
+**Which check would help?** Put a submission that must pass beside each unsuitable one that could give the same evidence. What property differs? Who could establish it in time? With a fixed set of submissions, an added check resolves a pair if no possible joint report from the checks still fits both. Insist on this for every such pair. That is enough for those approvals when decisions may depend on the report: no unsuitable submission can then accompany a required one on the same evidence. If a consistent verdict is also due, rebuild the links and check for conflicts across the whole group. A private detail may matter only through a property a local test can establish. Trace how the local check obtains its result and ties it to this submission. Test whether an unsuitable change or a later edit could still receive the same clearance. Establish who can vouch for the check on those terms. If several people must agree, [what evidence must reach each of them](https://fpf.tools/Management.Reference:3)?
 
 Cost the checks together. If a check uses up a needed input, delays use, changes what can be submitted or tells a customer how to pass without meeting the condition, work out the submissions and evidence afresh. Compare changing the tool to exclude a failure, moving the decision to someone who can tell, or agreeing to support less.
 
@@ -1757,13 +1763,13 @@ If customers can act independently, [cover the combinations of their choices](ht
 
 #### CUST.9:4.6 - What should we supply for the next change?
 
-Where the terms are open, compare the best way to serve the next job for the customer with enabling the customer to do more of it. Try a changed local requirement. Give each alternative access to the same information, tools and help where possible. Then put back the actual restrictions and costs. Where does one alternative first fail?
+Where the terms are open, compare the best way to serve the next job for the customer with enabling the customer to do more of it. Find a step the customer may have to perform differently next time. Change a local input, working practice or term of acceptance in the comparison and check what the customer could still get into use. Give each alternative access to the same information, tools and help where possible. Then put back the actual restrictions and costs. Where does one alternative first fail?
 
 - If a customer can already make a suitable change but cannot show it, work on approval (§4.3). If the supplier could do the same work given a local fact, consider obtaining that fact. Who has permission and time to do so?
 - If the missing contribution is a right, a tool or access to a prepared operation, [compare the cost of keeping that option open](https://fpf.tools/FIN.8:4.5) with obtaining it when needed. If the job is to devise the operation, what must the customer [learn to do](https://fpf.tools/C.40.LG:4.6)? Include maintaining that ability between jobs.
 - If a customer has devised a use you did not anticipate, recover the new job and how the customer got the result. Which part of the construction and evidence still applies? Can you qualify the rest locally, or does it change the [family](https://fpf.tools/CUST.3:4.4)? An ability to devise new uses gives you a reason to look for them. It gives you neither their number nor future sales.
 
-Compare [the full work and resources](https://fpf.tools/CUST.7:4.4) under the orders each offer could attract. Establish which terms each party would accept. You can now offer a supported way for customers to make changes, keep some adaptations with the supplier, limit the undertaking or decline it. State who can change what, how to obtain a decision, what happens after a refusal and who will support work already in use. When a tool, a team, a requirement or a support arrangement changes, return to the first affected choice. Before replacing a shared tool, [establish how current users can continue](https://fpf.tools/CUST.8:4.3) with their existing changes and make the next ones they were promised.
+Compare [the full work and resources](https://fpf.tools/CUST.7:4.4) under the orders each offer could attract. Establish which terms each party would accept. You can now offer a supported way for customers to make changes, keep some adaptations with the supplier, limit the undertaking or decline it. State who can change what, how to obtain a decision, what happens after a refusal and who will support work already in use. When the customer’s work, an agreed term, a rule governing use, a tool, a team or a support arrangement changes, return to the first affected choice. Before replacing a shared tool, [establish how current users can continue](https://fpf.tools/CUST.8:4.3) with their existing changes and make the next ones they were promised.
 
 ### CUST.9:5 - Archetypal Grounding
 
@@ -1781,7 +1787,7 @@ Approving on “front verified” alone honours the required approval and exclud
 
 ### CUST.9:6 - Bias-Annotation
 
-A supplier sees the changes customers submitted. It can miss customers who could not start, abandoned a change or found a way outside the service. Include their work when judging which needs the tool meets. A designer's ease with the tool can conceal what the intended user had to obtain from someone else.
+A supplier sees the changes customers submitted. It can miss customers who could not start, abandoned a change or found a way outside the service. Start from jobs needing a change, for instance from the customers’ own work schedules where access is allowed. Follow them through to use or abandonment, even when there was no submission. Limit the conclusion to the work you can account for. A designer's ease with the tool can conceal what the intended user had to obtain from someone else.
 
 ### CUST.9:7 - Conformance Checklist
 
@@ -1828,7 +1834,7 @@ The additional step in §§4.3–4.5 is to derive together the changes a custome
 
 ## CUST.Reminder:1 - Retain the questions that change the continuation
 
-After reading the relevant Methods, use this reminder to keep only the answers your decision needs in the work products you already use. Return to the Method when you need to establish differences, construct a family or develop a delivery method.
+After reading the relevant Methods, use this reminder to retain the results and grounds needed for the work, including any agreed account of what happened in the work products you already use. Return to the Method when you need to establish differences, construct a family or develop a delivery method.
 
 | Question to retain | Receiving use |
 | --- | --- |
@@ -1837,7 +1843,7 @@ After reading the relevant Methods, use this reminder to keep only the answers y
 | Which local, common, assisted, partner, narrower or stopped continuation is feasible? Which combinations fit? | CUST.1 and CUST.2 keep alternatives and compatible decisions visible. |
 | Who can contribute and decide the customer result, local realization, common family, delivery/support, resources and assurance? Which conflict needs distinct judgement? | CUST.1:4.3 connects contributions with decision authority and any required independent judgement. |
 | What common result and invariants make a family? Where may variation live, and what remains local or excluded? | CUST.3 constructs a member, its boundary and supported provision. |
-| Which solution can the customer meaningfully select? What common work can precede the order, and what must wait? | CUST.4 connects choice and differentiation to actual capacity. |
+| Which solution can the customer meaningfully select? Which choices must stay open afterwards? What common work can precede the order, and what must wait? | CUST.4 connects choice and differentiation to actual capacity. |
 | What can customers change for themselves? Can they get a suitable change approved and supported in time? | CUST.9 establishes what customers can construct, what can be approved and what service has to be available afterwards. |
 | Which local or shared conclusion, decision or explanation is still open? What may be observed, used and transferred? | CUST.5 obtains two qualified answers and permits negative or local-only outcomes. |
 | Can another prepared performer obtain the result with the materials and assistance offered? | CUST.6 connects the arrangement to evidence for this assignment. Comparable prior performance or a property of the method can settle readiness when the assigned performer meets its conditions. An explicitly commissioned new performance requires the work itself. |
